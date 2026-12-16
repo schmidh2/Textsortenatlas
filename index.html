@@ -622,6 +622,95 @@
   .az span{ font-size:.85rem; color:var(--ink-soft); line-height:1.5; }
   @media (max-width:640px){ .az{ grid-template-columns:1fr; } }
 
+  /* ---------- Indirekte Rede · Zitieren · Zeitplan ---------- */
+  .sr{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
+  .xsec, .xsec .subhead, .xsec .panel[id]{ scroll-margin-top:88px; }
+  .sub-nav{ display:flex; flex-wrap:wrap; gap:8px; margin:-8px 0 8px; }
+  .sub-nav a{ font-family:var(--font-mono); font-size:.72rem; letter-spacing:.03em; color:var(--accent-strong); text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:6px 12px; background:var(--surface); }
+  .sub-nav a:hover{ border-color:var(--accent); }
+  .sub-nav a:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
+  .ir-bsp{ display:block; margin-top:8px; font-style:italic; background:var(--accent-soft); border-radius:6px; padding:7px 10px; line-height:1.5; }
+  .ir-sinn{ display:block; margin-top:6px; color:var(--ink-soft); font-size:.84rem; line-height:1.5; }
+  .xsec .wordbank-card .words b{ font-weight:600; }
+  .step-bsp b{ font-weight:700; }
+
+  .ir-table-wrap{ overflow-x:auto; margin-top:14px; border:1px solid var(--line); border-radius:10px; background:var(--surface); }
+  .ir-table{ width:100%; border-collapse:collapse; font-size:.88rem; }
+  .ir-table caption{ text-align:left; padding:12px 14px 4px; font-family:var(--font-mono); font-size:.7rem; letter-spacing:.05em; text-transform:uppercase; color:var(--ink-faint); }
+  .ir-table th, .ir-table td{ padding:8px 14px; text-align:left; border-top:1px solid var(--line); vertical-align:top; }
+  .ir-table th, .ir-table td{ overflow-wrap:normal; }
+  .ir-table abbr{ text-decoration:none; }
+  .ir-table thead th{ white-space:nowrap; font-family:var(--font-mono); font-size:.7rem; letter-spacing:.04em; text-transform:uppercase; color:var(--accent-strong); background:var(--accent-soft); border-top:none; }
+  .ir-table tbody th{ font-weight:600; color:var(--ink-soft); white-space:nowrap; }
+  .ir-table td.same{ color:var(--ink-faint); text-decoration:line-through; text-decoration-color:var(--ink-faint); }
+  .ir-table td.ir-use{ background:var(--surface-2); }
+  .ir-table td.ir-use b{ color:var(--accent-strong); font-weight:700; }
+  @media (max-width:520px){ .ir-table{ font-size:.82rem; } .ir-table th, .ir-table td{ padding:7px 6px; } .ir-table thead th{ white-space:normal; letter-spacing:0; font-size:.62rem; } .ir-table tbody th{ white-space:normal; } .ir-badge{ font-size:.55rem; letter-spacing:0; padding:1px 4px; } }
+  .ir-badge{ display:inline-block; font-family:var(--font-mono); font-size:.62rem; letter-spacing:.04em; text-transform:uppercase; color:var(--red-strong); background:var(--red-soft); border-radius:4px; padding:2px 6px; vertical-align:middle; white-space:nowrap; }
+  .ir-verbnote{ margin-top:12px; font-size:.88rem; line-height:1.55; display:flex; flex-direction:column; gap:4px; }
+  .ir-verbnote b{ font-weight:600; }
+  .ir-hinweis{ color:var(--ink-soft); }
+
+  .ir-gap{ display:inline-block; min-width:3.2em; border-bottom:2px solid var(--accent); color:transparent; line-height:1.1; }
+  .ir-direkt{ font-size:.9rem; line-height:1.55; margin:0 0 10px; padding:8px 12px; border-radius:6px; background:var(--surface-2); }
+  .ir-direkt .g-label{ margin-bottom:2px; }
+  .fb-ok{ color:var(--accent-strong); }
+  .fb-no{ color:var(--red-strong); }
+  .chk-list{ display:flex; flex-direction:column; gap:4px; margin:10px 0 12px; }
+  .chk-list li{ display:flex; gap:8px; align-items:baseline; line-height:1.45; }
+  .chk-list li::before{ flex:none; font-weight:700; }
+  .chk-list li.ok::before{ content:"✓"; color:var(--accent-strong); }
+  .chk-list li.bad::before{ content:"✗"; color:var(--red-strong); }
+  .chk-list li.bad{ color:var(--red-strong); }
+  .ir-muster{ border-left:3px solid var(--accent); background:var(--surface); border-radius:0 6px 6px 0; padding:8px 12px; margin-top:6px; line-height:1.6; }
+  .ir-erkl{ margin:8px 0 0; }
+  .ir-note{ margin:8px 0 0; font-size:.78rem; color:var(--ink-soft); }
+  .ir-input{ min-height:0; margin-top:2px; }
+  .ir-btns{ display:flex; flex-wrap:wrap; gap:8px; }
+  .ir-segs{ display:flex; flex-wrap:wrap; gap:8px; padding:14px 16px; border:1px solid var(--line); border-left:3px solid var(--accent); border-radius:4px; background:var(--surface); }
+  .ir-seg{ font-family:var(--font-display); font-size:1rem; color:var(--ink); background:var(--surface-2); border:1px dashed var(--line); border-radius:6px; padding:5px 9px; cursor:pointer; text-align:left; }
+  .ir-seg:hover:not(:disabled){ border-color:var(--accent); border-style:solid; }
+  .ir-seg:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
+  .ir-seg:disabled{ cursor:default; }
+  .ir-seg.correct{ border:1px solid var(--accent); background:var(--accent-soft); color:var(--accent-strong); font-weight:600; }
+  .ir-seg.wrong{ border:1px solid var(--red); background:var(--red-soft); color:var(--red-strong); }
+  .ir-seg.correct::before{ content:"✓ "; content:"✓ " / "richtig: "; }
+  .ir-seg.wrong::before{ content:"✗ "; content:"✗ " / "falsch: "; }
+  .ir-fix{ display:block; margin:6px 0; font-family:var(--font-display); }
+  .ir-fix mark{ background:var(--accent-soft); color:var(--accent-strong); font-weight:600; padding:0 3px; border-radius:3px; }
+  .ir-zeitung p{ margin:0 0 .6em; }
+  .ir-zeitung p:last-child{ margin-bottom:0; }
+
+  .zit-grid{ align-items:start; }
+  .zit-grid .grundlage{ background:var(--surface); }
+  .zit-details .grundlage{ border:none; padding:0; }
+
+  .zp-form{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr)); gap:12px; margin-bottom:16px; }
+  .zp-form label{ display:flex; flex-direction:column; gap:4px; font-family:var(--font-mono); font-size:.68rem; letter-spacing:.04em; text-transform:uppercase; color:var(--ink-faint); }
+  .zp-form input{ font-family:var(--font-body); font-size:.95rem; color:var(--ink); background:var(--surface); border:1px solid var(--line); border-radius:8px; padding:7px 10px; text-transform:none; letter-spacing:0; }
+  .zp-form select{ text-transform:none; letter-spacing:0; }
+  .zp-form input:focus-visible, .zp-form select:focus-visible{ outline:2px solid var(--accent); outline-offset:1px; }
+  .zp-bar{ display:flex; height:22px; border-radius:6px; overflow:hidden; border:1px solid var(--line); }
+  .zp-seg{ display:block; min-width:2px; border-right:1px solid var(--surface); }
+  .zp-seg:last-child{ border-right:none; }
+  .zp-auswahl, .zp-kontrolle{ background:var(--ink-faint); }
+  .zp-t1.zp-lesen{ background:color-mix(in srgb, var(--accent) 35%, var(--surface)); }
+  .zp-t1.zp-planen{ background:color-mix(in srgb, var(--accent) 55%, var(--surface)); }
+  .zp-t1.zp-schreiben{ background:var(--accent); }
+  .zp-t1.zp-ueberarbeiten{ background:color-mix(in srgb, var(--accent) 75%, var(--surface)); }
+  .zp-t2.zp-lesen{ background:color-mix(in srgb, var(--red) 35%, var(--surface)); }
+  .zp-t2.zp-planen{ background:color-mix(in srgb, var(--red) 55%, var(--surface)); }
+  .zp-t2.zp-schreiben{ background:var(--red); }
+  .zp-t2.zp-ueberarbeiten{ background:color-mix(in srgb, var(--red) 75%, var(--surface)); }
+  .zp-dot{ display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:8px; vertical-align:baseline; }
+  .zp-summary{ margin:10px 0 0; font-size:.9rem; font-weight:600; color:var(--accent-strong); }
+  .zp-table{ min-width:0; }
+  .zp-table td{ white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .zp-table tbody th{ white-space:normal; font-weight:500; color:var(--ink); position:relative; padding-left:32px; }
+  .zp-table tbody th .zp-dot{ position:absolute; left:14px; top:.85em; margin:0; }
+  @media (max-width:520px){ .zp-table tbody th{ padding-left:24px; } .zp-table tbody th .zp-dot{ left:8px; } }
+  .zp-table tfoot th, .zp-table tfoot td{ font-weight:700; color:var(--ink); background:var(--surface-2); }
+
   /* ---------- Footer ---------- */
   footer{ padding:40px 0 60px; }
   footer p{ font-size:.85rem; color:var(--ink-faint); max-width:60ch; line-height:1.6; }
@@ -820,6 +909,339 @@
       <div class="mode-tabs" id="modeTabs" role="tablist" aria-label="Übungsform"></div>
       <p class="mode-hint" id="modeHint"></p>
       <div class="quiz-panel" id="quizPanel"></div>
+    </div>
+  </section>
+
+  <section class="block xsec" id="indirekt">
+    <div class="wrap">
+      <div class="block-head">
+        <h2>Indirekte Rede</h2>
+        <p>Wer fremde Aussagen wiedergibt, zeigt mit der indirekten Rede: Das sagt jemand anderer, nicht ich. Gebraucht wird sie in fast jeder Textsorte, von der Zusammenfassung bis zum Leserbrief. Unten gibt es <b id="irCount">70</b> Übungsaufgaben in sieben Formen.</p>
+      </div>
+      <nav class="sub-nav" aria-label="Indirekte Rede: Abschnitte">
+        <a href="#ir-zweck">Wozu?</a><a href="#ir-bildung">Konjunktiv bilden</a><a href="#ir-tabelle">Konjugationstabelle</a><a href="#ir-verschiebung">Verschiebungen</a><a href="#ir-fragen">Fragen &amp; Aufforderungen</a><a href="#ir-einleitung">Redeeinleitungen</a><a href="#ir-zitat">Rede oder Zitat?</a><a href="#ir-fehler">Typische Fehler</a><a href="#ir-uebungen">Übungen</a>
+      </nav>
+
+      <div class="subhead" id="ir-zweck">
+        <h3>Wozu indirekte Rede?</h3>
+        <p>Die indirekte Rede gibt den Inhalt einer Aussage korrekt wieder, ohne dass du dich ihr anschließt. Weil fast jede Matura-Aufgabe mit einer Textbeilage arbeitet, brauchst du sie ständig.</p>
+      </div>
+      <div class="wordbank">
+        <div class="wordbank-card"><div class="lbl">Zusammenfassung</div><div class="words">Die ganze Textsorte lebt davon: Positionen der Textbeilage sachlich und distanziert wiedergeben.<span class="ir-bsp">Die Autorin betont, regelmäßiges Lesen fördere die Konzentration.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Textanalyse</div><div class="words">Aussagen des Ausgangstextes referieren, bevor du sie deutest.<span class="ir-bsp">Der Verfasser behauptet, die Jugend lese kaum noch Zeitung. Belege dafür nennt er nicht.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Leserbrief</div><div class="words">Auf den Artikel Bezug nehmen, auf den du antwortest.<span class="ir-bsp">In Ihrem Artikel schreiben Sie, Radfahren in der Stadt sei zu gefährlich. Das sehe ich anders.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Kommentar &amp; Erörterung</div><div class="words">Gegenpositionen fair darstellen, bevor du sie entkräftest.<span class="ir-bsp">Befürworterinnen und Befürworter argumentieren, ein Verbot schaffe Ruhe in den Pausen.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Textbeilagen &amp; Statistiken</div><div class="words">Aussagen und Ergebnisse aus Beilagen knapp wiedergeben, statt lange zu zitieren.<span class="ir-bsp">Laut der Umfrage greife die Hälfte der Jugendlichen schon vor dem Frühstück zum Handy.</span></div></div>
+      </div>
+
+      <div class="subhead" id="ir-bildung">
+        <h3>Konjunktiv I, Ersatzform und würde-Form</h3>
+        <p>Die Form findest du in drei Schritten. Fast immer reicht schon der erste.</p>
+      </div>
+      <ol class="steps">
+        <li class="step-card">
+          <div class="step-head"><span class="num">01</span><b>Konjunktiv I bilden</b><span class="wz">die Grundform</span></div>
+          <ul class="step-do">
+            <li>Stamm des Infinitivs + Endung: komm-en → ich komm-e, du komm-est, er/sie komm-e, wir komm-en, ihr komm-et, sie komm-en.</li>
+            <li>Kein Umlaut, kein Vokalwechsel: er gibt → er <b>gebe</b>, sie liest → sie <b>lese</b>, er fährt → er <b>fahre</b>.</li>
+            <li>In der 3. Person Singular ist der Konjunktiv I fast immer eindeutig (er komme ≠ er kommt). Das ist die Form, die du am häufigsten brauchst.</li>
+          </ul>
+          <p class="step-bsp"><span>Beispiel</span>Die Autorin schreibt, Lesen <b>sei</b> wichtig und <b>mache</b> Freude.</p>
+        </li>
+        <li class="step-card">
+          <div class="step-head"><span class="num">02</span><b>Ersatzform Konjunktiv II</b><span class="wz">wenn Konjunktiv I = Indikativ</span></div>
+          <ul class="step-do">
+            <li>Klingt der Konjunktiv I genau wie der Indikativ (oft im Plural und bei „ich“: sie kommen = sie kommen), nimmst du den Konjunktiv II.</li>
+            <li>Konjunktiv II: vom Präteritum aus, oft mit Umlaut: kam → käme, hatte → hätte, konnte → könnte.</li>
+          </ul>
+          <p class="step-bsp"><span>Beispiel</span>Die Eltern sagen, sie <b>hätten</b> keine Zeit. (nicht: sie haben)</p>
+        </li>
+        <li class="step-card">
+          <div class="step-head"><span class="num">03</span><b>würde-Form</b><span class="wz">wenn auch Konjunktiv II nicht eindeutig ist</span></div>
+          <ul class="step-do">
+            <li>Bei regelmäßigen Verben gleicht der Konjunktiv II dem Präteritum (sie kauften = sie kauften). Dann: <b>würde + Infinitiv</b>.</li>
+            <li>Auch wenn der Konjunktiv II sehr altmodisch klingt (sie hülfen, sie stürben), ist die würde-Form besser.</li>
+          </ul>
+          <p class="step-bsp"><span>Beispiel</span>Die Befragten geben an, sie <b>würden</b> kaum noch Zeitungen <b>kaufen</b>. (statt: sie kauften)</p>
+        </li>
+      </ol>
+      <div class="tip-box" style="margin-top:16px;">
+        <span class="tip-title">Merkregel</span>
+        <ol>
+          <li><span><b>Konjunktiv I</b>, wenn eindeutig</span></li>
+          <li><span>sonst <b>Konjunktiv II</b></span></li>
+          <li><span>sonst <b>würde + Infinitiv</b></span></li>
+        </ol>
+      </div>
+      <div class="wordbank" style="margin-top:18px;">
+        <div class="wordbank-card"><div class="lbl">Gegenwart</div><div class="words">„Ich bin müde.“<span class="ir-bsp">Sie sagt, sie sei müde.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Vergangenheit</div><div class="words">Präteritum, Perfekt und Plusquamperfekt werden zu einer Form: Konjunktiv von <i>haben</i> oder <i>sein</i> + Partizip II.<span class="ir-bsp">„Ich war krank.“ → Er sagt, er sei krank gewesen.<br>„Wir haben gewonnen.“ → Sie sagen, sie hätten gewonnen.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Zukunft</div><div class="words">Konjunktiv von <i>werden</i> + Infinitiv.<span class="ir-bsp">„Ich werde dir helfen.“ → Sie verspricht, sie werde ihm helfen.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Redeeinleitung</div><div class="words">Ihre Zeit spielt keine Rolle: Der Konjunktiv bleibt gleich.<span class="ir-bsp">Sie sagt / sagte / hat gesagt, sie sei müde.</span></div></div>
+      </div>
+
+      <div class="subhead" id="ir-tabelle">
+        <h3>Konjugationstabelle</h3>
+        <p>Die acht wichtigsten Verben. Die letzte Spalte zeigt, welche Form in der indirekten Rede richtig ist. Die Formen mit „-est“ und „-et“ (du kommest, ihr kommet) sind korrekt, kommen in Klausurtexten aber kaum vor.</p>
+      </div>
+      <div class="filter-chips" id="irVerbChips" role="group" aria-label="Verb wählen"></div>
+      <div class="ir-table-wrap"><table class="ir-table" id="irTable"></table></div>
+      <div class="ir-verbnote" id="irVerbNote"></div>
+      <p class="link-note"><span class="ir-badge">Ersatz</span> = Ersatzform: Der Konjunktiv I ist hier gleich dem Indikativ (in der Tabelle durchgestrichen), deshalb steht der Konjunktiv II.</p>
+
+      <div class="subhead" id="ir-verschiebung">
+        <h3>Pronomen, Ort und Zeit verschieben</h3>
+        <p>Alles, was vom Standpunkt der sprechenden Person abhängt (wer, wo, wann), wird aus der Sicht der Wiedergabe angepasst.</p>
+      </div>
+      <div class="ts-grid">
+        <div class="panel">
+          <h4><span class="dot"></span>Pronomen</h4>
+          <div class="az-list">
+            <div class="az"><b>ich → er / sie</b><span>„Ich komme mit.“ → Er sagt, er komme mit.</span></div>
+            <div class="az"><b>wir → sie</b><span>„Wir sind dagegen.“ → Sie erklären, sie seien dagegen.</span></div>
+            <div class="az"><b>mein, unser → sein, ihr</b><span>„Das ist mein Platz.“ → Sie sagt, das sei ihr Platz.</span></div>
+            <div class="az"><b>du, Sie (an mich gerichtet) → ich</b><span>„Du hast recht.“ → Er sagt, ich hätte recht.</span></div>
+            <div class="az"><b>du, ihr (an andere) → er, sie</b><span>„Ihr seid zu laut.“ → Die Lehrerin sagt den Kindern, sie seien zu laut.</span></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h4><span class="dot"></span>Ort und Zeit</h4>
+          <div class="az-list">
+            <div class="az"><b>hier → dort</b><span>„Hier ist es kalt.“ → Er berichtet, dort (in Linz) sei es kalt.</span></div>
+            <div class="az"><b>heute → an diesem Tag</b><span>oder mit Datum: am Montag, am 3. Mai</span></div>
+            <div class="az"><b>gestern → am Vortag</b><span>auch: am Tag davor, am Tag zuvor</span></div>
+            <div class="az"><b>morgen → am nächsten Tag</b><span>auch: am folgenden Tag</span></div>
+            <div class="az"><b>jetzt → damals</b><span>auch: zu diesem Zeitpunkt</span></div>
+            <div class="az"><b>nächstes Jahr → im folgenden Jahr</b><span>dieses Jahr → in jenem Jahr; letzte Woche → in der Woche davor</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="link-note">Zeitangaben verschiebst du nur, wenn die Wiedergabe später stattfindet als die Äußerung. Steht „heute“ für „in unserer Zeit“ („Heute liest man weniger“), bleibt es stehen.</p>
+
+      <div class="subhead" id="ir-fragen">
+        <h3>Fragen, Aufforderungen und Nebensätze</h3>
+        <p>In der indirekten Rede gibt es weder Fragezeichen noch Rufzeichen. Das Verb steht in Fragen am Ende.</p>
+      </div>
+      <div class="wordbank">
+        <div class="wordbank-card"><div class="lbl">Ja-Nein-Frage → ob</div><div class="words">„Kommst du mit?“<span class="ir-bsp">Sie fragt, ob er mitkomme.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">W-Frage → Fragewort</div><div class="words">„Wann beginnt der Test?“<span class="ir-bsp">Er fragt, wann der Test beginne.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Befehl, Forderung → sollen</div><div class="words">„Räum dein Zimmer auf!“<span class="ir-bsp">Die Mutter sagt, er solle sein Zimmer aufräumen.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Höfliche Bitte → mögen</div><div class="words">„Bitte schließen Sie die Tür.“<span class="ir-bsp">Sie bittet, man möge die Tür schließen.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Nebensätze</div><div class="words">Die ganze wiedergegebene Aussage steht im Konjunktiv.<span class="ir-bsp">„Ich bleibe zu Hause, weil ich krank bin.“ → Er sagt, er bleibe zu Hause, weil er krank sei.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Mit oder ohne „dass“</div><div class="words">Beides ist richtig. Auch nach „dass“ steht in der Klausur der Konjunktiv.<span class="ir-bsp">Sie sagt, sie sei müde. / Sie sagt, dass sie müde sei.</span></div></div>
+      </div>
+
+      <div class="subhead" id="ir-einleitung">
+        <h3>Redeeinleitungen und ihre Bedeutung</h3>
+        <p>Das Verb der Redeeinleitung bewertet mit. „Sie behauptet“ heißt etwas anderes als „sie betont“. Wähle bewusst und wechsle ab.</p>
+      </div>
+      <div class="wordbank">
+        <div class="wordbank-card"><div class="lbl">Neutral wiedergeben</div><div class="words"><b>sagen, erklären, schreiben, berichten, mitteilen, angeben, festhalten, darlegen</b><span class="ir-sinn">keine Wertung; die sichere Wahl in der Zusammenfassung</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Nachdruck</div><div class="words"><b>betonen, hervorheben, unterstreichen, bekräftigen, versichern</b><span class="ir-sinn">die Aussage ist der Person besonders wichtig</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Zweifel zeigen</div><div class="words"><b>behaupten, vorgeben, unterstellen</b><span class="ir-sinn">du deutest an, dass die Aussage fragwürdig oder unbewiesen ist; nur bewusst verwenden</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Unsicherheit</div><div class="words"><b>vermuten, annehmen, befürchten, bezweifeln</b><span class="ir-sinn">die sprechende Person ist selbst nicht sicher</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Zugeständnis</div><div class="words"><b>einräumen, zugeben, zugestehen, eingestehen</b><span class="ir-sinn">etwas wird anerkannt, obwohl es nicht zur eigenen Position passt</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Kritik</div><div class="words"><b>kritisieren, bemängeln, beklagen, vorwerfen, anprangern</b><span class="ir-sinn">negative Bewertung</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Widerspruch</div><div class="words"><b>entgegnen, einwenden, widersprechen, bestreiten, zurückweisen</b><span class="ir-sinn">Antwort auf eine andere Position; „bestreiten“ heißt: für falsch erklären</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Forderung &amp; Vorschlag</div><div class="words"><b>fordern, verlangen, appellieren, vorschlagen, anregen, empfehlen, raten</b><span class="ir-sinn">meist mit „solle“, „müsse“ oder „möge“</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Ohne Verb</div><div class="words"><b>laut, zufolge, nach Ansicht von, nach Meinung von</b><span class="ir-sinn">Laut der Autorin sei … · Der Studie zufolge habe … (nach „wie die Autorin schreibt“ steht meist der Indikativ)</span></div></div>
+      </div>
+      <p class="link-note"><b>Abwechseln:</b> Nicht jeder Satz braucht eine eigene Redeeinleitung. Nach einer Einleitung zeigt der Konjunktiv allein, dass du weiter wiedergibst: <i>Die Autorin kritisiert das Verbot. Es sei kurzsichtig und löse kein einziges Problem.</i></p>
+
+      <div class="subhead" id="ir-zitat">
+        <h3>Indirekte Rede oder Zitat?</h3>
+        <p>Beides gibt fremde Aussagen wieder, aber auf verschiedene Art. Du darfst wechseln, musst die Formen aber sauber trennen.</p>
+      </div>
+      <div class="panel">
+        <div class="az-list">
+          <div class="az"><b>Wörtliches Zitat</b><span>wenn der genaue Wortlaut zählt: Schlüsselbegriff, Stilmittel, zugespitzte Formulierung, Beleg in der Analyse. Mit Anführungszeichen und Zeilenangabe.</span></div>
+          <div class="az"><b>Indirekte Rede</b><span>wenn du längere Gedanken knapp wiedergibst oder Positionen referierst, etwa in der Zusammenfassung oder bei Gegenargumenten.</span></div>
+          <div class="az"><b>Beides in einem Satz</b><span>Der Autor nennt das Handy einen „Dieb der Aufmerksamkeit“ (Z. 4) und fordert, Schulen sollten handyfreie Zonen einrichten.</span></div>
+          <div class="az"><b>Im Zitat bleibt alles wörtlich</b><span>auch der Indikativ und das „ich“. Außerhalb der Anführungszeichen gelten die Regeln der indirekten Rede.<br>✗ Der Autor sagt, „ich sei dagegen“.<br>✓ Der Autor sagt, er sei dagegen. ✓ Der Autor sagt: „Ich bin dagegen“ (Z. 3).</span></div>
+          <div class="az"><b>Zusammenfassung</b><span>Hier formulierst du in eigenen Worten und mit indirekter Rede. Wörtliche Zitate höchstens sparsam.</span></div>
+        </div>
+        <p class="link-note">Wie man richtig zitiert, steht im Abschnitt <a href="#zitieren">Zitieren aus Textbeilagen</a>.</p>
+      </div>
+
+      <div class="panel problem-panel" id="ir-fehler" style="margin-top:28px;">
+        <h4><span class="dot"></span>Typische Fehler</h4>
+        <div class="problems">
+          <div class="problem"><span class="x">×</span><div class="body"><b>würde-Form überall</b><span>✗ Er sagt, er würde krank sein. ✓ Er sagt, er sei krank. Die würde-Form ist nur die letzte Notlösung.</span></div></div>
+          <div class="problem"><span class="x">×</span><div class="body"><b>Indikativ statt Konjunktiv</b><span>✗ Die Autorin meint, Lesen ist wichtig. ✓ … Lesen sei wichtig. Ohne Konjunktiv wirkt die Aussage wie deine eigene Meinung.</span></div></div>
+          <div class="problem"><span class="x">×</span><div class="body"><b>Konjunktiv II ohne Not</b><span>✗ Sie betont, sie hätte alles überprüft. ✓ … sie habe alles überprüft. „hätte“ klingt nach Zweifel, wenn „habe“ möglich ist.</span></div></div>
+          <div class="problem"><span class="x">×</span><div class="body"><b>Falsche Formen</b><span>✗ das Museum seie geschlossen ✓ sei · ✗ die Jugendlichen habe ✓ hätten · ✗ er gäbe ✓ er gebe</span></div></div>
+          <div class="problem"><span class="x">×</span><div class="body"><b>Pronomen und Zeit nicht verschoben</b><span>✗ Die Trainerin sagt, ich trainiere heute. ✓ … sie trainiere an diesem Tag.</span></div></div>
+          <div class="problem"><span class="x">×</span><div class="body"><b>Fragen wie in der direkten Rede</b><span>✗ Er fragt, kommt der Bus? ✓ Er fragt, ob der Bus komme.</span></div></div>
+          <div class="problem"><span class="x">×</span><div class="body"><b>Anführungszeichen bei indirekter Rede</b><span>✗ Sie sagt, „sie sei dagegen“. ✓ Sie sagt, sie sei dagegen.</span></div></div>
+          <div class="problem"><span class="x">×</span><div class="body"><b>Immer nur „sagt“ – oder „behauptet“ als neutrales Wort</b><span>Abwechseln und genau wählen. „behaupten“ zweifelt die Aussage an; neutral sind „erklärt“, „schreibt“, „hält fest“.</span></div></div>
+        </div>
+      </div>
+
+      <div class="subhead" id="ir-uebungen">
+        <h3>Übungen zur indirekten Rede</h3>
+        <p>Sieben Übungsformen, vom Bilden einzelner Formen bis zur Wiedergabe eines ganzen Zeitungstextes. Alle Sätze und Texte sind erfunden.</p>
+      </div>
+      <div class="mode-tabs" id="irTabs" role="tablist" aria-label="Übungsform"></div>
+      <p class="mode-hint" id="irHint"></p>
+      <div class="quiz-panel" id="irPanel"></div>
+    </div>
+  </section>
+
+  <section class="block xsec" id="zitieren">
+    <div class="wrap">
+      <div class="block-head">
+        <h2>Zitieren aus Textbeilagen</h2>
+        <p>Zitate belegen deine Aussagen. Sie müssen wörtlich stimmen, gekennzeichnet sein und in deinen eigenen Satz passen. Alle Beispiele und die <b id="zitCount">25</b> Übungsaufgaben beziehen sich auf die erfundene Textbeilage unten.</p>
+      </div>
+      <div class="ts-grid zit-grid">
+        <div id="zitBeilage"></div>
+        <div class="panel">
+          <h4><span class="dot"></span>Zitieren in drei Schritten</h4>
+          <ol class="aufbau">
+            <li><span class="num">01</span><span class="step"><b>Einleiten</b><span>Wer sagt was, in welchem Zusammenhang? (Lechner stellt fest: …)</span></span></li>
+            <li><span class="num">02</span><span class="step"><b>Zitieren</b><span>wörtlich, in „…“, mit Zeilenangabe (Z. 7)</span></span></li>
+            <li><span class="num">03</span><span class="step"><b>Erklären</b><span>Was zeigt das Zitat? Ein Zitat ersetzt nie die eigene Deutung.</span></span></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="subhead">
+        <h3>Die Regeln mit Beispielen</h3>
+      </div>
+      <div class="wordbank">
+        <div class="wordbank-card"><div class="lbl">Direktes Zitat</div><div class="words">Ganzer Satz oder längere Stelle, wörtlich, in „…“, meist mit Doppelpunkt eingeleitet.<span class="ir-bsp">Lechner stellt fest: „Wer heute an einer Bushaltestelle steht, wartet nicht mehr“ (Z. 1).</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Teilzitat</div><div class="words">Nur einzelne Wörter oder eine Wortgruppe, eingebaut in den eigenen Satz. Dein Satz muss grammatisch stimmen.<span class="ir-bsp">Für Lechner ist das Warten keine „verlorene Zeit“ (Z. 4), sondern eine Gelegenheit zum Beobachten.</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Auslassung […]</div><div class="words">Weggelassene Wörter kennzeichnest du mit drei Punkten in eckigen Klammern. Der Sinn darf sich nicht ändern.<span class="ir-bsp">„Wer wartet, beobachtet: das Gesicht gegenüber […], die eigenen Gedanken“ (Z. 5 f.).</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Ergänzung [ ]</div><div class="words">Eigene Ergänzungen und grammatische Anpassungen stehen in eckigen Klammern.<span class="ir-bsp">„Halten Sie sie [die Langeweile] aus“ (Z. 13).</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Zitat im Zitat ‚…‘</div><div class="words">Anführungszeichen im Original werden zu einfachen Anführungszeichen.<span class="ir-bsp">„Psychologinnen und Psychologen nennen diesen Zustand ‚produktive Langeweile‘“ (Z. 6 f.).</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Zeilenangabe</div><div class="words">(Z. 7) eine Zeile · (Z. 5 f.) diese und die folgende Zeile · (Z. 9–11) mehrere Zeilen · bei Gedichten (V. 3) für Vers. Erst Anführungszeichen, dann Klammer, dann Satzpunkt.<span class="ir-bsp">Das Warten sei „uns abhandengekommen“ (Z. 3 f.).</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Paraphrase</div><div class="words">Inhalt in eigenen Worten, ohne Anführungszeichen, mit „vgl.“ vor der Zeilenangabe. Mit Redeeinleitung und Konjunktiv wird daraus indirekte Rede.<span class="ir-bsp">Lechner hält ein Handyverbot an Haltestellen für unsinnig (vgl. Z. 9–11).</span></div></div>
+        <div class="wordbank-card"><div class="lbl">Zitat einbauen</div><div class="words">Drei Möglichkeiten:<span class="ir-bsp">Mit Doppelpunkt: Lechner appelliert: „Halten Sie sie aus“ (Z. 13).<br>Im eigenen Satz: Mit der Aufzählung „scrollt, tippt, wischt“ (Z. 2) zeigt Lechner …<br>Nachgestellt: „Die Langeweile wird kommen“ (Z. 12 f.), kündigt die Autorin an.</span></div></div>
+      </div>
+
+      <div class="panel problem-panel" style="margin-top:28px;">
+        <h4><span class="dot"></span>Typische Fehler beim Zitieren</h4>
+        <div class="problems">
+          <div class="problem"><span class="x">×</span><div class="body"><b>Zitat-Insel</b><span>Ein Zitat steht allein, ohne Einleitung und ohne Deutung. Es belegt dann nichts.</span></div></div>
+          <div class="problem"><span class="x">×</span><div class="body"><b>Wortlaut verändert</b><span>Wörter weggelassen oder ausgetauscht, ohne […] oder [ ] zu setzen.</span></div></div>
+          <div class="problem"><span class="x">×</span><div class="body"><b>Zeilenangabe fehlt oder stimmt nicht</b><span>Ohne (Z. …) lässt sich ein Zitat nicht überprüfen.</span></div></div>
+          <div class="problem"><span class="x">×</span><div class="body"><b>Zu lange Zitate</b><span>Lange Passagen abzuschreiben ersetzt nicht die eigene Arbeit. Lieber kurze Teilzitate, die genau das Gemeinte zeigen.</span></div></div>
+          <div class="problem"><span class="x">×</span><div class="body"><b>Zitat und indirekte Rede vermischt</b><span>Im Zitat bleibt der Wortlaut, also kein Konjunktiv und kein verschobenes Pronomen in den Anführungszeichen.</span></div></div>
+          <div class="problem"><span class="x">×</span><div class="body"><b>Wörtlich übernommen, aber nicht gekennzeichnet</b><span>Wer Formulierungen aus der Beilage ohne Anführungszeichen verwendet, gibt fremde Worte als eigene aus.</span></div></div>
+        </div>
+      </div>
+
+      <div class="subhead">
+        <h3>Übungen zum Zitieren</h3>
+        <p>Vier Übungsformen. Die Textbeilage lässt sich hier zum Nachschlagen aufklappen.</p>
+      </div>
+      <details class="muster zit-details">
+        <summary>Textbeilage „Die Kunst des Wartens“ einblenden</summary>
+        <div class="muster-body" id="zitBeilage2"></div>
+      </details>
+      <div class="mode-tabs" id="zitTabs" role="tablist" aria-label="Übungsform" style="margin-top:16px;"></div>
+      <p class="mode-hint" id="zitHint"></p>
+      <div class="quiz-panel" id="zitPanel"></div>
+    </div>
+  </section>
+
+  <section class="block xsec" id="zeitplan">
+    <div class="wrap">
+      <div class="block-head">
+        <h2>Zeiteinteilung in der Klausur</h2>
+        <p>300 Minuten für zwei Texte klingen nach viel Zeit. Ohne Plan bleiben trotzdem oft der Schluss des zweiten Textes oder die Überarbeitung auf der Strecke. Hier steht ein Vorschlag, und der Zeitplaner rechnet ihn auf deine Uhrzeiten um.</p>
+      </div>
+
+      <div class="panel zp-panel">
+        <h4><span class="dot"></span>Dein Zeitplan</h4>
+        <form class="zp-form" id="zpForm">
+          <label>Beginn<input type="time" id="zpStart" value="08:00" step="300"></label>
+          <label>Gesamtzeit (Minuten)<input type="number" id="zpTotal" value="300" min="120" max="600" step="5" inputmode="numeric"></label>
+          <label>Umfang Text 1<select id="zpT1" class="stil-select"></select></label>
+          <label>Umfang Text 2<select id="zpT2" class="stil-select"></select></label>
+        </form>
+        <div class="zp-bar" id="zpBar" aria-hidden="true"></div>
+        <p class="zp-summary" id="zpSummary" aria-live="polite"></p>
+        <div class="ir-table-wrap"><table class="ir-table zp-table" id="zpTable"></table></div>
+        <p class="link-note">Der längere Text bekommt mehr Zeit. Pro Text: etwa ein Fünftel Lesen, ein Siebtel Planen, die Hälfte Schreiben, ein Siebtel Überarbeiten. Wer eine Zeitverlängerung zugesprochen bekommen hat, ändert die Gesamtzeit. Schreib dir die Uhrzeiten zu Beginn der Klausur auf.</p>
+      </div>
+
+      <div class="subhead">
+        <h3>Was in jeder Phase zu tun ist</h3>
+      </div>
+      <ol class="steps">
+        <li class="step-card">
+          <div class="step-head"><span class="num">01</span><b>Aufgabenpaket wählen</b><span class="wz">ca. 15 Minuten</span></div>
+          <ul class="step-do">
+            <li>Alle drei Pakete ansehen: Thema, beide Textsorten, alle Arbeitsaufträge, nicht nur die Überschriften.</li>
+            <li>Die Textbeilagen kurz anlesen: Verstehe ich sie?</li>
+            <li>Entscheiden und dabei bleiben. Ein späterer Wechsel kostet zu viel Zeit.</li>
+          </ul>
+        </li>
+        <li class="step-card">
+          <div class="step-head"><span class="num">02</span><b>Lesen und markieren</b><span class="wz">je Text ca. 20–30 Minuten</span></div>
+          <ul class="step-do">
+            <li>In der Aufgabenstellung markieren: Textsorte, Situation, Adressatinnen und Adressaten, jeden Arbeitsauftrag, Umfang.</li>
+            <li>Die Textbeilage zweimal lesen: zuerst im Überblick, dann Schlüsselstellen mit Zeilennummer markieren.</li>
+            <li>Am Rand notieren: These, Argumente, auffällige Sprache, mögliche Zitate.</li>
+          </ul>
+        </li>
+        <li class="step-card">
+          <div class="step-head"><span class="num">03</span><b>Planen</b><span class="wz">je Text ca. 15–25 Minuten</span></div>
+          <ul class="step-do">
+            <li>Jeden Arbeitsauftrag einem Teil zuordnen: Einleitung, Hauptteil, Schluss.</li>
+            <li>Gliederung in Stichworten statt ganzer Konzepttext. Zum Abschreiben fehlt die Zeit.</li>
+            <li>Zitate und Beispiele mit Zeilenangabe bereitlegen, Wortzahl pro Abschnitt grob festlegen.</li>
+          </ul>
+        </li>
+        <li class="step-card">
+          <div class="step-head"><span class="num">04</span><b>Schreiben</b><span class="wz">je Text ca. 55–85 Minuten</span></div>
+          <ul class="step-do">
+            <li>Direkt ins Reine schreiben, Absätze deutlich trennen.</li>
+            <li>Nach jedem Abschnitt kurz auf Uhr und Wortzahl schauen.</li>
+            <li>Wird es knapp: Hauptteil kürzen, aber den Schluss schreiben. Ein kurzer Schluss ist besser als keiner.</li>
+          </ul>
+        </li>
+        <li class="step-card">
+          <div class="step-head"><span class="num">05</span><b>Überarbeiten</b><span class="wz">je Text ca. 15–25 Minuten</span></div>
+          <ul class="step-do">
+            <li>Arbeitsaufträge abhaken: Ist jeder erkennbar erfüllt?</li>
+            <li>Gezielt prüfen: Konjunktiv in der indirekten Rede, Zitate mit Zeilenangabe, Rechtschreibung, Beistriche.</li>
+            <li>Wörter zählen: Wörter einer durchschnittlichen Zeile × Anzahl der Zeilen.</li>
+          </ul>
+        </li>
+        <li class="step-card">
+          <div class="step-head"><span class="num">06</span><b>Gesamtkontrolle</b><span class="wz">ca. 10 Minuten</span></div>
+          <ul class="step-do">
+            <li>Sind beide Texte vollständig, mit Überschrift, wenn die Textsorte eine verlangt?</li>
+            <li>Letzter Blick auf Satzanfänge und Absätze. Jetzt nichts mehr neu beginnen.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <div class="ts-grid" style="margin-top:24px;">
+        <div class="panel">
+          <h4><span class="dot"></span>Welches Aufgabenpaket?</h4>
+          <ul class="checklist">
+            <li>Nicht nur nach dem Thema wählen: Beide Textsorten des Pakets sollten dir liegen.</li>
+            <li>Verstehe ich beide Textbeilagen? Eine schwierige Grafik oder ein literarischer Text kostet Zeit.</li>
+            <li>Kann ich zu jedem Arbeitsauftrag etwas schreiben? Die <a href="#operatoren">Operatoren</a> genau lesen.</li>
+            <li>Habe ich eigene Beispiele und Argumente zum Thema?</li>
+            <li>Welche Textsorten habe ich im Unterricht am häufigsten geschrieben?</li>
+            <li>Die beiden Teilaufgaben haben eine gemeinsame thematische Klammer: Ideen aus der einen Beilage können im anderen Text helfen.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h4><span class="dot"></span>Reihenfolge und Zeitdruck</h4>
+          <ul class="checklist">
+            <li>Die Reihenfolge der beiden Texte ist frei. Viele beginnen mit dem Text, der ihnen leichter fällt.</li>
+            <li>Das Zeitlimit für den ersten Text einhalten, auch wenn er noch nicht perfekt ist.</li>
+            <li>Die Uhrzeiten aus dem Zeitplaner auf das Konzeptpapier schreiben.</li>
+            <li>Ein fehlender Arbeitsauftrag kostet mehr als ein knapp ausgeführter.</li>
+            <li>Die Wortzahl soll im vorgegebenen Bereich liegen, deutlich darunter oder darüber fällt auf.</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -2490,7 +2912,10 @@ document.getElementById('grafiken').innerHTML = GRAFIKEN.map(f => `
 // Chip nav (header)
 document.getElementById('chipnav').innerHTML = `<a href="#ueberblick" style="font-weight:700;">Überblick</a>`
   + TEXTSORTEN.map(t => `<a href="#${t.id}">${esc(t.name)}</a>`).join('')
-  + `<a href="#stilmittel" style="font-weight:700;">Stilmittel</a>`;
+  + `<a href="#stilmittel" style="font-weight:700;">Stilmittel</a>`
+  + `<a href="#indirekt" style="font-weight:700;">Indirekte Rede</a>`
+  + `<a href="#zitieren" style="font-weight:700;">Zitieren</a>`
+  + `<a href="#zeitplan" style="font-weight:700;">Zeitplan</a>`;
 
 // Rail nav grouped
 const groups = [...new Set(TEXTSORTEN.map(t => t.gruppe))];
@@ -3137,6 +3562,549 @@ document.querySelectorAll('details.ts').forEach(el => observer.observe(el));
   }
 
   renderTabs(); mount();
+})();
+
+// ================= Indirekte Rede · Zitieren · Zeitplan =================
+// Alle Beispielsätze und Texte sind eigens erfunden.
+
+const IR_PERSONEN = ["ich","du","er/sie/es","wir","ihr","sie/Sie"];
+// ir: 1 = Konjunktiv I verwenden, 2 = Ersatzform Konjunktiv II (weil Konjunktiv I = Indikativ)
+const IR_VERBEN = [
+  {inf:"sein", ind:["bin","bist","ist","sind","seid","sind"], k1:["sei","seist","sei","seien","seiet","seien"], k2:["wäre","wär(e)st","wäre","wären","wär(e)t","wären"], ir:[1,1,1,1,1,1],
+    verg:"sie sei gewesen · sie seien gewesen", zuk:"sie werde sein · sie würden sein",
+    hinweis:"Bei „sein“ unterscheiden sich alle Formen des Konjunktivs I vom Indikativ — eine Ersatzform braucht es nie. Achtung: „seie“ gibt es nicht."},
+  {inf:"haben", ind:["habe","hast","hat","haben","habt","haben"], k1:["habe","habest","habe","haben","habet","haben"], k2:["hätte","hättest","hätte","hätten","hättet","hätten"], ir:[2,1,1,2,1,2],
+    verg:"er habe gehabt · sie hätten gehabt", zuk:"er werde haben · sie würden haben",
+    hinweis:"„haben“ ist auch Hilfsverb für die Vergangenheit: „Sie sagt, sie habe gewonnen“, aber im Plural „Sie sagen, sie hätten gewonnen“."},
+  {inf:"werden", ind:["werde","wirst","wird","werden","werdet","werden"], k1:["werde","werdest","werde","werden","werdet","werden"], k2:["würde","würdest","würde","würden","würdet","würden"], ir:[2,1,1,2,2,2],
+    verg:"sie sei geworden · sie seien geworden", zuk:"„werden“ bildet selbst die Zukunft: er werde kommen · sie würden kommen",
+    hinweis:"Hier ist die würde-Form keine Notlösung, sondern die echte Ersatzform: „Die Firmen kündigen an, sie würden die Preise erhöhen.“ In der 3. Person Singular heißt es aber „werde“."},
+  {inf:"können", ind:["kann","kannst","kann","können","könnt","können"], k1:["könne","könnest","könne","können","könnet","können"], k2:["könnte","könntest","könnte","könnten","könntet","könnten"], ir:[1,1,1,2,1,2],
+    verg:"er habe … können (er habe nicht kommen können) · sie hätten … können", zuk:"er werde … können · sie würden … können",
+    hinweis:"„könnte“ statt „könne“ verändert die Bedeutung: Es klingt nach bloßer Möglichkeit („es könnte regnen“)."},
+  {inf:"müssen", ind:["muss","musst","muss","müssen","müsst","müssen"], k1:["müsse","müssest","müsse","müssen","müsset","müssen"], k2:["müsste","müsstest","müsste","müssten","müsstet","müssten"], ir:[1,1,1,2,1,2],
+    verg:"sie habe … müssen (sie habe gehen müssen) · sie hätten … müssen", zuk:"sie werde … müssen · sie würden … müssen",
+    hinweis:"Im Singular immer „müsse“: „Die Ministerin sagt, man müsse sparen.“ Erst im Plural „müssten“."},
+  {inf:"wollen", ind:["will","willst","will","wollen","wollt","wollen"], k1:["wolle","wollest","wolle","wollen","wollet","wollen"], k2:["wollte","wolltest","wollte","wollten","wolltet","wollten"], ir:[1,1,1,2,1,2],
+    verg:"er habe … wollen (er habe helfen wollen) · sie hätten … wollen", zuk:"er werde … wollen · sie würden … wollen",
+    hinweis:"Die Ersatzform „wollten“ sieht aus wie das Präteritum. Weil die Redeeinleitung klar macht, dass wiedergegeben wird, ist sie trotzdem üblich."},
+  {inf:"kommen", ind:["komme","kommst","kommt","kommen","kommt","kommen"], k1:["komme","kommest","komme","kommen","kommet","kommen"], k2:["käme","kämest","käme","kämen","kämet","kämen"], ir:[2,1,1,2,1,2],
+    verg:"sie sei gekommen · sie seien gekommen", zuk:"sie werde kommen · sie würden kommen",
+    hinweis:"Typisch für die meisten Verben: Eindeutig ist der Konjunktiv I vor allem in der 3. Person Singular („er komme“ — Indikativ „er kommt“)."},
+  {inf:"gehen", ind:["gehe","gehst","geht","gehen","geht","gehen"], k1:["gehe","gehest","gehe","gehen","gehet","gehen"], k2:["ginge","gingest","ginge","gingen","ginget","gingen"], ir:[2,1,1,2,1,2],
+    verg:"er sei gegangen · sie seien gegangen", zuk:"er werde gehen · sie würden gehen",
+    alt:[null,null,null,"gingen / würden gehen",null,"gingen / würden gehen"],
+    hinweis:"Im Plural gleicht „gingen“ dem Präteritum („sie gingen“). Ist der Satz dadurch missverständlich, nimm die würde-Form: „Sie sagen, sie würden früher gehen.“"},
+];
+
+const IR_KONJ1 = [
+  {s:"Die Direktorin erklärt, das Schulgebäude ___ ab Montag wieder geöffnet.", o:["sei","ist","wäre","seie"], a:"sei", e:"„sein“ bildet in der 3. Person Singular den Konjunktiv I „sei“. „Seie“ gibt es nicht, und „wäre“ (Konjunktiv II) ist nur als Ersatzform nötig."},
+  {s:"Der Trainer meint, die Mannschaft ___ noch viel Arbeit vor sich.", o:["habe","hat","hätte","haben"], a:"habe", e:"Konjunktiv I von „haben“: „habe“. Er unterscheidet sich vom Indikativ „hat“ — also keine Ersatzform."},
+  {s:"Die Autorin schreibt, Lesen ___ die Fantasie.", o:["fördere","fördert","förderte","würde fördern"], a:"fördere", e:"Stamm „förder-“ + Endung „-e“. Der Konjunktiv I ist eindeutig, deshalb braucht es weder Konjunktiv II noch würde-Form."},
+  {s:"Laut Polizeibericht ___ der Lenker deutlich zu schnell unterwegs gewesen.", o:["sei","war","wäre","ist"], a:"sei", e:"Vergangenheit in der indirekten Rede: Konjunktiv I von „sein“ + Partizip II („sei … gewesen“). Präteritum und Perfekt werden dabei zur selben Form."},
+  {s:"Die Bürgermeisterin kündigt an, die Gemeinde ___ im Frühling einen neuen Radweg bauen.", o:["werde","wird","würde","wurde"], a:"werde", e:"Zukunft: Konjunktiv I von „werden“ + Infinitiv. „werde“ unterscheidet sich von „wird“, deshalb ist die würde-Form hier falsch."},
+  {s:"Die Schulsprecherin betont, jede Klasse ___ eigene Vorschläge einbringen.", o:["könne","kann","könnte","können"], a:"könne", e:"Modalverb „können“: Konjunktiv I „könne“. „könnte“ würde eine bloße Möglichkeit ausdrücken und ist hier nicht gemeint."},
+  {s:"Der Experte warnt, man ___ die Gefahr nicht unterschätzen.", o:["dürfe","darf","dürfte","durfte"], a:"dürfe", e:"„dürfen“ → Konjunktiv I „dürfe“. „dürfte“ (Konjunktiv II) drückt meist eine Vermutung aus („das dürfte stimmen“)."},
+  {s:"Die Ministerin sagt, sie ___ von dem Vorfall nichts gewusst.", o:["habe","hat","hätte","hatte"], a:"habe", e:"Vergangenheit mit „haben“: „habe … gewusst“. Mit „hätte“ klänge die Aussage, als wäre sie nur angenommen oder zweifelhaft."},
+  {s:"Der Verfasser behauptet, die Jugend ___ kaum noch Zeitung.", o:["lese","liest","läse","las"], a:"lese", e:"Den Konjunktiv I bildet man vom Infinitivstamm „les-“: „lese“. Der Vokalwechsel e → ie gilt nur im Indikativ („liest“)."},
+  {s:"Die Wirtin erzählt, sie ___ jeden Tag um fünf Uhr auf.", o:["stehe","steht","stünde","stand"], a:"stehe", e:"Trennbares Verb „aufstehen“: „sie stehe … auf“. Der Konjunktiv I „stehe“ unterscheidet sich vom Indikativ „steht“."},
+  {s:"Die Klimaforscherin erklärt, der Gletscher ___ jedes Jahr um mehrere Meter.", o:["schmelze","schmilzt","schmölze","schmolz"], a:"schmelze", e:"Immer vom Infinitivstamm ausgehen: „schmelz-“ + „-e“. Der Vokalwechsel zu „schmilzt“ betrifft nur den Indikativ."},
+  {s:"Der Schulwart meint, das Licht im Turnsaal ___ wieder.", o:["funktioniere","funktioniert","funktionierte","würde funktionieren"], a:"funktioniere", e:"Auch bei Fremdwörtern gilt: Stamm + „-e“ = „funktioniere“. Eindeutig, also keine würde-Form."},
+  {s:"Die Sprecherin teilt mit, das Konzert ___ wegen des Regens verschoben werden.", o:["müsse","muss","müsste","musste"], a:"müsse", e:"„müssen“ → „müsse“. „müsste“ wäre Konjunktiv II und klänge nach einer bloßen Annahme."},
+  {s:"Der Kandidat verspricht, er ___ sich für mehr Grünflächen einsetzen.", o:["werde","wird","würde","wurde"], a:"werde", e:"Ankündigung für die Zukunft: „werde … einsetzen“. „würde“ klänge nach einer Bedingung („wenn er gewählt würde …“)."},
+];
+
+const IR_ERSATZ = [
+  {s:"Die Eltern sagen, sie ___ keine Zeit.", o:["hätten","haben","habe","hatten"], a:"hätten", e:"Konjunktiv I „sie haben“ = Indikativ „sie haben“. Darum die Ersatzform Konjunktiv II: „hätten“."},
+  {s:"Viele Pendlerinnen und Pendler klagen, sie ___ jeden Tag zu spät zur Arbeit.", o:["kämen","kommen","komme","kamen"], a:"kämen", e:"„sie kommen“ ist im Konjunktiv I und im Indikativ gleich. Ersatzform: Konjunktiv II „kämen“."},
+  {s:"Die Forschenden erklären, sie ___ das Ergebnis noch überprüfen.", o:["müssten","müssen","müsse","mussten"], a:"müssten", e:"Plural: „sie müssen“ ist nicht eindeutig. Konjunktiv II „müssten“ zeigt die indirekte Rede an."},
+  {s:"Die Jugendlichen sagen, sie ___ mehr Mitsprache.", o:["wollten","wollen","wolle","würden wollen"], a:"wollten", e:"„sie wollen“ = Indikativ, also Konjunktiv II „wollten“. Er sieht aus wie das Präteritum, die Redeeinleitung macht die Wiedergabe aber klar. „würden wollen“ ist unnötig umständlich."},
+  {s:"Die Lehrerinnen und Lehrer meinen, die Klassen ___ zu groß.", o:["seien","sind","wären","seie"], a:"seien", e:"Falle: Bei „sein“ ist der Konjunktiv I auch im Plural eindeutig („seien“). Eine Ersatzform braucht es hier nicht."},
+  {s:"Der Autor schreibt: „Ich habe als Kind kaum gelesen.“ → Der Autor schreibt, er ___ als Kind kaum gelesen.", o:["habe","hätte","hat","hatte"], a:"habe", e:"Durch die Verschiebung wird aus „ich“ „er“ — und in der 3. Person Singular ist „habe“ eindeutig. Die Ersatzform wäre falsch."},
+  {s:"Die Zwillinge erklären: „Wir wissen nichts davon.“ → Die Zwillinge erklären, sie ___ nichts davon.", o:["wüssten","wissen","wisse","wussten"], a:"wüssten", e:"„sie wissen“ = Indikativ → Konjunktiv II „wüssten“. Achtung auf die Zahl: Es sind zwei Personen, also Plural. „wussten“ wäre Präteritum."},
+  {s:"Die Firmen kündigen an, sie ___ die Preise erhöhen.", o:["würden","werden","werde","wurden"], a:"würden", e:"„sie werden“ = Indikativ → Konjunktiv II von „werden“: „würden“. Hier ist die würde-Form also genau die richtige Ersatzform."},
+  {s:"Die Befragten geben an, dass sie kaum noch gedruckte Zeitungen ___.", o:["kaufen würden","kaufen","kauften","kaufe"], a:"kaufen würden", e:"Konjunktiv I „kaufen“ = Indikativ, Konjunktiv II „kauften“ = Präteritum. Weil beide nicht eindeutig sind, nimmt man die würde-Form: „kaufen würden“."},
+  {s:"Die Ärztinnen und Ärzte raten, man ___ mehr Wasser trinken.", o:["solle","sollen","sollte","sollten"], a:"solle", e:"Entscheidend ist das Subjekt des wiedergegebenen Satzes: „man“ ist 3. Person Singular, und „solle“ ist eindeutig."},
+  {s:"Die beiden Bergsteigerinnen berichten, sie ___ den Weg im Nebel nicht gefunden.", o:["hätten","haben","habe","hatten"], a:"hätten", e:"Vergangenheit im Plural: „sie haben … gefunden“ wäre Indikativ. Ersatzform: „sie hätten … gefunden“."},
+];
+
+const IR_VERSCHIEBUNG = [
+  {d:"Die Lehrerin sagt am Freitag: „Ich korrigiere heute eure Tests.“", s:"Am Montag erzählt ein Schüler: Die Lehrerin habe gesagt, sie korrigiere ___ unsere Tests.", o:["an diesem Tag","heute","am Vortag","am nächsten Tag"], a:"an diesem Tag", e:"„heute“ meinte den Freitag. Am Montag stimmt das nicht mehr, deshalb: „an diesem Tag“ (oder „am Freitag“)."},
+  {d:"Der Autor schreibt: „Ich halte das für falsch.“", s:"Der Autor schreibt, ___ halte das für falsch.", o:["er","ich","man","sie"], a:"er", e:"Die sprechende Person ist der Autor: „ich“ → „er“."},
+  {d:"Die Schülerinnen sagen: „Wir wollen unsere Meinung sagen.“", s:"Die Schülerinnen sagen, sie wollten ___ Meinung sagen.", o:["ihre","unsere","seine","eure"], a:"ihre", e:"„wir“ → „sie“, und das Besitzwort wandert mit: „unsere“ → „ihre“."},
+  {d:"Eine Reporterin berichtet aus Linz: „Hier regnet es seit Stunden.“ (In Wien wiedergegeben)", s:"Die Reporterin berichtet, ___ regne es seit Stunden.", o:["dort","hier","hierher","da drüben"], a:"dort", e:"Der Ort der Äußerung ist nicht der Ort der Wiedergabe: „hier“ → „dort“ (oder „in Linz“)."},
+  {d:"Der Trainer sagte am Sonntag: „Morgen beginnt das Training.“ (Am Mittwoch wiedergegeben)", s:"Der Trainer sagte, das Training beginne ___.", o:["am nächsten Tag","morgen","am Vortag","heute"], a:"am nächsten Tag", e:"„morgen“ war vom Sonntag aus gesehen der Montag. Aus Sicht der Wiedergabe: „am nächsten Tag“ (oder „am Montag“)."},
+  {d:"Die Zeugin erklärte: „Gestern habe ich den Mann gesehen.“", s:"Die Zeugin erklärte, sie habe den Mann ___ gesehen.", o:["am Vortag","gestern","am nächsten Tag","an diesem Tag"], a:"am Vortag", e:"„gestern“ → „am Vortag“ oder „am Tag davor“."},
+  {d:"Die Politikerin sagte vor zwei Jahren: „Jetzt ist der richtige Zeitpunkt für die Reform.“", s:"Die Politikerin sagte, ___ sei der richtige Zeitpunkt für die Reform.", o:["damals","jetzt","heute","bald"], a:"damals", e:"„jetzt“ bezieht sich auf den Moment der Äußerung. Liegt dieser zurück: „damals“ oder „zu diesem Zeitpunkt“."},
+  {d:"Mein Bruder sagt zu mir: „Du hast mein Ladekabel genommen.“", s:"Mein Bruder sagt, ___ hätte sein Ladekabel genommen.", o:["ich","du","er","sie"], a:"ich", e:"Die angesprochene Person bin ich: „du“ → „ich“. Weil „ich habe“ gleich dem Indikativ ist, steht die Ersatzform „hätte“."},
+  {d:"Die Klassenvorständin sagt zu uns: „Ihr bekommt eure Zeugnisse im Festsaal.“", s:"Die Klassenvorständin sagt, wir bekämen ___ Zeugnisse im Festsaal.", o:["unsere","eure","ihre","seine"], a:"unsere", e:"Wir sind die Angesprochenen: „ihr“ → „wir“, „eure“ → „unsere“. „wir bekommen“ = Indikativ, daher „bekämen“."},
+  {d:"Die Direktorin kündigte im Juni 2024 an: „Dieses Jahr fällt das Schulfest aus.“ (2026 wiedergegeben)", s:"Die Direktorin kündigte an, ___ falle das Schulfest aus.", o:["in jenem Jahr","dieses Jahr","nächstes Jahr","im Vorjahr"], a:"in jenem Jahr", e:"„dieses Jahr“ war 2024. Aus heutiger Sicht: „in jenem Jahr“ (oder „2024“)."},
+];
+
+// Fehler finden: Teile des Satzes, f = Index des fehlerhaften Teils, k = Korrektur
+const IR_FEHLER = [
+  {t:["Der Minister sagt,","er","würde","das Gesetz","noch heuer vorlegen."], f:2, k:"werde", e:"„werde“ ist als Konjunktiv I eindeutig (Indikativ: „wird“). Die würde-Form ist nur eine Notlösung, wenn Konjunktiv I und II nicht eindeutig sind."},
+  {t:["Die Sprecherin erklärt,","das Museum","seie","am Montag","geschlossen."], f:2, k:"sei", e:"Die Form „seie“ gibt es nicht. Konjunktiv I von „sein“: „sei“."},
+  {t:["Der Autor behauptet,","die Jugendlichen","habe","kein Interesse","an Politik."], f:2, k:"hätten", e:"„die Jugendlichen“ ist Plural. „sie haben“ wäre gleich dem Indikativ, also Ersatzform „hätten“."},
+  {t:["Die Trainerin sagt,","ich","trainiere","jeden Tag","mit der Mannschaft."], f:1, k:"sie", e:"Das Pronomen wurde nicht verschoben: Die Trainerin spricht von sich selbst, also „sie trainiere“."},
+  {t:["Der Schüler fragt,","wann","beginnt die Prüfung?"], f:2, k:"die Prüfung beginne.", e:"In der indirekten Frage steht das Verb am Ende, im Konjunktiv I, und es gibt kein Fragezeichen."},
+  {t:["Die Kritikerin schreibt:","„Der Film","sei","langweilig“","(Z. 4)."], f:2, k:"ist", e:"In Anführungszeichen steht der genaue Wortlaut. Ein Zitat wird nicht in den Konjunktiv gesetzt."},
+  {t:["Die Forscherin betont,","sie","hätte","die Ergebnisse","mehrfach überprüft."], f:2, k:"habe", e:"„sie habe“ ist eindeutig. „hätte“ klingt, als hätte sie es in Wirklichkeit nicht getan."},
+  {t:["Die Bademeisterin ruft,","die Kinder","verlassen","sofort","das Becken."], f:2, k:"sollten … verlassen", e:"Eine Aufforderung gibt man mit „sollen“ wieder: „die Kinder sollten sofort das Becken verlassen“ (Plural, daher Konjunktiv II)."},
+  {t:["Der Reporter berichtet aus Salzburg,","hier","herrsche","seit Tagen","Hochwasseralarm."], f:1, k:"dort", e:"Ortsangaben verschieben sich: „hier“ → „dort“ oder „in Salzburg“."},
+  {t:["Die Bürgermeisterin räumt ein,","dass","die Kosten","gestiegen","wären."], f:4, k:"seien", e:"„seien“ ist eindeutig. „wären“ (Konjunktiv II) braucht man hier nicht. Auch nach „dass“ steht in der Klausur der Konjunktiv I."},
+  {t:["Der Kommentator schreibt,","das Verbot sei ein Fehler,","weil es","kein einziges Problem","löst."], f:4, k:"löse", e:"Auch Nebensätze innerhalb der wiedergegebenen Rede stehen im Konjunktiv: „weil es kein einziges Problem löse“."},
+];
+
+const IR_EINLEITUNG = [
+  {k:"Der Autor gibt zu, dass die Gegenseite in einem Punkt recht hat.", s:"Der Autor ___, ein Verbot könne kurzfristig für Ruhe sorgen.", o:["räumt ein","behauptet","kritisiert","fordert"], a:"räumt ein", e:"„einräumen“ heißt: etwas zugestehen, obwohl es nicht zur eigenen Position passt."},
+  {k:"Du hältst die Aussage für fragwürdig und willst Distanz zeigen.", s:"Der Hersteller ___, das Gerät sei völlig unbedenklich.", o:["behauptet","betont","räumt ein","gibt zu"], a:"behauptet", e:"„behaupten“ signalisiert: nicht bewiesen, vielleicht falsch. Für eine neutrale Wiedergabe nimmt man „sagt“ oder „erklärt“."},
+  {k:"Die Autorin hebt einen Gedanken als besonders wichtig hervor.", s:"Die Autorin ___, ohne Lesen gebe es keine Bildung.", o:["betont","vermutet","bestreitet","fragt"], a:"betont", e:"„betonen“, „hervorheben“, „unterstreichen“: Die Aussage ist der Person besonders wichtig."},
+  {k:"Der Kommentator lehnt eine Aussage als falsch ab.", s:"Der Kommentator ___, dass das Verbot etwas bewirke.", o:["bestreitet","behauptet","betont","räumt ein"], a:"bestreitet", e:"„bestreiten“ heißt: für falsch erklären. Der Inhalt des dass-Satzes ist genau das, was abgelehnt wird."},
+  {k:"Die Elternvertreterin äußert eine negative Bewertung.", s:"Die Elternvertreterin ___, die Schule informiere zu spät über Termine.", o:["kritisiert","gibt zu","schlägt vor","berichtet"], a:"kritisiert", e:"„kritisieren“, „bemängeln“, „beklagen“ drücken eine negative Bewertung aus."},
+  {k:"Der Autor macht einen Vorschlag.", s:"Der Autor ___, die Gemeinde solle eine Leihbibliothek für Werkzeug einrichten.", o:["schlägt vor","bestreitet","beklagt","räumt ein"], a:"schlägt vor", e:"„vorschlagen“, „anregen“, „empfehlen“ — oft mit „sollen“ im wiedergegebenen Satz."},
+  {k:"Die Ministerin reagiert auf einen Vorwurf.", s:"Auf die Kritik ___ die Ministerin, man habe alle Betroffenen rechtzeitig informiert.", o:["entgegnet","fordert","vermutet","gibt zu"], a:"entgegnet", e:"„entgegnen“, „erwidern“, „einwenden“: eine Antwort auf eine andere Position."},
+  {k:"Ein Bericht hält nüchtern Fakten fest, ohne zu werten.", s:"Der Bericht ___, ein Drittel der Befragten lese täglich Nachrichten.", o:["hält fest","behauptet","unterstellt","beklagt"], a:"hält fest", e:"Neutral-sachlich: „hält fest“, „gibt an“, „berichtet“, „stellt fest“."},
+  {k:"Der Autor sieht eine Gefahr kommen.", s:"Der Autor ___, die Spaltung der Gesellschaft werde zunehmen.", o:["befürchtet","räumt ein","gesteht","empfiehlt"], a:"befürchtet", e:"„befürchten“ und „warnen (davor)“ drücken Sorge um eine künftige Entwicklung aus."},
+  {k:"Die Schulsprecherin verlangt etwas mit Nachdruck.", s:"Die Schulsprecherin ___, der Schulhof müsse begrünt werden.", o:["fordert","vermutet","gibt zu","fragt"], a:"fordert", e:"„fordern“ und „verlangen“: eine deutliche Forderung, oft mit „müsse“ oder „solle“."},
+  {k:"Der Verfasser beschuldigt jemanden.", s:"Der Verfasser ___ den Verantwortlichen vor, sie hätten das Problem bewusst verschwiegen.", o:["wirft","schlägt","gibt","sieht"], a:"wirft", e:"„jemandem etwas vorwerfen“ = jemanden beschuldigen. „vorschlagen“, „vorgeben“ und „vorsehen“ bedeuten etwas ganz anderes."},
+  {k:"Die Autorin gibt einen eigenen Fehler zu.", s:"Die Autorin ___, sie habe die Folgen selbst lange unterschätzt.", o:["gesteht","unterstellt","fordert","bestreitet"], a:"gesteht", e:"„gestehen“, „zugeben“, „eingestehen“: eine Aussage über eigene Fehler oder Schwächen."},
+];
+
+// Eingabe-Aufgaben. Prüfpunkte: w = eines dieser Wörter muss vorkommen, no = darf nicht vorkommen, re = regulärer Ausdruck
+const IR_UMWANDELN = [
+  {d:"Die Schulärztin sagt: „Ich bin jeden Dienstag im Haus.“", m:"Die Schulärztin sagt, sie sei jeden Dienstag im Haus.",
+    c:[{w:"sie", t:"Pronomen verschoben: „ich“ → „sie“"},{w:"sei", t:"Konjunktiv I „sei“"},{no:"ich|bin|ist", t:"kein „ich“ und kein Indikativ („bin“, „ist“)"}], e:"Bei „sein“ ist der Konjunktiv I immer eindeutig."},
+  {d:"Der Trainer erklärt am Sonntag: „Wir haben heute schlecht gespielt.“", m:"Der Trainer erklärt, sie hätten an diesem Tag schlecht gespielt. (Auch: Die Mannschaft habe an diesem Tag schlecht gespielt.)",
+    c:[{w:"hätten|habe", t:"Konjunktiv: „hätten“ (Ersatzform) oder „habe“ (bei „die Mannschaft“)"},{re:"an diesem Tag|am selben Tag|am gleichen Tag|am Sonntag", t:"Zeitangabe verschoben: „heute“ → „an diesem Tag“"},{no:"wir|haben|heute", t:"kein „wir“, „haben“ oder „heute“ mehr"}], e:"„wir haben“ ist im Konjunktiv I gleich dem Indikativ, deshalb „hätten“. Wird später berichtet, verschiebt sich „heute“."},
+  {d:"Die Autorin schreibt: „Soziale Medien verändern das Leseverhalten.“", m:"Die Autorin schreibt, soziale Medien würden das Leseverhalten verändern.",
+    c:[{re:"würden\\s.*verändern", t:"würde-Form: „würden … verändern“"},{no:"veränderten", t:"nicht „veränderten“ (gleich wie Präteritum)"}], e:"Konjunktiv I „verändern“ = Indikativ, Konjunktiv II „veränderten“ = Präteritum. Erst dann nimmt man die würde-Form."},
+  {d:"Die Schülerin fragt: „Kommt der Bus später?“", m:"Die Schülerin fragt, ob der Bus später komme.",
+    c:[{w:"ob", t:"Entscheidungsfrage mit „ob“ eingeleitet"},{w:"komme", t:"Konjunktiv I „komme“ am Satzende"},{re:"[^?]\\s*$", t:"kein Fragezeichen am Ende"}], e:"Ja-Nein-Fragen werden mit „ob“ eingeleitet, das Verb rückt ans Ende."},
+  {d:"Die Lehrerin fragt: „Wer hat das Fenster offen gelassen?“", m:"Die Lehrerin fragt, wer das Fenster offen gelassen habe.",
+    c:[{w:"wer", t:"Fragewort „wer“ bleibt"},{w:"habe", t:"Konjunktiv I „habe“ am Ende"},{re:"[^?]\\s*$", t:"kein Fragezeichen am Ende"}], e:"W-Fragen behalten ihr Fragewort; das Verb steht am Ende im Konjunktiv."},
+  {d:"Die Bademeisterin ruft den Kindern zu: „Verlasst sofort das Becken!“", m:"Die Bademeisterin ruft den Kindern zu, sie sollten sofort das Becken verlassen.",
+    c:[{w:"sollten", t:"Aufforderung mit „sollen“, Plural: „sollten“"},{w:"verlassen", t:"Infinitiv „verlassen“"},{re:"[^!]\\s*$", t:"kein Rufzeichen am Ende"}], e:"Befehle gibt man mit „sollen“ wieder. „sie sollen“ = Indikativ, daher „sollten“."},
+  {d:"Die Nachbarin bittet mich: „Gießen Sie bitte meine Blumen!“", m:"Die Nachbarin bittet mich, ich möge ihre Blumen gießen.",
+    c:[{w:"möge", t:"höfliche Bitte mit „mögen“: „möge“"},{w:"ihre", t:"Besitzwort verschoben: „meine“ → „ihre“"},{no:"meine", t:"kein „meine“ mehr"}], e:"Bitten gibt man mit „mögen“ wieder. Angesprochen bin ich: „Sie“ → „ich“, die Blumen gehören der Nachbarin: „ihre“."},
+  {d:"Die Bürgermeisterin verspricht: „Nächstes Jahr bauen wir hier einen Spielplatz.“", m:"Die Bürgermeisterin verspricht, im folgenden Jahr werde die Gemeinde dort einen Spielplatz bauen.",
+    c:[{w:"dort", t:"Ortsangabe verschoben: „hier“ → „dort“"},{re:"(folgenden|nächsten|darauffolgenden|kommenden) Jahr", t:"Zeitangabe angepasst: „im folgenden Jahr“"},{w:"werde|würden", t:"Konjunktiv: „werde“ (die Gemeinde) oder „würden“ (sie)"}], e:"„wir bauen“ ist im Konjunktiv I nicht eindeutig. Entweder ein eindeutiges Subjekt wählen („die Gemeinde werde“) oder „sie würden … bauen“."},
+  {d:"Die Forscherin betont: „Ich habe die Daten gestern selbst überprüft.“", m:"Die Forscherin betont, sie habe die Daten am Vortag selbst überprüft.",
+    c:[{w:"sie", t:"„ich“ → „sie“"},{w:"habe", t:"Konjunktiv I „habe … überprüft“"},{re:"am Vortag|am Tag davor|am Tag zuvor|am vorigen Tag", t:"„gestern“ → „am Vortag“"}], e:"Vergangenheit: Konjunktiv I von „haben“ + Partizip II. „gestern“ wird zu „am Vortag“."},
+  {d:"Der Kommentator meint: „Das Verbot ist ein Fehler, denn es löst kein einziges Problem.“", m:"Der Kommentator meint, das Verbot sei ein Fehler, denn es löse kein einziges Problem.",
+    c:[{w:"sei", t:"Hauptsatz: „sei“"},{w:"löse", t:"auch der zweite Teil im Konjunktiv: „löse“"},{no:"ist|löst", t:"kein Indikativ mehr"}], e:"Die gesamte wiedergegebene Aussage steht im Konjunktiv — auch Teilsätze mit „denn“, „weil“ oder „dass“."},
+  {d:"Die Organisatorinnen erklären: „Wir können das Fest nur feiern, wenn das Wetter hält.“", m:"Die Organisatorinnen erklären, sie könnten das Fest nur feiern, wenn das Wetter halte.",
+    c:[{w:"könnten", t:"Ersatzform „könnten“ (Plural)"},{w:"halte", t:"Nebensatz im Konjunktiv I: „halte“"},{no:"wir|können|hält", t:"kein „wir“ und kein Indikativ"}], e:"„sie können“ = Indikativ → „könnten“. Im Nebensatz ist „halte“ eindeutig."},
+];
+
+const IR_ZEITUNG = [
+  {titel:"Radweg spaltet die Gemeinde", quelle:"Wiesenthaler Bote, Lokalteil (erfunden)",
+    text:["„Wir bauen den Radweg noch heuer“, kündigte Bürgermeisterin Eva Brandner am Montag an. „Die Sicherheit der Kinder hat für mich Vorrang.“",
+      "Der Obmann der örtlichen Wirtschaftstreibenden, Karl Weidinger, sieht das anders: „Durch den Radweg fallen dreißig Parkplätze weg. Das schadet den Geschäften im Ort.“",
+      "Die Bürgermeisterin entgegnete: „Wer zu Fuß oder mit dem Rad kommt, kauft genauso ein.“"],
+    m:"Bürgermeisterin Eva Brandner kündigte am Montag an, die Gemeinde baue den Radweg noch heuer. Die Sicherheit der Kinder habe für sie Vorrang. Der Obmann der örtlichen Wirtschaftstreibenden, Karl Weidinger, sieht das anders: Durch den Radweg fielen dreißig Parkplätze weg, das schade den Geschäften im Ort. Die Bürgermeisterin entgegnete, wer zu Fuß oder mit dem Rad komme, kaufe genauso ein.",
+    c:[{w:"baue|würden|werde", t:"„Wir bauen“ eindeutig wiedergegeben (z. B. „die Gemeinde baue“)"},{w:"habe", t:"„hat“ → „habe“"},{re:"für sie|ihr", t:"„für mich“ → „für sie“"},{w:"fielen|würden", t:"Plural-Ersatzform: „fielen … weg“"},{w:"schade", t:"„schadet“ → „schade“"},{w:"komme", t:"„kommt“ → „komme“"},{w:"kaufe", t:"„kauft“ → „kaufe“"},{no:"wir|mich", t:"keine Pronomen der direkten Rede („wir“, „mich“)"}],
+    e:"„heuer“ darf bleiben, solange die Wiedergabe im selben Jahr erfolgt. Die Redeeinleitungen des Artikels („kündigte an“, „entgegnete“) helfen, Positionen klar zuzuordnen."},
+  {titel:"Handyfreie Pausen ab Februar?", quelle:"Schulzeitung „Pausenhof“ (erfunden)",
+    text:["Direktorin Maria Hollerer erklärte bei der Elternversammlung: „Ab Februar sind Handys in den Pausen tabu. Ich will, dass an unserer Schule wieder mehr miteinander geredet wird.“",
+      "Schulsprecher Jonas Petrović hält wenig davon: „Ein Verbot löst das Problem nicht. Warum fragt uns niemand nach unserer Meinung?“",
+      "Er fordert: „Beziehen Sie die Schülervertretung in die Entscheidung ein!“"],
+    m:"Direktorin Maria Hollerer erklärte bei der Elternversammlung, ab Februar seien Handys in den Pausen tabu. Sie wolle, dass an ihrer Schule wieder mehr miteinander geredet werde. Schulsprecher Jonas Petrović hält wenig davon. Ein Verbot löse das Problem nicht. Er fragt, warum niemand die Schülerinnen und Schüler nach ihrer Meinung frage, und fordert, die Schulleitung solle die Schülervertretung in die Entscheidung einbeziehen.",
+    c:[{w:"seien", t:"„sind“ → „seien“"},{w:"wolle", t:"„will“ → „wolle“"},{w:"werde", t:"„wird“ → „werde“"},{w:"ihrer", t:"„unserer“ → „ihrer“"},{w:"löse", t:"„löst“ → „löse“"},{w:"warum", t:"Frage mit „warum“ eingeleitet"},{w:"frage", t:"„fragt“ → „frage“ (Verb am Ende)"},{w:"solle|möge", t:"Aufforderung mit „solle“ oder „möge“"},{no:"ich|uns|unserer", t:"keine Pronomen der direkten Rede"}],
+    e:"Aus der Frage wird ein Nebensatz mit „warum“ und ohne Fragezeichen, aus der Aufforderung ein Satz mit „sollen“. „uns“ (die Schülerinnen und Schüler) muss ausgeschrieben werden, damit klar bleibt, wer gemeint ist."},
+  {titel:"Mehr Wildnis im Garten", quelle:"Regionalzeitung, Rubrik Umwelt (erfunden)",
+    text:["Die Biologin Lena Aigner warnt: „Seit 2010 ist die Zahl der Wildbienen in unserer Region um ein Drittel gesunken. Viele Gärten sind zu ordentlich.“",
+      "Ihr Rat: „Lassen Sie eine Ecke einfach wild wachsen!“",
+      "Ob einzelne Gärten überhaupt etwas bewirken? Aigner ist überzeugt: „Jeder Quadratmeter zählt. Gestern habe ich in einem winzigen Innenhof zwölf Bienenarten gezählt.“"],
+    m:"Die Biologin Lena Aigner warnt, seit 2010 sei die Zahl der Wildbienen in ihrer Region um ein Drittel gesunken. Viele Gärten seien zu ordentlich. Sie rät, man solle eine Ecke einfach wild wachsen lassen. Aigner ist überzeugt, jeder Quadratmeter zähle. Am Vortag habe sie in einem winzigen Innenhof zwölf Bienenarten gezählt.",
+    c:[{w:"sei", t:"„ist … gesunken“ → „sei … gesunken“"},{w:"seien", t:"„sind“ → „seien“"},{re:"ihrer Region|der Region", t:"„unserer Region“ angepasst"},{w:"solle|möge", t:"Rat mit „solle“ oder „möge“"},{w:"zähle", t:"„zählt“ → „zähle“"},{re:"am Vortag|am Tag davor|am Tag zuvor", t:"„gestern“ → „am Vortag“"},{no:"ich|unserer|gestern", t:"keine Pronomen und Zeitangaben der direkten Rede"}],
+    e:"Zahlen und Fakten bleiben unverändert, nur Pronomen, Zeitangaben und Verbformen werden angepasst. Die Frage im Artikel ist keine wörtliche Rede und muss nicht umgeformt werden."},
+];
+
+// ---------- Zitieren ----------
+const ZIT_BEILAGE = {
+  titel:"Die Kunst des Wartens", quelle:"Miriam Lechner, Kommentar (erfundener Beispieltext)",
+  zeilen:[
+    "Wer heute an einer Bushaltestelle steht, wartet nicht mehr.",
+    "Er oder sie scrollt, tippt, wischt – und merkt kaum, wie die",
+    "Zeit vergeht. Das Warten, einst eine lästige Pflicht, ist uns",
+    "abhandengekommen. Dabei war es nie bloß verlorene Zeit.",
+    "Wer wartet, beobachtet: das Gesicht gegenüber, den Regen auf",
+    "dem Asphalt, die eigenen Gedanken. Psychologinnen und",
+    "Psychologen nennen diesen Zustand „produktive Langeweile“.",
+    "Aus ihr entstehen Ideen, die im Dauerrauschen der",
+    "Benachrichtigungen keine Chance haben. Ich plädiere deshalb",
+    "nicht für ein Handyverbot an Haltestellen – das wäre",
+    "lächerlich. Ich plädiere für fünf Minuten am Tag, in denen",
+    "wir das Gerät in der Tasche lassen und einfach warten. Die",
+    "Langeweile wird kommen. Halten Sie sie aus. Vielleicht ist",
+    "sie der Anfang von etwas Neuem.",
+  ],
+};
+
+const ZIT_RICHTIG = [
+  {f:"Welche Fassung zitiert Z. 9–11 korrekt?", o:[
+    "Lechner stellt klar: „Ich plädiere deshalb nicht für ein Handyverbot an Haltestellen – das wäre lächerlich“ (Z. 9–11).",
+    "Lechner stellt klar: „Ich plädiere nicht für ein Handyverbot an Haltestellen – das wäre lächerlich“ (Z. 9–11).",
+    "Lechner stellt klar: „Ich plädiere deshalb nicht für ein Handyverbot an Haltestellen – das wäre lächerlich.“",
+    "Lechner stellt klar: „Ich plädiere deshalb nicht für ein Handyverbot an Haltestellen – das sei lächerlich“ (Z. 9–11)."],
+    e:"Nur die erste Fassung ist wörtlich und hat eine Zeilenangabe. In der zweiten fehlt „deshalb“ ohne Auslassungszeichen, in der dritten die Zeilenangabe, in der vierten wurde der Wortlaut in den Konjunktiv gesetzt."},
+  {f:"Z. 5 f. soll gekürzt zitiert werden. Welche Auslassung ist korrekt?", o:[
+    "„Wer wartet, beobachtet: das Gesicht gegenüber […], die eigenen Gedanken“ (Z. 5 f.).",
+    "„Wer wartet, beobachtet: das Gesicht gegenüber, die eigenen Gedanken“ (Z. 5 f.).",
+    "„Wer wartet, beobachtet […] nur die eigenen Gedanken“ (Z. 5 f.).",
+    "„Wer wartet, […] die eigenen Gedanken“ (Z. 5 f.)."],
+    e:"Auslassungen werden mit […] gekennzeichnet. Sie dürfen den Sinn nicht verändern (das ergänzte „nur“ verfälscht ihn) und der Rest muss ein vollständiger Satz bleiben."},
+  {f:"Wie zitiert man Z. 6 f. mit dem Ausdruck in Anführungszeichen?", o:[
+    "„Psychologinnen und Psychologen nennen diesen Zustand ‚produktive Langeweile‘“ (Z. 6 f.).",
+    "„Psychologinnen und Psychologen nennen diesen Zustand „produktive Langeweile““ (Z. 6 f.).",
+    "„Psychologinnen und Psychologen nennen diesen Zustand produktive Langeweile“ (Z. 6 f.).",
+    "„Psychologen nennen diesen Zustand ‚produktive Langeweile‘“ (Z. 6 f.)."],
+    e:"Anführungszeichen im Original werden im Zitat zu einfachen Anführungszeichen ‚…‘. Weglassen darf man sie nicht, und „Psychologinnen und“ darf nicht ohne […] fehlen."},
+  {f:"Welches Teilzitat aus Z. 14 ist richtig eingebaut?", o:[
+    "Für Lechner könnte die Langeweile „der Anfang von etwas Neuem“ (Z. 14) sein.",
+    "Für Lechner könnte die Langeweile „der Anfang von etwas Neuem“ sein.",
+    "Für Lechner könnte die Langeweile der Anfang von etwas Neuem (Z. 14) sein.",
+    "Für Lechner könnte die Langeweile „der Beginn von etwas Neuem“ (Z. 14) sein."],
+    e:"Ein Teilzitat steht wörtlich in Anführungszeichen, mit Zeilenangabe, und passt grammatisch in den eigenen Satz. Wörtlich übernommene Formulierungen ohne Anführungszeichen gelten als nicht gekennzeichnet."},
+  {f:"In Z. 13 ist „sie“ ohne Zusammenhang unklar. Welche Fassung macht es richtig deutlich?", o:[
+    "Lechner appelliert an die Lesenden: „Halten Sie sie [die Langeweile] aus“ (Z. 13).",
+    "Lechner appelliert an die Lesenden: „Halten Sie die Langeweile aus“ (Z. 13).",
+    "Lechner appelliert an die Lesenden: „Halten Sie sie (die Langeweile) aus“ (Z. 13).",
+    "Lechner appelliert an die Lesenden: „Halten Sie sie [die Langeweile] aus.“"],
+    e:"Eigene Ergänzungen stehen in eckigen Klammern. Runde Klammern könnten zum Original gehören, und den Wortlaut einfach zu ändern ist nicht erlaubt."},
+  {f:"Wo stehen Zeilenangabe und Satzpunkt richtig?", o:[
+    "Die Autorin hält fest, das Warten sei „uns abhandengekommen“ (Z. 3 f.).",
+    "Die Autorin hält fest, das Warten sei „uns abhandengekommen.“ (Z. 3 f.)",
+    "Die Autorin hält fest, das Warten sei „uns abhandengekommen“ (Z. 3).",
+    "Die Autorin hält fest, das Warten sei „uns abhandengekommen“ (3 f.)."],
+    e:"Reihenfolge: Zitat — schließendes Anführungszeichen — Klammer mit „Z.“ — Satzpunkt. Das Zitat reicht über zwei Zeilen, daher „Z. 3 f.“."},
+  {f:"Welche Fassung baut das Zitat am besten in eine Analyse ein?", o:[
+    "Mit der Aufzählung „scrollt, tippt, wischt“ (Z. 2) zeigt Lechner, wie mechanisch der Umgang mit dem Handy geworden ist.",
+    "„Er oder sie scrollt, tippt, wischt“ (Z. 2). Das ist eine Aufzählung.",
+    "Lechner schreibt über das Handy. „Er oder sie scrollt, tippt, wischt“ (Z. 2).",
+    "Mit der Aufzählung scrollt, tippt, wischt zeigt Lechner, wie mechanisch der Umgang mit dem Handy geworden ist."],
+    e:"Ein gutes Zitat ist eingeleitet, gekennzeichnet und gedeutet. Ein Zitat allein im Satz („Zitat-Insel“) erklärt nichts, und ohne Anführungszeichen ist es nicht als Zitat erkennbar."},
+];
+
+const ZIT_ZEILE = [
+  {q:"„produktive Langeweile“", o:["(Z. 7)","(Z. 6)","(Z. 6 f.)","(Z. 8)"], a:"(Z. 7)", e:"Der Ausdruck steht vollständig in Zeile 7."},
+  {q:"„Das Warten, einst eine lästige Pflicht“", o:["(Z. 3)","(Z. 2)","(Z. 3 f.)","(Z. 4)"], a:"(Z. 3)", e:"Die Wortgruppe steht ganz in Zeile 3."},
+  {q:"„Ich plädiere für fünf Minuten am Tag“", o:["(Z. 11)","(Z. 9)","(Z. 10 f.)","(Z. 12)"], a:"(Z. 11)", e:"Achtung: „Ich plädiere“ kommt zweimal vor. Diese Stelle steht in Zeile 11."},
+  {q:"„in denen wir das Gerät in der Tasche lassen“", o:["(Z. 11 f.)","(Z. 11)","(Z. 12)","(Z. 11–13)"], a:"(Z. 11 f.)", e:"Das Zitat beginnt in Zeile 11 und endet in Zeile 12: „Z. 11 f.“ (f. = und die folgende Zeile)."},
+  {q:"„Aus ihr entstehen Ideen, die im Dauerrauschen der Benachrichtigungen keine Chance haben“", o:["(Z. 8 f.)","(Z. 8)","(Z. 7–9)","(Z. 9)"], a:"(Z. 8 f.)", e:"Zwei Zeilen: 8 und 9. Dafür steht „Z. 8 f.“ (auch „Z. 8–9“ ist üblich)."},
+  {q:"„Ich plädiere deshalb nicht für ein Handyverbot an Haltestellen – das wäre lächerlich“", o:["(Z. 9–11)","(Z. 9 f.)","(Z. 10)","(Z. 9)"], a:"(Z. 9–11)", e:"Drei Zeilen: Bei mehr als zwei Zeilen gibt man den genauen Bereich an (Z. 9–11). „ff.“ ist ungenau und in der Klausur nicht nötig."},
+];
+
+const ZIT_FORM_OPT = ["Direktes Zitat","Teilzitat","Paraphrase (eigene Worte)","Indirekte Rede (Konjunktiv)"];
+const ZIT_FORM = [
+  {s:"Lechner schreibt: „Die Langeweile wird kommen“ (Z. 12 f.).", a:"Direktes Zitat", e:"Ein ganzer Satz, wörtlich, mit Doppelpunkt eingeleitet."},
+  {s:"Für Lechner ist Warten keine „verlorene Zeit“ (Z. 4).", a:"Teilzitat", e:"Nur eine Wortgruppe ist wörtlich übernommen und in den eigenen Satz eingebaut."},
+  {s:"Die Autorin ist überzeugt, dass kurze handyfreie Pausen neue Gedanken ermöglichen (vgl. Z. 8–12).", a:"Paraphrase (eigene Worte)", e:"Eigene Formulierung, keine Anführungszeichen, Indikativ, Verweis mit „vgl.“."},
+  {s:"Lechner betont, sie wolle kein Handyverbot an Haltestellen (vgl. Z. 9–11).", a:"Indirekte Rede (Konjunktiv)", e:"Redeeinleitung („betont“) und Konjunktiv I („wolle“): eine Wiedergabe mit Distanz."},
+  {s:"Laut Lechner entstünden manche Ideen nur in Momenten der Langeweile (vgl. Z. 7–9).", a:"Indirekte Rede (Konjunktiv)", e:"„laut“ leitet die Wiedergabe ein, „entstünden“ ist Konjunktiv II als Ersatzform für den Plural."},
+  {s:"Lechner rät, man solle „einfach warten“ (Z. 12).", a:"Teilzitat", e:"Der Satz ist indirekte Rede, aber „einfach warten“ ist wörtlich übernommen: ein eingebautes Teilzitat."},
+  {s:"Die Verfasserin hält ein Handyverbot an Haltestellen für unsinnig (vgl. Z. 9–11).", a:"Paraphrase (eigene Worte)", e:"Der Inhalt ist in eigenen Worten zusammengefasst („unsinnig“ statt „lächerlich“)."},
+];
+
+const ZIT_EINBAUEN = [
+  {d:"Baue das Teilzitat „produktive Langeweile“ (Z. 7) in einen eigenen Satz ein, der erklärt, wie Fachleute diesen Zustand nennen.",
+    m:"Lechner verweist darauf, dass Fachleute diesen Zustand als „produktive Langeweile“ (Z. 7) bezeichnen.",
+    c:[{re:"[„\"“»]produktive Langeweile[“\"”«]", t:"Teilzitat wörtlich und in Anführungszeichen"},{re:"\\(Z\\.\\s?7\\)", t:"Zeilenangabe (Z. 7)"}], e:"Das Teilzitat muss grammatisch in deinen Satz passen. Die Zeilenangabe steht direkt danach."},
+  {d:"Schreibe einen Analysesatz zum Teilzitat „scrollt, tippt, wischt“ (Z. 2): Benenne das Stilmittel und erkläre die Wirkung.",
+    m:"Die asyndetische Aufzählung „scrollt, tippt, wischt“ (Z. 2) ahmt die schnellen, gedankenlosen Bewegungen am Bildschirm nach.",
+    c:[{re:"[„\"“»]scrollt, tippt, wischt[“\"”«]", t:"Teilzitat wörtlich und in Anführungszeichen"},{re:"\\(Z\\.\\s?2\\)", t:"Zeilenangabe (Z. 2)"},{re:"Aufzählung|Trikolon|Asyndeton|asyndetisch|Klimax|Akkumulation", t:"Stilmittel benannt"}], e:"Benennen — belegen — Wirkung erklären: Das Zitat ist der Beleg, nicht schon die Analyse."},
+  {d:"Zitiere Z. 11 f. gekürzt: „Ich plädiere für fünf Minuten am Tag, in denen wir das Gerät in der Tasche lassen und einfach warten.“ Lass einen Teil weg und kennzeichne die Auslassung.",
+    m:"Lechner schlägt vor: „Ich plädiere für fünf Minuten am Tag, in denen wir […] einfach warten“ (Z. 11 f.).",
+    c:[{re:"\\[(…|\\.\\.\\.)\\]", t:"Auslassung mit […] gekennzeichnet"},{re:"\\(Z\\.\\s?11", t:"Zeilenangabe beginnt mit Z. 11"}], e:"Die Auslassung darf den Sinn nicht ändern; der verbleibende Satz muss grammatisch vollständig sein."},
+  {d:"Zitiere „Halten Sie sie aus.“ (Z. 13) so, dass klar wird, wofür „sie“ steht.",
+    m:"Am Ende wendet sich die Autorin direkt an die Lesenden: „Halten Sie sie [die Langeweile] aus“ (Z. 13).",
+    c:[{re:"\\[[^\\]]*Langeweile[^\\]]*\\]", t:"Ergänzung in eckigen Klammern: [die Langeweile]"},{re:"\\(Z\\.\\s?13\\)", t:"Zeilenangabe (Z. 13)"}], e:"Eigene Ergänzungen stehen in eckigen Klammern, damit man sie vom Original unterscheiden kann."},
+  {d:"Gib Z. 1–4 in eigenen Worten wieder (Paraphrase) und verweise mit „vgl.“ auf die Zeilen.",
+    m:"Lechner stellt fest, dass Menschen an Haltestellen kaum noch bewusst warten, sondern die Zeit mit dem Handy überbrücken (vgl. Z. 1–4).",
+    c:[{re:"vgl\\.\\s?Z\\.\\s?1", t:"Verweis (vgl. Z. 1–4)"},{no:"abhandengekommen|scrollt, tippt, wischt|lästige Pflicht", t:"keine wörtlichen Formulierungen aus dem Text", raw:true},{re:"^[^„\"“»]*$", t:"keine Anführungszeichen (Paraphrase)"}], e:"Bei der Paraphrase formulierst du selbst. Wörtliche Wendungen müssten als Zitat gekennzeichnet werden."},
+];
+
+// ---------- Zeitplan ----------
+const ZP_UMFANG = [
+  {v:300, l:"270–330 Wörter"},
+  {v:450, l:"405–495 Wörter"},
+  {v:600, l:"540–660 Wörter"},
+];
+const ZP_PHASEN = [
+  {k:"lesen", l:"Lesen & markieren", anteil:.2},
+  {k:"planen", l:"Planen", anteil:.15},
+  {k:"schreiben", l:"Schreiben", anteil:.5},
+  {k:"ueberarbeiten", l:"Überarbeiten", anteil:.15},
+];
+
+(function initIndirektZitieren(){
+  const $ = id => document.getElementById(id);
+  if (!$('irPanel')) return;
+
+  function shuffle(arr){
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+  const gap = s => esc(s).replace('___', '<span class="ir-gap" aria-label="Lücke">___</span>');
+  const OK = '<b class="fb-ok">✓ Richtig.</b> ';
+  const NO = '<b class="fb-no">✗ Nicht ganz.</b> ';
+
+  // ---------- Konjugationstabelle ----------
+  let verb = 0;
+  function renderVerb(){
+    const v = IR_VERBEN[verb];
+    $('irVerbChips').innerHTML = IR_VERBEN.map((x, i) => `<button type="button" class="fchip${i === verb ? ' active' : ''}" aria-pressed="${i === verb}" data-v="${i}">${esc(x.inf)}</button>`).join('');
+    $('irVerbChips').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { verb = parseInt(b.dataset.v, 10); renderVerb(); }));
+    $('irTable').innerHTML = `
+      <caption>Konjugation von „${esc(v.inf)}“</caption>
+      <thead><tr><th scope="col">Person</th><th scope="col">Indikativ</th><th scope="col"><abbr title="Konjunktiv I">Konj. I</abbr></th><th scope="col"><abbr title="Konjunktiv II">Konj. II</abbr></th><th scope="col">Indirekte Rede</th></tr></thead>
+      <tbody>${IR_PERSONEN.map((p, i) => {
+        const ersatz = v.ir[i] === 2;
+        return `<tr>
+          <th scope="row">${esc(p)}</th>
+          <td>${esc(v.ind[i])}</td>
+          <td${ersatz ? ' class="same" title="gleich wie der Indikativ"' : ''}>${esc(v.k1[i])}${ersatz ? '<span class="sr"> (gleich wie Indikativ)</span>' : ''}</td>
+          <td>${esc(v.k2[i])}</td>
+          <td class="ir-use${ersatz ? ' ersatz' : ''}"><b>${esc(v.alt && v.alt[i] ? v.alt[i] : (ersatz ? v.k2[i] : v.k1[i]))}</b>${ersatz ? ' <span class="ir-badge" title="Ersatzform">Ersatz</span>' : ''}</td>
+        </tr>`;}).join('')}</tbody>`;
+    $('irVerbNote').innerHTML = `<p><b>Vergangenheit:</b> ${esc(v.verg)}</p><p><b>Zukunft:</b> ${esc(v.zuk)}</p><p class="ir-hinweis">${esc(v.hinweis)}</p>`;
+  }
+  renderVerb();
+
+  // ---------- Bausteine für Übungen ----------
+  function makeChoice(panel, items, again){
+    let qi = 0, score = 0;
+    function render(){
+      if (qi >= items.length){
+        panel.innerHTML = `<div class="quiz-done"><div class="big">${score} / ${items.length}</div><p>richtig.</p><button class="quiz-restart" type="button" data-act="again" style="margin-top:14px;">Neue Runde</button></div>`;
+        panel.querySelector('[data-act="again"]').addEventListener('click', again);
+        return;
+      }
+      const it = items[qi]; let answered = false;
+      panel.innerHTML = `
+        <div class="quiz-progress"><span>Aufgabe ${qi + 1} von ${items.length}</span><span data-r="score">${score} richtig bisher</span></div>
+        ${it.prompt}
+        <div class="quiz-options${it.long ? ' one' : ''}">${it.options.map((o, i) => `<button class="quiz-option" type="button" data-i="${i}">${esc(o)}</button>`).join('')}</div>
+        <div class="quiz-feedback" data-r="fb" aria-live="polite"></div>
+        <div class="quiz-actions"><button class="quiz-restart" type="button" data-act="reset">Von vorn</button><button class="quiz-next" type="button" data-act="next" disabled>Weiter →</button></div>`;
+      const btns = Array.from(panel.querySelectorAll('.quiz-option'));
+      const fb = panel.querySelector('[data-r="fb"]'), next = panel.querySelector('[data-act="next"]');
+      btns.forEach(b => b.addEventListener('click', () => {
+        if (answered) return; answered = true;
+        const chosen = it.options[parseInt(b.dataset.i, 10)];
+        btns.forEach(x => { x.disabled = true; if (it.options[parseInt(x.dataset.i, 10)] === it.correct) x.classList.add('correct'); });
+        const ok = chosen === it.correct;
+        if (ok) score++; else b.classList.add('wrong');
+        fb.innerHTML = (ok ? OK : NO + 'Richtig ist: <b>' + esc(it.correct) + '</b>. ') + it.feedback;
+        fb.classList.add('show');
+        next.disabled = false; next.focus({preventScroll:true});
+        panel.querySelector('[data-r="score"]').textContent = score + ' richtig bisher';
+      }));
+      next.addEventListener('click', () => { qi++; render(); panel.querySelector('.quiz-option')?.focus({preventScroll:true}); });
+      panel.querySelector('[data-act="reset"]').addEventListener('click', again);
+    }
+    render();
+  }
+
+  // Prüfpunkte für freie Eingaben
+  const L = '\\p{L}';
+  function testCheck(c, text){
+    if (c.w) return new RegExp('(?<!' + L + ')(?:' + c.w + ')(?!' + L + ')', 'iu').test(text);
+    if (c.no) return !(c.raw ? new RegExp(c.no, 'iu') : new RegExp('(?<!' + L + ')(?:' + c.no + ')(?!' + L + ')', 'iu')).test(text);
+    return new RegExp(c.re, 'iu').test(text);
+  }
+  // Satzanfang (Redeeinleitung) aus der Prüfung herausnehmen, damit z. B. „sie“ in „Die Schülerin fragt“ nicht zählt
+  function makeInput(panel, items, opts){
+    let qi = 0, solved = 0;
+    function render(){
+      if (qi >= items.length){
+        panel.innerHTML = `<div class="quiz-done"><div class="big">${solved} / ${items.length}</div><p>Aufgaben mit allen Prüfpunkten erfüllt.</p><button class="quiz-restart" type="button" data-act="again" style="margin-top:14px;">Noch einmal</button></div>`;
+        panel.querySelector('[data-act="again"]').addEventListener('click', () => { qi = 0; solved = 0; render(); });
+        return;
+      }
+      const it = items[qi]; let checked = false;
+      const uid = panel.id + '-in';
+      panel.innerHTML = `
+        <div class="quiz-progress"><span>Aufgabe ${qi + 1} von ${items.length}</span><span data-r="score">${solved} vollständig</span></div>
+        ${opts.prompt(it)}
+        <label class="g-label" for="${uid}" style="margin-top:14px;">${esc(opts.label)}</label>
+        <textarea id="${uid}" class="scan-input ir-input" rows="${opts.rows || 3}" spellcheck="true" placeholder="${esc(opts.placeholder)}"></textarea>
+        <div class="quiz-feedback" data-r="fb" aria-live="polite"></div>
+        <div class="quiz-actions"><button class="quiz-restart" type="button" data-act="show">Nur Musterlösung zeigen</button><span class="ir-btns"><button class="quiz-next" type="button" data-act="check">Prüfen</button> <button class="quiz-next" type="button" data-act="next" disabled>Weiter →</button></span></div>`;
+      const ta = panel.querySelector('textarea'), fb = panel.querySelector('[data-r="fb"]');
+      const next = panel.querySelector('[data-act="next"]'), check = panel.querySelector('[data-act="check"]');
+      const muster = () => `<div class="ir-muster"><span class="g-label">Musterlösung</span>${esc(it.m)}</div><p class="ir-erkl">${esc(it.e)}</p>`;
+      check.addEventListener('click', () => {
+        const raw = ta.value.trim();
+        if (!raw){ fb.innerHTML = 'Schreib zuerst deine Lösung in das Feld.'; fb.classList.add('show'); ta.focus(); return; }
+        const text = opts.strip ? opts.strip(raw, it) : raw;
+        const res = it.c.map(c => ({t:c.t, ok:testCheck(c, text)}));
+        const all = res.every(r => r.ok);
+        if (all && !checked) solved++;
+        checked = true;
+        fb.innerHTML = (all ? OK + 'Alle Prüfpunkte erfüllt.' : NO + (res.filter(r => r.ok).length) + ' von ' + res.length + ' Prüfpunkten erfüllt.') +
+          `<ul class="chk-list">${res.map(r => `<li class="${r.ok ? 'ok' : 'bad'}"><span class="sr">${r.ok ? 'erfüllt: ' : 'fehlt: '}</span>${esc(r.t)}</li>`).join('')}</ul>` +
+          muster() + '<p class="ir-note">Die automatische Prüfung sucht nur nach den wichtigsten Formen. Vergleiche deinen Text auch selbst mit der Musterlösung.</p>';
+        fb.classList.add('show');
+        next.disabled = false;
+        panel.querySelector('[data-r="score"]').textContent = solved + ' vollständig';
+      });
+      panel.querySelector('[data-act="show"]').addEventListener('click', () => {
+        fb.innerHTML = muster(); fb.classList.add('show'); next.disabled = false;
+      });
+      next.addEventListener('click', () => { qi++; render(); });
+    }
+    render();
+  }
+
+  // Redeeinleitung bis zum ersten Komma/Doppelpunkt nicht prüfen (dort stehen oft „sie“, „Die …“ usw.)
+  const stripIntro = (text) => { const m = text.match(/^[^,:]*[,:]\s*/); return m ? text.slice(m[0].length) : text; };
+
+  function makeTabs(tabsEl, hintEl, modes, onChange){
+    let cur = modes[0].id;
+    function render(){
+      tabsEl.innerHTML = modes.map(m => `<button type="button" role="tab" aria-selected="${m.id === cur}" class="fchip mode-tab${m.id === cur ? ' active' : ''}" data-m="${m.id}">${esc(m.label)}</button>`).join('');
+      tabsEl.querySelectorAll('.mode-tab').forEach(b => b.addEventListener('click', () => { cur = b.dataset.m; render(); onChange(cur); }));
+      hintEl.textContent = modes.find(m => m.id === cur).hint;
+    }
+    render(); onChange(cur);
+  }
+
+  // ---------- Übungen Indirekte Rede ----------
+  const irPanel = $('irPanel');
+  const gapItems = (list, frage) => shuffle(list).map(q => ({
+    prompt: (q.d ? '<p class="ir-direkt"><span class="g-label">Direkte Rede</span>' + esc(q.d) + '</p>' : '') +
+      (q.k ? '<p class="ir-direkt"><span class="g-label">Situation</span>' + esc(q.k) + '</p>' : '') +
+      '<div class="quiz-sentence">' + gap(q.s) + '</div><p class="quiz-question">' + frage + '</p>',
+    options: shuffle(q.o), correct: q.a, feedback: esc(q.e),
+  }));
+  const IR_MODES = [
+    {id:'konj1', label:'Konjunktiv I (' + IR_KONJ1.length + ')', hint:'Die richtige Form für die Lücke wählen.', run: () => makeChoice(irPanel, gapItems(IR_KONJ1, 'Welche Form gehört in die Lücke?'), IR_RUN.konj1)},
+    {id:'ersatz', label:'Ersatzform (' + IR_ERSATZ.length + ')', hint:'Konjunktiv I, Konjunktiv II oder würde-Form? Achtung, nicht immer braucht es eine Ersatzform.', run: () => makeChoice(irPanel, gapItems(IR_ERSATZ, 'Welche Form ist in der indirekten Rede richtig?'), IR_RUN.ersatz)},
+    {id:'umwandeln', label:'Umwandeln (' + IR_UMWANDELN.length + ')', hint:'Den Satz selbst in indirekte Rede setzen. Danach erscheinen Prüfpunkte und Musterlösung.', run: () => makeInput(irPanel, IR_UMWANDELN, {
+      prompt: it => '<div class="quiz-sentence">' + esc(it.d) + '</div><p class="quiz-question">Setze den Satz in die indirekte Rede.</p>',
+      label:'Deine Lösung', placeholder:'z. B. Die Schulärztin sagt, …', strip: stripIntro })},
+    {id:'verschiebung', label:'Pronomen & Zeit (' + IR_VERSCHIEBUNG.length + ')', hint:'Pronomen, Orts- und Zeitangaben richtig verschieben.', run: () => makeChoice(irPanel, gapItems(IR_VERSCHIEBUNG, 'Was gehört in die Lücke?'), IR_RUN.verschiebung)},
+    {id:'fehler', label:'Fehler finden (' + IR_FEHLER.length + ')', hint:'In jedem Satz steckt genau ein Fehler. Den fehlerhaften Teil anklicken.', run: () => mountFehler()},
+    {id:'einleitung', label:'Redeeinleitung (' + IR_EINLEITUNG.length + ')', hint:'Das Verb wählen, das zur Absicht der sprechenden Person passt.', run: () => makeChoice(irPanel, gapItems(IR_EINLEITUNG, 'Welche Redeeinleitung passt?'), IR_RUN.einleitung)},
+    {id:'zeitung', label:'Zeitungstext (' + IR_ZEITUNG.length + ')', hint:'Einen kurzen, erfundenen Zeitungsartikel in indirekter Rede wiedergeben, wie in einer Zusammenfassung.', run: () => makeInput(irPanel, IR_ZEITUNG, {
+      prompt: it => `<div class="grundlage ir-zeitung"><div class="g-head"><b>${esc(it.titel)}</b><span>${esc(it.quelle)}</span></div>${it.text.map(p => `<p>${esc(p)}</p>`).join('')}</div><p class="quiz-question">Gib alle Aussagen in indirekter Rede wieder. Namen und Fakten bleiben, Pronomen, Zeitangaben und Verbformen ändern sich.</p>`,
+      label:'Deine Wiedergabe', placeholder:'Bürgermeisterin Eva Brandner kündigte an, …', rows:8 })},
+  ];
+  const IR_RUN = {};
+  IR_MODES.forEach(m => { IR_RUN[m.id] = m.run; });
+
+  function mountFehler(){
+    const items = shuffle(IR_FEHLER);
+    let qi = 0, score = 0;
+    function render(){
+      if (qi >= items.length){
+        irPanel.innerHTML = `<div class="quiz-done"><div class="big">${score} / ${items.length}</div><p>Fehler gefunden.</p><button class="quiz-restart" type="button" data-act="again" style="margin-top:14px;">Neue Runde</button></div>`;
+        irPanel.querySelector('[data-act="again"]').addEventListener('click', mountFehler);
+        return;
+      }
+      const it = items[qi]; let answered = false;
+      irPanel.innerHTML = `
+        <div class="quiz-progress"><span>Satz ${qi + 1} von ${items.length}</span><span data-r="score">${score} richtig bisher</span></div>
+        <p class="quiz-question">Welcher Teil des Satzes ist falsch?</p>
+        <div class="ir-segs">${it.t.map((t, i) => `<button type="button" class="ir-seg" data-i="${i}">${esc(t)}</button>`).join(' ')}</div>
+        <div class="quiz-feedback" data-r="fb" aria-live="polite"></div>
+        <div class="quiz-actions"><button class="quiz-restart" type="button" data-act="reset">Von vorn</button><button class="quiz-next" type="button" data-act="next" disabled>Weiter →</button></div>`;
+      const segs = Array.from(irPanel.querySelectorAll('.ir-seg'));
+      const fb = irPanel.querySelector('[data-r="fb"]'), next = irPanel.querySelector('[data-act="next"]');
+      segs.forEach(b => b.addEventListener('click', () => {
+        if (answered) return; answered = true;
+        const i = parseInt(b.dataset.i, 10), ok = i === it.f;
+        segs.forEach(x => { x.disabled = true; });
+        segs[it.f].classList.add('correct');
+        if (ok) score++; else b.classList.add('wrong');
+        const fixed = it.t.map((t, j) => j === it.f ? '<mark>' + esc(it.k) + '</mark>' : esc(t)).join(' ');
+        fb.innerHTML = (ok ? OK : NO + 'Der Fehler steckt in „' + esc(it.t[it.f]) + '“. ') + '<span class="ir-fix">Richtig: ' + fixed + '</span> ' + esc(it.e);
+        fb.classList.add('show'); next.disabled = false; next.focus({preventScroll:true});
+        irPanel.querySelector('[data-r="score"]').textContent = score + ' richtig bisher';
+      }));
+      next.addEventListener('click', () => { qi++; render(); });
+      irPanel.querySelector('[data-act="reset"]').addEventListener('click', mountFehler);
+    }
+    render();
+  }
+
+  makeTabs($('irTabs'), $('irHint'), IR_MODES, id => IR_RUN[id]());
+  const irTotal = IR_KONJ1.length + IR_ERSATZ.length + IR_UMWANDELN.length + IR_VERSCHIEBUNG.length + IR_FEHLER.length + IR_EINLEITUNG.length + IR_ZEITUNG.length;
+  $('irCount').textContent = irTotal;
+
+  // ---------- Zitieren ----------
+  const beilage = `<div class="grundlage"><div class="g-head"><b>${esc(ZIT_BEILAGE.titel)}</b><span>${esc(ZIT_BEILAGE.quelle)}</span></div>
+    <ol class="g-lines">${ZIT_BEILAGE.zeilen.map((z, i) => `<li><span class="zn">${i + 1}</span><span>${esc(z)}</span></li>`).join('')}</ol></div>`;
+  $('zitBeilage').innerHTML = beilage;
+  $('zitBeilage2').innerHTML = beilage;
+
+  const zitPanel = $('zitPanel');
+  const ZIT_MODES = [
+    {id:'richtig', label:'Richtig zitiert? (' + ZIT_RICHTIG.length + ')', hint:'Von vier Fassungen ist genau eine korrekt zitiert.', run: () => makeChoice(zitPanel, shuffle(ZIT_RICHTIG).map(q => ({
+      prompt:'<p class="quiz-question" style="margin-top:0;">' + esc(q.f) + '</p>', options: shuffle(q.o), correct: q.o[0], long:true, feedback: esc(q.e) })), ZIT_RUN.richtig)},
+    {id:'zeile', label:'Zeilenangabe (' + ZIT_ZEILE.length + ')', hint:'In der Textbeilage nachsehen und die richtige Zeilenangabe wählen.', run: () => makeChoice(zitPanel, shuffle(ZIT_ZEILE).map(q => ({
+      prompt:'<div class="quiz-sentence">' + esc(q.q) + '</div><p class="quiz-question">Welche Zeilenangabe gehört zu diesem Zitat?</p>', options: shuffle(q.o), correct: q.a, feedback: esc(q.e) })), ZIT_RUN.zeile)},
+    {id:'form', label:'Zitat oder Paraphrase? (' + ZIT_FORM.length + ')', hint:'Erkennen, wie die Textstelle wiedergegeben wird.', run: () => makeChoice(zitPanel, shuffle(ZIT_FORM).map(q => ({
+      prompt:'<div class="quiz-sentence">' + esc(q.s) + '</div><p class="quiz-question">Welche Form der Wiedergabe liegt vor?</p>', options: ZIT_FORM_OPT, correct: q.a, feedback: esc(q.e) })), ZIT_RUN.form)},
+    {id:'einbauen', label:'Selbst zitieren (' + ZIT_EINBAUEN.length + ')', hint:'Selbst zitieren oder paraphrasieren. Danach erscheinen Prüfpunkte und Musterlösung.', run: () => makeInput(zitPanel, ZIT_EINBAUEN, {
+      prompt: it => '<p class="quiz-question" style="margin-top:0;">' + esc(it.d) + '</p>',
+      label:'Dein Satz', placeholder:'Lechner …', rows:3 })},
+  ];
+  const ZIT_RUN = {};
+  ZIT_MODES.forEach(m => { ZIT_RUN[m.id] = m.run; });
+  makeTabs($('zitTabs'), $('zitHint'), ZIT_MODES, id => ZIT_RUN[id]());
+  $('zitCount').textContent = ZIT_RICHTIG.length + ZIT_ZEILE.length + ZIT_FORM.length + ZIT_EINBAUEN.length;
+})();
+
+// ---------- Zeitplaner ----------
+(function initZeitplan(){
+  const $ = id => document.getElementById(id);
+  const form = $('zpForm');
+  if (!form) return;
+  const sel = (id, def) => { $(id).innerHTML = ZP_UMFANG.map(u => `<option value="${u.v}"${u.v === def ? ' selected' : ''}>${esc(u.l)}</option>`).join(''); };
+  sel('zpT1', 450); sel('zpT2', 600);
+  const fmt = m => { m = ((m % 1440) + 1440) % 1440; return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'); };
+  const r5 = x => Math.max(5, Math.round(x / 5) * 5);
+
+  function plan(){
+    let total = parseInt($('zpTotal').value, 10);
+    if (isNaN(total)) total = 300;
+    total = Math.min(600, Math.max(120, total));
+    const [h, m] = ($('zpStart').value || '08:00').split(':').map(Number);
+    const start = (h || 0) * 60 + (m || 0);
+    const w1 = parseInt($('zpT1').value, 10), w2 = parseInt($('zpT2').value, 10);
+    const auswahl = r5(total * 0.05), kontrolle = r5(total * 0.035);
+    const rest = total - auswahl - kontrolle;
+    // Gewicht: Wortzahl + fester Anteil für Lesen und Planen der Textbeilage
+    const g1 = w1 + 150, g2 = w2 + 150;
+    const t1 = r5(rest * g1 / (g1 + g2)), t2 = rest - t1;
+    const phasen = (t, n) => {
+      const p = ZP_PHASEN.map(ph => ({l:'Text ' + n + ': ' + ph.l, k:ph.k, t:r5(t * ph.anteil), text:n}));
+      const sum = p.reduce((a, b) => a + b.t, 0);
+      p.find(x => x.k === 'schreiben').t += t - sum;
+      return p;
+    };
+    const rows = [{l:'Aufgabenpakete lesen und eines wählen', k:'auswahl', t:auswahl}]
+      .concat(phasen(t1, 1), phasen(t2, 2), [{l:'Gesamtkontrolle beider Texte', k:'kontrolle', t:kontrolle}]);
+    let cur = start;
+    rows.forEach(r => { r.von = cur; cur += r.t; r.bis = cur; });
+
+    $('zpBar').innerHTML = rows.map(r => `<span class="zp-seg zp-${r.k}${r.text ? ' zp-t' + r.text : ''}" style="flex-grow:${r.t}" title="${esc(r.l)}: ${r.t} Min."></span>`).join('');
+    $('zpTable').innerHTML = `<caption class="sr">Zeitplan mit Uhrzeiten</caption><thead><tr><th scope="col">Phase</th><th scope="col"><abbr title="Minuten">Min.</abbr></th><th scope="col">Uhrzeit</th></tr></thead><tbody>` +
+      rows.map(r => `<tr class="${r.text ? 'zp-row-t' + r.text : ''}"><th scope="row"><span class="zp-dot zp-${r.k}${r.text ? ' zp-t' + r.text : ''}" aria-hidden="true"></span>${esc(r.l)}</th><td>${r.t}</td><td>${fmt(r.von)}–${fmt(r.bis)}</td></tr>`).join('') +
+      `</tbody><tfoot><tr><th scope="row">Gesamt</th><td>${total}</td><td>${fmt(start)}–${fmt(start + total)}</td></tr></tfoot>`;
+    $('zpSummary').textContent = 'Text 1: ' + t1 + ' Minuten, Text 2: ' + t2 + ' Minuten. Ende: ' + fmt(start + total) + ' Uhr.';
+  }
+  form.addEventListener('input', plan);
+  form.addEventListener('change', plan);
+  form.addEventListener('submit', e => e.preventDefault());
+  plan();
 })();
 
 // Text untersuchen: mustergestützte Vorschläge für Stilmittel (läuft komplett im Browser, keine Daten verlassen die Seite)
