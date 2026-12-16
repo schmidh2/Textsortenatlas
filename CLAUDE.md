@@ -1,6 +1,6 @@
 # Textsortenatlas – Projektnotizen (Übergabe)
 
-Nachschlagewerk zu den 7 Matura-Textsorten in Österreich (Deutsch, SRDP). Eine einzige, in sich geschlossene Datei: `index.html` (HTML + CSS + JS, keine Build-Schritte, nur Google Fonts extern).
+Nachschlagewerk zu den 7 Matura-Textsorten in Österreich (Deutsch, SRDP). Eine einzige, in sich geschlossene Datei: `index.html` (HTML + CSS + JS, keine Build-Schritte, keine externen Anfragen: Schriften seit 16.12.2026 eingebettet).
 
 ## Zweck dieses Zweigs (`homepage`)
 Variante für die Einbindung in eine Homepage (statt Teams-Tab). Der Zweig `main` bleibt unverändert der Stand für Teams/GitHub Pages. Hier frei umbauen (z. B. Iframe-Einbindung, Header/Footer anpassen, Navigation, Zoom-Buttons entfernen).
@@ -32,3 +32,10 @@ Es gibt eine Artifact-Kopie in claude.ai (nur Ansicht, nicht das Original): http
 - Eigene Webadresse: https://schmidh2.github.io/Textsortenatlas-Homepage/ (Repo `schmidh2/Textsortenatlas-Homepage`, Remote `homepage-site`, Pages aus dessen `main`).
 - Inhaltliche Änderungen kommen auf `main` (Teams-Version) und werden mit `./sync-homepage.sh` in `homepage` übernommen und veröffentlicht. Bei Konflikten bricht das Skript ab, ohne etwas zu verändern.
 - Design (CSS, Kopfzeile) nur auf `homepage` ändern, Inhalte (Datenobjekte im Skript) nur auf `main`, dann gibt es kaum Konflikte.
+
+## Pflichtpunkte Datenschutz und Barrierefreiheit (seit 16.12.2026, auf `main` und `homepage`)
+- Schriften als `data:`-URLs eingebettet (main: Fraunces, Public Sans, IBM Plex Mono, Caveat; homepage: Fira Sans, Ubuntu, Caveat), keine Anfrage an Google Fonts.
+- Kontrast: homepage `--accent` `#0072AE` (vorher `#009FE3`), `--ink-faint` `#6B6B6B`, Reiter mit dunkler Schrift auf hellen Tönen; main `--ink-faint` `#5F6672` (hell) und `#8A93A1` (dunkel).
+- Quiz-Rückmeldung mit ✓/✗, Sprunglink „Zum Inhalt springen“ (`main#inhalt`).
+- Im Fußtext ein aufklappbarer Abschnitt „Datenschutz und Offenlegung“ (`#datenschutz`). Offenlegung: Mag. Harald Schmidt, Pressbaum (am 16.12.2026 bestätigt).
+- Diese Änderungen betreffen auf beiden Zweigen dieselben Stellen (Kopf des `<style>`, Fußtext). Beim nächsten `./sync-homepage.sh` kann es deshalb einen Konflikt geben: dann von Hand zusammenführen, auf `homepage` die eigenen Schriften und Farben behalten.
