@@ -688,6 +688,21 @@
   @media (max-width:520px){ .zp-table tbody th{ padding-left:24px; } .zp-table tbody th .zp-dot{ left:8px; } }
   .zp-table tfoot th, .zp-table tfoot td{ font-weight:700; color:var(--ink); background:var(--surface-2); }
 
+  /* ---------- Kopfzeile: alle Reiter sichtbar ---------- */
+  /* Breite Fenster: Reiter brechen in eine zweite Zeile um, statt unsichtbar rechts hinauszulaufen. */
+  @media (min-width:1000px){
+    nav.chips{ flex-wrap:wrap; justify-content:flex-end; overflow-x:visible; min-width:0; }
+    section.block, details.ts, .xsec .subhead, .xsec .panel[id]{ scroll-margin-top:124px; }
+  }
+  /* Schmalere Fenster: waagrecht wischen bzw. scrollen, mit dünner Leiste als Hinweis. */
+  @media (max-width:999px){
+    nav.chips{ scrollbar-width:thin; padding-bottom:6px; padding-right:48px;
+      -webkit-mask-image:linear-gradient(to right, #000 calc(100% - 56px), transparent);
+      mask-image:linear-gradient(to right, #000 calc(100% - 56px), transparent); }
+    nav.chips::-webkit-scrollbar{ display:block; height:4px; }
+    nav.chips::-webkit-scrollbar-thumb{ background:var(--ink-faint); border-radius:4px; }
+  }
+
   /* ---------- Footer ---------- */
   footer{ padding:40px 0 60px; }
   footer p{ font-size:.85rem; color:var(--ink-faint); max-width:60ch; line-height:1.6; }
