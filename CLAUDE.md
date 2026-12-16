@@ -14,6 +14,13 @@ Variante für die Einbindung in eine Homepage (statt Teams-Tab). Der Zweig `main
 ## Aufbau von index.html
 Datenobjekte im `<script>`: `OPERATOREN`/`NIVEAUS`, `KRITERIEN`, `VERGLEICH` (Vergleichsmatrix), `WORDBANK` u. a. (Sprachbaukasten), `STILMITTEL`/`QUIZ`/`ANALYSE`/`TEXTTRAINING` (Stilmittel und fünf Übungsformen), `TEXTSORTEN` (die 7 Karten), `TRAINING`/`QUELLEN` (Übungsaufträge, Musterlösungen mit Randnotizen, Selbstcheck, Quellenlinks). Die Seite wird per JS aus diesen Daten gerendert. Design: Tokens als CSS-Variablen (hell/dunkel), Schriften Fraunces, Public Sans, IBM Plex Mono, Caveat.
 
+## Indirekte Rede, Zitieren, Zeitplan (seit 16.12.2026, auf `main` und `homepage`)
+- Drei eigene Abschnitte nach „Stilmittel“, mit Reitern in der Kopfzeile: `#indirekt`, `#zitieren`, `#zeitplan`. Erklärteile stehen als HTML im Abschnitt, Übungen und Tabelle kommen aus Datenobjekten.
+- Daten: `IR_VERBEN` (Konjugationstabelle; `ir` 1 = Konjunktiv I, 2 = Ersatzform; `alt` für Sonderanzeige), `IR_KONJ1`, `IR_ERSATZ`, `IR_VERSCHIEBUNG`, `IR_EINLEITUNG` (Lückensätze, `o` Optionen, `a` Lösung, `e` Erklärung), `IR_FEHLER` (Satzteile `t`, falscher Teil `f`, Korrektur `k`), `IR_UMWANDELN`, `IR_ZEITUNG`, `ZIT_EINBAUEN` (Eingabe mit Musterlösung `m` und Prüfpunkten `c`), `ZIT_BEILAGE` (Textbeilage mit Zeilen), `ZIT_RICHTIG` (erste Option ist die richtige, wird gemischt), `ZIT_ZEILE`, `ZIT_FORM`, `ZP_UMFANG`/`ZP_PHASEN` (Zeitplaner).
+- Prüfpunkte bei Eingaben: `{w:"sei|seien"}` = eines dieser Wörter muss vorkommen, `{no:"ich|bin"}` = darf nicht vorkommen, `{re:"…"}` = regulärer Ausdruck. Bei „Umwandeln“ wird die Redeeinleitung bis zum ersten Komma/Doppelpunkt nicht geprüft. Neue Aufgaben immer mit der eigenen Musterlösung testen (alle Prüfpunkte müssen ✓ zeigen).
+- Logik: `initIndirektZitieren` (gemeinsame Bausteine `makeChoice`, `makeInput`, `makeTabs`) und `initZeitplan`. Die Aufgabenzahlen im Text (`#irCount`, `#zitCount`) werden automatisch gesetzt.
+- Alle Beispielsätze, die Zeitungstexte und die Textbeilage „Die Kunst des Wartens“ (Miriam Lechner) sind erfunden.
+
 ## Wichtige Erkenntnisse (nicht noch einmal einbauen)
 - Kein `overflow-x:hidden` auf html/body (schneidet Inhalt ab). Raster mit `minmax(0,1fr)` bzw. `minmax(min(Xpx,100%),1fr)` bauen. `overflow-wrap:anywhere` nur auf `main`, nicht auf den Header (zerbricht das Logo).
 - In Teams-Tabs (Iframe) wird die Breite manchmal erst nach einem Fenster-Resize korrekt gesetzt und Pinch-Zoom ist blockiert. Deshalb gibt es eigene Zoom-Buttons (`#zoomwrap` + `.zoom-controls`). Für eine Homepage-Einbindung eventuell entfernen.
@@ -32,6 +39,7 @@ Es gibt eine Artifact-Kopie in claude.ai (nur Ansicht, nicht das Original): http
 - Eigene Webadresse: https://schmidh2.github.io/Textsortenatlas-Homepage/ (Repo `schmidh2/Textsortenatlas-Homepage`, Remote `homepage-site`, Pages aus dessen `main`).
 - Inhaltliche Änderungen kommen auf `main` (Teams-Version) und werden mit `./sync-homepage.sh` in `homepage` übernommen und veröffentlicht. Bei Konflikten bricht das Skript ab, ohne etwas zu verändern.
 - Design (CSS, Kopfzeile) nur auf `homepage` ändern, Inhalte (Datenobjekte im Skript) nur auf `main`, dann gibt es kaum Konflikte.
+- Auf `main` läuft zusätzlich die GitHub-Action `.github/workflows/sync-homepage.yml`: Jeder Push auf `main` führt `main` selbst in `homepage` zusammen und veröffentlicht die Homepage. Schlägt sie fehl (Konflikt), von Hand zusammenführen. Wer `homepage` lokal schon zusammengeführt hat, holt nach dem Push auf `main` zuerst `origin/homepage` (`git pull --no-rebase origin homepage`) und ruft erst dann `./sync-homepage.sh` auf.
 
 ## Pflichtpunkte Datenschutz und Barrierefreiheit (seit 16.12.2026, auf `main` und `homepage`)
 - Schriften als `data:`-URLs eingebettet (main: Fraunces, Public Sans, IBM Plex Mono, Caveat; homepage: Fira Sans, Ubuntu, Caveat), keine Anfrage an Google Fonts.
