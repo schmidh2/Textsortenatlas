@@ -36,18 +36,28 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git fetch origin main
           if ! git merge --no-commit --no-ff origin/main; then
+            # Ohne begonnenen Merge ist etwas anderes schiefgegangen.
+            git rev-parse -q --verify MERGE_HEAD >/dev/null || exit 1
+          fi
+          # .github/workflows gehört nicht zur Homepage-Variante (nur main
+          # braucht die CI) und würde ohne "workflow"-Scope im PAT den
+          # Cross-Repo-Push unten verhindern. Ändert main dort etwas, meldet
+          # git einen Konflikt, der sich durch das Entfernen erledigt.
+          git rm -r -f -q --ignore-unmatch .github
+          rm -rf .github
+          if [ -n "$(git diff --name-only --diff-filter=U)" ]; then
             git merge --abort
             echo "::error::Merge-Konflikt zwischen main und homepage. Bitte manuell lösen (z. B. Claude bitten, den Konflikt im Branch 'homepage' aufzulösen)."
             exit 1
           fi
-          # .github/workflows gehört nicht zur Homepage-Variante (nur main
-          # braucht die CI) und würde ohne "workflow"-Scope im PAT den
-          # Cross-Repo-Push unten verhindern.
-          if [ -d .github ]; then
-            git rm -r --cached .github >/dev/null
-            rm -rf .github
+          # Wurde homepage schon von Hand abgeglichen, gibt es nichts zu tun.
+          if git rev-parse -q --verify MERGE_HEAD >/dev/null; then
+            git commit --no-edit
+          elif ! git diff --cached --quiet; then
+            git commit -m "Homepage-Variante ohne .github"
+          else
+            echo "Nichts Neues aus main."
           fi
-          git commit --no-edit
 
       - name: homepage-Branch zurückpushen
         run: git push origin homepage
