@@ -47,3 +47,4 @@ Es gibt eine Artifact-Kopie in claude.ai (nur Ansicht, nicht das Original): http
 - Quiz-Rückmeldung mit ✓/✗, Sprunglink „Zum Inhalt springen“ (`main#inhalt`).
 - Im Fußtext ein aufklappbarer Abschnitt „Datenschutz und Offenlegung“ (`#datenschutz`). Offenlegung: Mag. Harald Schmidt, Pressbaum (am 16.12.2026 bestätigt).
 - Diese Änderungen betreffen auf beiden Zweigen dieselben Stellen (Kopf des `<style>`, Fußtext). Beim nächsten `./sync-homepage.sh` kann es deshalb einen Konflikt geben: dann von Hand zusammenführen, auf `homepage` die eigenen Schriften und Farben behalten.
+- Seit 20.12.2026 stehen die vollständigen Schriftlizenzen aufklappbar in `#datenschutz` (`details.lizenz`). Die Schriften sind je Zweig verschieden (main: Fraunces, Public Sans, IBM Plex Mono, Caveat; homepage: Fira Sans, Ubuntu, Caveat), dieser Block also auch.
