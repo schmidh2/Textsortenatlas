@@ -3723,6 +3723,10 @@ const IR_KONJ1 = [
   {s:"Der Schulwart meint, das Licht im Turnsaal ___ wieder.", o:["funktioniere","funktioniert","funktionierte","würde funktionieren"], a:"funktioniere", e:"Auch bei Fremdwörtern gilt: Stamm + „-e“ = „funktioniere“. Eindeutig, also keine würde-Form."},
   {s:"Die Sprecherin teilt mit, das Konzert ___ wegen des Regens verschoben werden.", o:["müsse","muss","müsste","musste"], a:"müsse", e:"„müssen“ → „müsse“. „müsste“ wäre Konjunktiv II und klänge nach einer bloßen Annahme."},
   {s:"Der Kandidat verspricht, er ___ sich für mehr Grünflächen einsetzen.", o:["werde","wird","würde","wurde"], a:"werde", e:"Ankündigung für die Zukunft: „werde … einsetzen“. „würde“ klänge nach einer Bedingung („wenn er gewählt würde …“)."},
+  {s:"Die Ärztin sagt, der Patient ___ viel zu wenig.", o:["schlafe","schläft","schliefe","schlief"], a:"schlafe", e:"Stamm „schlaf-“ + „-e“. Der Umlaut in „schläft“ gehört nur zum Indikativ."},
+  {s:"Der Bericht hält fest, die Zahl der Radfahrenden ___ seit Jahren.", o:["wachse","wächst","wüchse","wuchs"], a:"wachse", e:"Subjekt ist „die Zahl“ (Singular). Konjunktiv I vom Stamm „wachs-“: „wachse“."},
+  {s:"Der Förster erklärt, die alte Eiche ___ schon vor Jahren krank geworden.", o:["sei","ist","wäre","war"], a:"sei", e:"Vergangenheit bei Verben mit „sein“: Konjunktiv I „sei“ + Partizip II („sei … geworden“)."},
+  {s:"Die Zeugin sagt aus, der Mann ___ eine dunkle Jacke getragen.", o:["habe","hat","hätte","hatte"], a:"habe", e:"Vergangenheit bei Verben mit „haben“: „habe … getragen“. Die Form ist eindeutig, „hätte“ braucht man nicht."},
 ];
 
 const IR_ERSATZ = [
@@ -3737,6 +3741,10 @@ const IR_ERSATZ = [
   {s:"Die Befragten geben an, dass sie kaum noch gedruckte Zeitungen ___.", o:["kaufen würden","kaufen","kauften","kaufe"], a:"kaufen würden", e:"Konjunktiv I „kaufen“ = Indikativ, Konjunktiv II „kauften“ = Präteritum. Weil beide nicht eindeutig sind, nimmt man die würde-Form: „kaufen würden“."},
   {s:"Die Ärztinnen und Ärzte raten, man ___ mehr Wasser trinken.", o:["solle","sollen","sollte","sollten"], a:"solle", e:"Entscheidend ist das Subjekt des wiedergegebenen Satzes: „man“ ist 3. Person Singular, und „solle“ ist eindeutig."},
   {s:"Die beiden Bergsteigerinnen berichten, sie ___ den Weg im Nebel nicht gefunden.", o:["hätten","haben","habe","hatten"], a:"hätten", e:"Vergangenheit im Plural: „sie haben … gefunden“ wäre Indikativ. Ersatzform: „sie hätten … gefunden“."},
+  {s:"Die Kinder erzählen, sie ___ am Nachmittag ins Museum.", o:["gingen","gehen","gehe","gegangen"], a:"gingen", e:"Konjunktiv I „sie gehen“ = Indikativ. Ersatzform: Konjunktiv II „gingen“."},
+  {s:"Die Spielerinnen versichern, sie ___ gut vorbereitet.", o:["seien","sind","wären","sei"], a:"seien", e:"„seien“ ist auch im Plural eindeutig, deshalb ist keine Ersatzform nötig. „sei“ passt nur zum Singular."},
+  {s:"Zwei Gemeinderäte erklären, sie ___ erst aus der Zeitung von den Plänen erfahren.", o:["hätten","haben","habe","hatten"], a:"hätten", e:"Vergangenheit im Plural: „sie haben … erfahren“ wäre Indikativ, also „sie hätten … erfahren“."},
+  {s:"Die Veranstalter versprechen, das Fest ___ pünktlich.", o:["beginne","beginnt","begänne","begann"], a:"beginne", e:"Falle: Die Veranstalter sind viele, aber das Subjekt der wiedergegebenen Aussage ist „das Fest“ (Singular). „beginne“ ist eindeutig."},
 ];
 
 const IR_VERSCHIEBUNG = [
@@ -3750,6 +3758,8 @@ const IR_VERSCHIEBUNG = [
   {d:"Mein Bruder sagt zu mir: „Du hast mein Ladekabel genommen.“", s:"Mein Bruder sagt, ___ hätte sein Ladekabel genommen.", o:["ich","du","er","sie"], a:"ich", e:"Die angesprochene Person bin ich: „du“ → „ich“. Weil „ich habe“ gleich dem Indikativ ist, steht die Ersatzform „hätte“."},
   {d:"Die Klassenvorständin sagt zu uns: „Ihr bekommt eure Zeugnisse im Festsaal.“", s:"Die Klassenvorständin sagt, wir bekämen ___ Zeugnisse im Festsaal.", o:["unsere","eure","ihre","seine"], a:"unsere", e:"Wir sind die Angesprochenen: „ihr“ → „wir“, „eure“ → „unsere“. „wir bekommen“ = Indikativ, daher „bekämen“."},
   {d:"Die Direktorin kündigte im Juni 2024 an: „Dieses Jahr fällt das Schulfest aus.“ (2026 wiedergegeben)", s:"Die Direktorin kündigte an, ___ falle das Schulfest aus.", o:["in jenem Jahr","dieses Jahr","nächstes Jahr","im Vorjahr"], a:"in jenem Jahr", e:"„dieses Jahr“ war 2024. Aus heutiger Sicht: „in jenem Jahr“ (oder „2024“)."},
+  {d:"Der Nachbar sagt: „Meine Katze ist verschwunden.“", s:"Der Nachbar sagt, ___ Katze sei verschwunden.", o:["seine","meine","ihre","deine"], a:"seine", e:"Das Besitzwort richtet sich nach der sprechenden Person: „meine“ → „seine“."},
+  {d:"Lena schrieb Anfang Mai: „Nächste Woche fahre ich nach Graz.“ (Im Juni wiedergegeben)", s:"Lena schrieb, sie fahre ___ nach Graz.", o:["in der folgenden Woche","nächste Woche","in der Vorwoche","diese Woche"], a:"in der folgenden Woche", e:"„nächste Woche“ meinte eine Woche im Mai. Im Juni heißt das „in der folgenden Woche“ oder „in der Woche darauf“."},
 ];
 
 // Fehler finden: Teile des Satzes, f = Index des fehlerhaften Teils, k = Korrektur
@@ -3765,6 +3775,9 @@ const IR_FEHLER = [
   {t:["Der Reporter berichtet aus Salzburg,","hier","herrsche","seit Tagen","Hochwasseralarm."], f:1, k:"dort", e:"Ortsangaben verschieben sich: „hier“ → „dort“ oder „in Salzburg“."},
   {t:["Die Bürgermeisterin räumt ein,","dass","die Kosten","gestiegen","wären."], f:4, k:"seien", e:"„seien“ ist eindeutig. „wären“ (Konjunktiv II) braucht man hier nicht. Auch nach „dass“ steht in der Klausur der Konjunktiv I."},
   {t:["Der Kommentator schreibt,","das Verbot sei ein Fehler,","weil es","kein einziges Problem","löst."], f:4, k:"löse", e:"Auch Nebensätze innerhalb der wiedergegebenen Rede stehen im Konjunktiv: „weil es kein einziges Problem löse“."},
+  {t:["Die Ärztin sagt,","der Patient","braucht","viel Ruhe."], f:2, k:"brauche", e:"„braucht“ ist Indikativ. Konjunktiv I: Stamm „brauch-“ + „-e“ = „brauche“."},
+  {t:["Am Donnerstag heißt es: Der Zeuge sagte am Montag,","er habe","den Dieb","gestern","gesehen."], f:3, k:"am Vortag", e:"„gestern“ war vom Montag aus gesehen der Sonntag. In der Wiedergabe am Donnerstag heißt es „am Vortag“."},
+  {t:["Die Autorin fragt,","ob","die Stadt","genug Bäume","hat."], f:4, k:"habe.", e:"Auch die indirekte Frage steht im Konjunktiv I: „ob die Stadt genug Bäume habe“."},
 ];
 
 const IR_EINLEITUNG = [
@@ -3780,6 +3793,8 @@ const IR_EINLEITUNG = [
   {k:"Die Schulsprecherin verlangt etwas mit Nachdruck.", s:"Die Schulsprecherin ___, der Schulhof müsse begrünt werden.", o:["fordert","vermutet","gibt zu","fragt"], a:"fordert", e:"„fordern“ und „verlangen“: eine deutliche Forderung, oft mit „müsse“ oder „solle“."},
   {k:"Der Verfasser beschuldigt jemanden.", s:"Der Verfasser ___ den Verantwortlichen vor, sie hätten das Problem bewusst verschwiegen.", o:["wirft","schlägt","gibt","sieht"], a:"wirft", e:"„jemandem etwas vorwerfen“ = jemanden beschuldigen. „vorschlagen“, „vorgeben“ und „vorsehen“ bedeuten etwas ganz anderes."},
   {k:"Die Autorin gibt einen eigenen Fehler zu.", s:"Die Autorin ___, sie habe die Folgen selbst lange unterschätzt.", o:["gesteht","unterstellt","fordert","bestreitet"], a:"gesteht", e:"„gestehen“, „zugeben“, „eingestehen“: eine Aussage über eigene Fehler oder Schwächen."},
+  {k:"Der Autor nimmt etwas an, ohne sicher zu sein.", s:"Der Autor ___, der Trend werde bald wieder verschwinden.", o:["vermutet","weist nach","bestreitet","gesteht"], a:"vermutet", e:"„vermuten“, „annehmen“: eine Annahme ohne Beweis. „nachweisen“ wäre das Gegenteil."},
+  {k:"Die Autorin lässt eine Antwort offen.", s:"Die Autorin ___, ob Verzicht wirklich glücklicher mache.", o:["fragt","behauptet","fordert","betont"], a:"fragt", e:"Nach „fragen“ folgt eine indirekte Frage mit „ob“ oder einem Fragewort. Die anderen Verben verlangen eine Aussage oder Forderung."},
 ];
 
 // Eingabe-Aufgaben. Prüfpunkte: w = eines dieser Wörter muss vorkommen, no = darf nicht vorkommen, re = regulärer Ausdruck
