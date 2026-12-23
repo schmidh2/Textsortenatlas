@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Textsorten">
 <meta name="author" content="Mag. Harald Schmidt, Gymnasium Sacré Coeur Pressbaum">
 <title>Textsortenatlas</title>
 <script>
@@ -778,6 +781,8 @@
 <main id="inhalt" tabindex="-1">
   <section class="hero">
     <div class="wrap">
+      <p class="ipadtipp" id="ipadtipp" hidden style="margin:0 0 14px;font-size:.9rem;line-height:1.45;color:var(--ink-faint)"><strong>Am iPad als App:</strong> In Safari auf das Teilen-Symbol tippen und „Zum Home-Bildschirm“ wählen.</p>
+      <script>if (!navigator.standalone && !matchMedia('(display-mode: standalone)').matches && window.self === window.top) document.getElementById('ipadtipp').hidden = false;</script>
       <div class="hero-grid">
         <div>
           <p class="eyebrow">Schriftliche Reife- und Diplomprüfung Deutsch</p>
