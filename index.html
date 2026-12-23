@@ -1615,6 +1615,16 @@ const QUIZ = [
   {satz:"Ich will gar nicht davon sprechen, dass der Bürgermeister die Frist dreimal verschlafen hat.", antwort:"Praeteritio", erklaerung:"Der Sprecher behauptet, etwas übergehen zu wollen, und sagt es dabei trotzdem — genau dadurch wird es betont."},
   {satz:"„Wir haben die Schnauze voll“ — Werbeslogan mit einem Delfin, dessen Schnauze voller Plastikmüll ist.", antwort:"Wortspiel", erklaerung:"Der Doppelsinn von „Schnauze voll“ (genervt sein / wörtlich voll) erregt Aufmerksamkeit und bleibt im Gedächtnis."},
   {satz:"Bald da, bald dort tauchte er auf.", antwort:"Wiederholung", erklaerung:"Das Wort „bald“ kommt mehrfach vor, ohne dass es am Satzanfang stünde — das hebt den Wechsel hervor."},
+  {satz:"Milde Winde wehten, weiche Wolken wanderten.", antwort:"Alliteration", erklaerung:"Die Wörter beginnen wiederholt mit demselben Laut (w). Das verbindet die Wörter klanglich und wirkt weich."},
+  {satz:"Dieses Ergebnis ist nicht unwichtig.", antwort:"Litotes", erklaerung:"Die doppelte Verneinung („nicht un-“) drückt zurückhaltend aus: Das Ergebnis ist durchaus wichtig."},
+  {satz:"Nach langer Krankheit ist er friedlich eingeschlafen.", antwort:"Euphemismus", erklaerung:"„Eingeschlafen“ umschreibt das Sterben schonend und mildert die harte Aussage."},
+  {satz:"Der Sommer war heiß, nein, er war glühend.", antwort:"Correctio", erklaerung:"Der Sprecher berichtigt sich selbst und setzt einen stärkeren Ausdruck an die Stelle des ersten."},
+  {satz:"Die Stille war so laut, dass an Schlaf nicht zu denken war.", antwort:"Paradoxon", erklaerung:"Stille und Lautstärke widersprechen sich scheinbar. Gemeint ist, dass die Stille bedrückend wirkt."},
+  {satz:"Na wunderbar, genau auf diesen Platzregen habe ich gewartet.", antwort:"Ironie", erklaerung:"Gesagt wird das Gegenteil des Gemeinten: Über den Regen freut sich die Person gerade nicht."},
+  {satz:"Und dann dieses lange Schweigen.", antwort:"Ellipse", erklaerung:"Dem Satz fehlt das Verb, er ist trotzdem verständlich. Die Kürze lässt die Stille stärker wirken."},
+  {satz:"Was für ein herrlicher Morgen!", antwort:"Ausruf", erklaerung:"Der Ausruf drückt das Gefühl unmittelbar aus und hebt die Stimmung hervor."},
+  {satz:"Die Nachricht traf das Dorf wie ein Blitz.", antwort:"Vergleich", erklaerung:"Mit „wie“ werden Nachricht und Blitz verglichen: plötzlich und erschreckend."},
+  {satz:"Brot, Käse, Äpfel, Nüsse und frisches Wasser standen bereit.", antwort:"Aufzählung", erklaerung:"Mehrere Dinge werden nacheinander genannt. Das zeigt Fülle und macht das Bild anschaulich."}
 ];
 
 const ANALYSE = [
@@ -3778,6 +3788,16 @@ const IR_FEHLER = [
   {t:["Die Ärztin sagt,","der Patient","braucht","viel Ruhe."], f:2, k:"brauche", e:"„braucht“ ist Indikativ. Konjunktiv I: Stamm „brauch-“ + „-e“ = „brauche“."},
   {t:["Am Donnerstag heißt es: Der Zeuge sagte am Montag,","er habe","den Dieb","gestern","gesehen."], f:3, k:"am Vortag", e:"„gestern“ war vom Montag aus gesehen der Sonntag. In der Wiedergabe am Donnerstag heißt es „am Vortag“."},
   {t:["Die Autorin fragt,","ob","die Stadt","genug Bäume","hat."], f:4, k:"habe.", e:"Auch die indirekte Frage steht im Konjunktiv I: „ob die Stadt genug Bäume habe“."},
+  {t:["Der Lehrer sagt,","die Klasse","ist","sehr gut","vorbereitet."], f:2, k:"sei", e:"Die wiedergegebene Aussage steht im Konjunktiv I: „die Klasse sei“."},
+  {t:["Der Hausmeister erklärt,","man","kann","den Turnsaal","ab Mittwoch benützen."], f:2, k:"könne", e:"Konjunktiv I von „kann“ ist „könne“ und hier eindeutig."},
+  {t:["In einem Bericht aus dem Vorjahr schrieb die Direktorin,","die Sanierung","beginne","nächstes Jahr","im Sommer."], f:3, k:"im folgenden Jahr", e:"Vom heutigen Standpunkt aus ist „nächstes Jahr“ falsch: Gemeint ist das Jahr nach dem Bericht."},
+  {t:["Die Journalistin fragt,","wer","ist","für den Schaden","verantwortlich."], f:2, k:"sei", e:"Auch die indirekte W-Frage steht im Konjunktiv I."},
+  {t:["Die Eltern berichten,","ihre Kinder","kommen","oft zu spät","nach Hause."], f:2, k:"kämen", e:"„sie kommen“ sieht im Konjunktiv I aus wie der Indikativ, deshalb steht die Ersatzform „kämen“."},
+  {t:["Der Arzt rät,","die Patientin","soll","mehr Wasser","trinken."], f:2, k:"solle", e:"Der Rat wird mit „sollen“ im Konjunktiv I wiedergegeben: „solle“."},
+  {t:["Der Trainer lobt uns und sagt,","wir","haben","stark","gespielt."], f:2, k:"hätten", e:"„wir haben“ ist gleich dem Indikativ, deshalb Ersatzform „hätten“."},
+  {t:["Der Verein meldet,","er","wird","im Mai","ein Sommerfest veranstalten."], f:2, k:"werde", e:"„werde“ ist der Konjunktiv I von „werden“."},
+  {t:["Die Polizei teilt mit,","die Straße","bleibt","bis Freitag","gesperrt."], f:2, k:"bleibe", e:"Konjunktiv I: „bleibe“."},
+  {t:["Der Schüler meint,","das Thema","interessiere","ihn","nicht, weil es zu trocken ist."], f:4, k:"nicht, weil es zu trocken sei.", e:"Auch der Nebensatz innerhalb der wiedergegebenen Rede steht im Konjunktiv."}
 ];
 
 const IR_EINLEITUNG = [
@@ -3795,6 +3815,14 @@ const IR_EINLEITUNG = [
   {k:"Die Autorin gibt einen eigenen Fehler zu.", s:"Die Autorin ___, sie habe die Folgen selbst lange unterschätzt.", o:["gesteht","unterstellt","fordert","bestreitet"], a:"gesteht", e:"„gestehen“, „zugeben“, „eingestehen“: eine Aussage über eigene Fehler oder Schwächen."},
   {k:"Der Autor nimmt etwas an, ohne sicher zu sein.", s:"Der Autor ___, der Trend werde bald wieder verschwinden.", o:["vermutet","weist nach","bestreitet","gesteht"], a:"vermutet", e:"„vermuten“, „annehmen“: eine Annahme ohne Beweis. „nachweisen“ wäre das Gegenteil."},
   {k:"Die Autorin lässt eine Antwort offen.", s:"Die Autorin ___, ob Verzicht wirklich glücklicher mache.", o:["fragt","behauptet","fordert","betont"], a:"fragt", e:"Nach „fragen“ folgt eine indirekte Frage mit „ob“ oder einem Fragewort. Die anderen Verben verlangen eine Aussage oder Forderung."},
+  {k:"Der Autor widerspricht einer verbreiteten Meinung.", s:"Der Autor ___ der Ansicht, Jugendliche hätten kein Interesse an Büchern.", o:["widerspricht","befürchtet","fordert","empfiehlt"], a:"widerspricht", e:"„einer Ansicht widersprechen“ zeigt klar, dass der Autor anderer Meinung ist."},
+  {k:"Die Autorin fasst am Ende ihre Meinung zusammen.", s:"Abschließend ___ die Autorin, Lesen lohne sich in jedem Alter.", o:["resümiert","bestreitet","fragt","beklagt"], a:"resümiert", e:"„resümieren“ heißt zusammenfassend festhalten."},
+  {k:"Die Fachfrau gibt einen Rat.", s:"Die Fachfrau ___, man solle vor dem Schlafen nicht mehr auf einen Bildschirm schauen.", o:["empfiehlt","beklagt","bestreitet","gesteht"], a:"empfiehlt", e:"Ein Rat wird mit „empfehlen“ oder „raten“ eingeleitet."},
+  {k:"Der Verfasser bedauert einen Zustand.", s:"Der Verfasser ___, dass gemeinsame Mahlzeiten selten geworden seien.", o:["beklagt","empfiehlt","verspricht","fragt"], a:"beklagt", e:"„beklagen“ drückt Bedauern und Kritik aus."},
+  {k:"Die Gemeinde sagt zu, dass etwas sicher geschehen wird.", s:"Die Gemeinde ___, der neue Spielplatz werde noch heuer fertig.", o:["verspricht","fragt","räumt ein","beklagt"], a:"verspricht", e:"Eine Zusage für die Zukunft ist ein Versprechen."},
+  {k:"Der Kommentator nennt einen Beleg für seine Behauptung.", s:"Als Beleg ___ der Kommentator an, die Nachfrage habe sich verdoppelt.", o:["führt","wirft","nimmt","lädt"], a:"führt", e:"„etwas als Beleg anführen“ ist eine feste Wendung."},
+  {k:"Die Autorin macht auf eine Gefahr aufmerksam.", s:"Die Autorin ___ davor, das Problem zu unterschätzen.", o:["warnt","bittet","träumt","rät"], a:"warnt", e:"„vor etwas warnen“; „raten“ hieße „davon abraten“."},
+  {k:"Der Sprecher weist einen Vorwurf ab.", s:"Der Sprecher ___ den Vorwurf zurück, man habe die Anrainer nicht informiert.", o:["weist","gibt","hält","nimmt"], a:"weist", e:"„einen Vorwurf zurückweisen“ heißt, ihn nicht gelten lassen. „zurücknehmen“ könnte nur, wer ihn selbst erhoben hat."}
 ];
 
 // Eingabe-Aufgaben. Prüfpunkte: w = eines dieser Wörter muss vorkommen, no = darf nicht vorkommen, re = regulärer Ausdruck
@@ -3821,6 +3849,18 @@ const IR_UMWANDELN = [
     c:[{w:"sei", t:"Hauptsatz: „sei“"},{w:"löse", t:"auch der zweite Teil im Konjunktiv: „löse“"},{no:"ist|löst", t:"kein Indikativ mehr"}], e:"Die gesamte wiedergegebene Aussage steht im Konjunktiv — auch Teilsätze mit „denn“, „weil“ oder „dass“."},
   {d:"Die Organisatorinnen erklären: „Wir können das Fest nur feiern, wenn das Wetter hält.“", m:"Die Organisatorinnen erklären, sie könnten das Fest nur feiern, wenn das Wetter halte.",
     c:[{w:"könnten", t:"Ersatzform „könnten“ (Plural)"},{w:"halte", t:"Nebensatz im Konjunktiv I: „halte“"},{no:"wir|können|hält", t:"kein „wir“ und kein Indikativ"}], e:"„sie können“ = Indikativ → „könnten“. Im Nebensatz ist „halte“ eindeutig."},
+  {d:"Der Busfahrer sagt: „Die Tür schließt nicht richtig.“", m:"Der Busfahrer sagt, die Tür schließe nicht richtig.",
+    c:[{w:"schließe", t:"Konjunktiv I „schließe“"},{no:"schließt", t:"kein Indikativ „schließt“"}], e:"Konjunktiv I in der 3. Person Einzahl: Stamm + -e."},
+  {d:"Die Bibliothekarin erklärt: „Ich habe die neuen Bücher schon eingeräumt.“", m:"Die Bibliothekarin erklärt, sie habe die neuen Bücher schon eingeräumt.",
+    c:[{w:"sie", t:"Pronomen verschoben: „ich“ → „sie“"},{w:"habe", t:"Konjunktiv I „habe … eingeräumt“"},{no:"ich|hat", t:"kein „ich“ und kein „hat“"}], e:"Vergangenes steht in der indirekten Rede mit „habe“ oder „sei“ und Partizip."},
+  {d:"Die Kinder rufen: „Wir sind fertig!“", m:"Die Kinder rufen, sie seien fertig.",
+    c:[{w:"sie", t:"„wir“ → „sie“"},{w:"seien", t:"Konjunktiv I „seien“"},{no:"wir|sind", t:"kein „wir“ und kein „sind“"},{re:"[^!]\\s*$", t:"kein Rufzeichen am Ende"}], e:"„sein“ hat auch im Plural eine eindeutige Form: „seien“."},
+  {d:"Der Vater fragt seinen Sohn: „Hast du den Müll hinausgetragen?“", m:"Der Vater fragt seinen Sohn, ob er den Müll hinausgetragen habe.",
+    c:[{w:"ob", t:"Entscheidungsfrage mit „ob“"},{w:"er", t:"„du“ → „er“"},{w:"habe", t:"Konjunktiv I „habe“ am Ende"},{re:"[^?]\\s*$", t:"kein Fragezeichen am Ende"}], e:"Ja-Nein-Fragen werden mit „ob“ zu Nebensätzen."},
+  {d:"Die Gärtnerin rät: „Gießen Sie die Pflanzen am Abend!“", m:"Die Gärtnerin rät, man solle die Pflanzen am Abend gießen.",
+    c:[{w:"solle|sollen|sollten", t:"Aufforderung mit „sollen“"},{w:"gießen", t:"Infinitiv „gießen“"},{re:"[^!]\\s*$", t:"kein Rufzeichen am Ende"}], e:"Ratschläge und Aufforderungen gibt man mit „sollen“ wieder."},
+  {d:"Der Obmann betont: „Unser Verein braucht neue Mitglieder.“", m:"Der Obmann betont, sein Verein brauche neue Mitglieder.",
+    c:[{w:"sein|ihr", t:"„unser“ angepasst (z. B. „sein Verein“)"},{w:"brauche", t:"Konjunktiv I „brauche“"},{no:"unser|braucht", t:"kein „unser“ und kein „braucht“"}], e:"Auch Besitzwörter werden an die neue Sprechsituation angepasst."}
 ];
 
 const IR_ZEITUNG = [
@@ -3920,6 +3960,14 @@ const ZIT_ZEILE = [
   {q:"„in denen wir das Gerät in der Tasche lassen“", o:["(Z. 11 f.)","(Z. 11)","(Z. 12)","(Z. 11–13)"], a:"(Z. 11 f.)", e:"Das Zitat beginnt in Zeile 11 und endet in Zeile 12: „Z. 11 f.“ (f. = und die folgende Zeile)."},
   {q:"„Aus ihr entstehen Ideen, die im Dauerrauschen der Benachrichtigungen keine Chance haben“", o:["(Z. 8 f.)","(Z. 8)","(Z. 7–9)","(Z. 9)"], a:"(Z. 8 f.)", e:"Zwei Zeilen: 8 und 9. Dafür steht „Z. 8 f.“ (auch „Z. 8–9“ ist üblich)."},
   {q:"„Ich plädiere deshalb nicht für ein Handyverbot an Haltestellen – das wäre lächerlich“", o:["(Z. 9–11)","(Z. 9 f.)","(Z. 10)","(Z. 9)"], a:"(Z. 9–11)", e:"Drei Zeilen: Bei mehr als zwei Zeilen gibt man den genauen Bereich an (Z. 9–11). „ff.“ ist ungenau und in der Klausur nicht nötig."},
+  {q:"„wartet nicht mehr“", o:["(Z. 1)","(Z. 2)","(Z. 1 f.)","(Z. 3)"], a:"(Z. 1)", e:"Die Wortgruppe steht ganz in Zeile 1."},
+  {q:"„merkt kaum, wie die Zeit vergeht“", o:["(Z. 2 f.)","(Z. 2)","(Z. 3)","(Z. 1 f.)"], a:"(Z. 2 f.)", e:"Sie beginnt in Zeile 2 und endet in Zeile 3."},
+  {q:"„ist uns abhandengekommen“", o:["(Z. 3 f.)","(Z. 3)","(Z. 4)","(Z. 2 f.)"], a:"(Z. 3 f.)", e:"„ist uns“ steht in Zeile 3, „abhandengekommen“ in Zeile 4."},
+  {q:"„das Gesicht gegenüber“", o:["(Z. 5)","(Z. 6)","(Z. 4)","(Z. 5 f.)"], a:"(Z. 5)", e:"Die Wortgruppe steht vollständig in Zeile 5."},
+  {q:"„den Regen auf dem Asphalt“", o:["(Z. 5 f.)","(Z. 5)","(Z. 6)","(Z. 6 f.)"], a:"(Z. 5 f.)", e:"Sie beginnt in Zeile 5 und endet in Zeile 6."},
+  {q:"„keine Chance haben“", o:["(Z. 9)","(Z. 8)","(Z. 8 f.)","(Z. 10)"], a:"(Z. 9)", e:"Die drei Wörter stehen in Zeile 9."},
+  {q:"„das Gerät in der Tasche lassen“", o:["(Z. 12)","(Z. 11)","(Z. 11 f.)","(Z. 13)"], a:"(Z. 12)", e:"Die Wortgruppe steht ganz in Zeile 12."},
+  {q:"„Die Langeweile wird kommen“", o:["(Z. 12 f.)","(Z. 13)","(Z. 12)","(Z. 13 f.)"], a:"(Z. 12 f.)", e:"„Die“ steht am Ende von Zeile 12, der Rest in Zeile 13."}
 ];
 
 const ZIT_FORM_OPT = ["Direktes Zitat","Teilzitat","Paraphrase (eigene Worte)","Indirekte Rede (Konjunktiv)"];
@@ -3931,6 +3979,14 @@ const ZIT_FORM = [
   {s:"Laut Lechner entstünden manche Ideen nur in Momenten der Langeweile (vgl. Z. 7–9).", a:"Indirekte Rede (Konjunktiv)", e:"„laut“ leitet die Wiedergabe ein, „entstünden“ ist Konjunktiv II als Ersatzform für den Plural."},
   {s:"Lechner rät, man solle „einfach warten“ (Z. 12).", a:"Teilzitat", e:"Der Satz ist indirekte Rede, aber „einfach warten“ ist wörtlich übernommen: ein eingebautes Teilzitat."},
   {s:"Die Verfasserin hält ein Handyverbot an Haltestellen für unsinnig (vgl. Z. 9–11).", a:"Paraphrase (eigene Worte)", e:"Der Inhalt ist in eigenen Worten zusammengefasst („unsinnig“ statt „lächerlich“)."},
+  {s:"Der Kommentar beginnt so: „Wer heute an einer Bushaltestelle steht, wartet nicht mehr“ (Z. 1).", a:"Direktes Zitat", e:"Ein ganzer Satz, wörtlich und mit Doppelpunkt eingeleitet."},
+  {s:"Früher galt das Warten als „lästige Pflicht“ (Z. 3).", a:"Teilzitat", e:"Nur zwei Wörter sind wörtlich in den eigenen Satz eingebaut."},
+  {s:"Viele Menschen schauen beim Warten nur noch auf ihr Handy, stellt Lechner fest (vgl. Z. 1–3).", a:"Paraphrase (eigene Worte)", e:"Der Inhalt steht in eigenen Worten im Indikativ, ohne Anführungszeichen."},
+  {s:"Lechner erklärt, aus der Langeweile entstünden Ideen (vgl. Z. 8 f.).", a:"Indirekte Rede (Konjunktiv)", e:"Redeeinleitung und Konjunktiv („entstünden“)."},
+  {s:"„Halten Sie sie aus“ (Z. 13), fordert Lechner die Lesenden auf.", a:"Direktes Zitat", e:"Der ganze Satz steht wörtlich in Anführungszeichen; die Redeeinleitung folgt danach."},
+  {s:"Beim Warten nimmt man wieder Kleinigkeiten wahr, etwa den „Regen auf dem Asphalt“ (Z. 5 f.).", a:"Teilzitat", e:"Eine Wortgruppe ist wörtlich übernommen, der Rest ist eigene Formulierung."},
+  {s:"Der Vorschlag der Autorin ist bescheiden: jeden Tag eine kurze Zeit ohne Handy (vgl. Z. 11 f.).", a:"Paraphrase (eigene Worte)", e:"Eigene Worte und „vgl.“, kein wörtlicher Ausdruck."},
+  {s:"Lechner schreibt, das Warten sei früher eine Pflicht gewesen (vgl. Z. 3).", a:"Indirekte Rede (Konjunktiv)", e:"„sei … gewesen“ ist Konjunktiv I."}
 ];
 
 const ZIT_EINBAUEN = [
