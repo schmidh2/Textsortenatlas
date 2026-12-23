@@ -758,7 +758,7 @@
     <div class="wrap">
       <div class="block-head">
         <h2>Operatoren</h2>
-        <p>Die Verben in der Aufgabenstellung sind Arbeitsanweisungen, keine Stilfrage. Wer „erörtern“ mit „zusammenfassen“ verwechselt, verfehlt die Aufgabe unabhängig von der sprachlichen Qualität. Gegliedert nach den drei Anforderungsniveaus, wie sie im Operatorenkatalog zur Reife- und Diplomprüfung Deutsch verwendet werden.</p>
+        <p>Die Verben in der Aufgabenstellung sind Arbeitsanweisungen, keine Stilfrage. Wer „erörtern“ mit „zusammenfassen“ verwechselt, verfehlt die Aufgabe unabhängig von der sprachlichen Qualität. Die Operatoren und ihre drei Anforderungsniveaus gibt das Bildungsministerium vor (matura.gv.at); Erklärungen und Beispiele sind hier eigens formuliert.</p>
       </div>
       <div id="operatorenList"></div>
     </div>
@@ -1424,37 +1424,37 @@ DEALINGS IN THE FONT SOFTWARE.
 
 <script>
 const NIVEAUS = [
-  {id:"I", titel:"Reproduktion", beschreibung:"Informationen werden erkannt und wiedergegeben."},
-  {id:"II", titel:"Reorganisation & Transfer", beschreibung:"Informationen werden verknüpft, neu geordnet und auf einen anderen Zusammenhang übertragen."},
-  {id:"III", titel:"Reflexion & Problemlösung", beschreibung:"Schließt die beiden anderen Niveaus ein und verlangt zusätzlich eine eigene gedankliche Leistung."},
+  {id:"I", titel:"Reproduktion", beschreibung:"Du findest im Text, was dasteht, und gibst es richtig wieder."},
+  {id:"II", titel:"Reorganisation & Transfer", beschreibung:"Du ordnest das Gefundene neu, stellst Verbindungen her und wendest dein Fachwissen darauf an."},
+  {id:"III", titel:"Reflexion & Problemlösung", beschreibung:"Du denkst selbst weiter: Du urteilst, deutest oder gestaltest. Die Niveaus I und II sind die Grundlage dafür."},
 ];
 
 const OPERATOREN = [
   // Niveau I — Reproduktion
-  {niveau:"I", verb:"(be)nennen / bestimmen", def:"Eine Information sachlich benennen, ohne sie zu kommentieren oder zu werten.", beispiel:"Nennen Sie den Vorwurf, der im Text gegen die Ministerin erhoben wird."},
-  {niveau:"I", verb:"beschreiben", def:"Eine Textaussage oder einen Sachverhalt strukturiert und in eigenen Worten darstellen.", beispiel:"Beschreiben Sie, wie der Text aufgebaut ist und erzählt wird."},
-  {niveau:"I", verb:"wiedergeben", def:"Inhalte oder Zusammenhänge sachlich und in eigenen, fachsprachlich passenden Worten formulieren.", beispiel:"Geben Sie den Inhalt des Gedichts wieder."},
-  {niveau:"I", verb:"zusammenfassen", def:"Inhalte komprimiert, sinnvoll geordnet und in eigenen Worten wiedergeben.", beispiel:"Fassen Sie die Argumentation des Textes zusammen."},
-  {niveau:"I", verb:"darstellen", def:"Größere, übergeordnete Zusammenhänge strukturiert und nachvollziehbar formulieren.", beispiel:"Stellen Sie dar, welche Haltung die Autorin zum behandelten Problem einnimmt."},
+  {niveau:"I", verb:"(be)nennen / bestimmen", def:"Kurz und genau sagen, worum es sich handelt. Meinung und Erklärung bleiben draußen.", beispiel:"Nennen Sie die drei Gründe, die der Bürgermeister für den Umbau des Hauptplatzes angibt."},
+  {niveau:"I", verb:"beschreiben", def:"Zeigen, wie etwas aussieht oder aufgebaut ist: geordnet, sachlich und ohne Deutung.", beispiel:"Beschreiben Sie den Aufbau des Berichts über die Nachtzüge."},
+  {niveau:"I", verb:"wiedergeben", def:"Den Inhalt mit eigenen Worten sagen, ohne etwas dazuzuerfinden.", beispiel:"Geben Sie wieder, was die Imkerin über den vergangenen Winter erzählt."},
+  {niveau:"I", verb:"zusammenfassen", def:"Auf das Wichtigste kürzen: Kernaussagen auswählen, ordnen und selbst formulieren.", beispiel:"Fassen Sie zusammen, was für und was gegen die neue Seilbahn vorgebracht wird."},
+  {niveau:"I", verb:"darstellen", def:"Einen Zusammenhang Schritt für Schritt so aufschreiben, dass ihn auch Außenstehende verstehen.", beispiel:"Stellen Sie dar, wie es zum Streit um das Freibad gekommen ist."},
   // Niveau II — Reorganisation & Transfer
-  {niveau:"II", verb:"untersuchen / erschließen", def:"Aussagen oder Problemstellungen anhand vorgegebener Kriterien gezielt aus dem Material ermitteln.", beispiel:"Untersuchen Sie, an welchen Textstellen die innere Haltung des Erzählers sichtbar wird."},
-  {niveau:"II", verb:"analysieren", def:"Das Zusammenspiel von Inhalt, Form/Sprache und Absicht eines Textes nach bestimmten Kriterien strukturiert darstellen.", beispiel:"Analysieren Sie die Sprache des Textes im Hinblick auf die Absicht der Autorin."},
-  {niveau:"II", verb:"einordnen", def:"Eine Aussage, Deutung oder Problemstellung in einen größeren, selbst gewählten oder vorgegebenen Zusammenhang stellen.", beispiel:"Ordnen Sie das Gedicht literaturgeschichtlich ein."},
-  {niveau:"II", verb:"vergleichen", def:"Zwei oder mehr Texte bzw. Sachverhalte gegenüberstellen und Gemeinsamkeiten sowie Unterschiede herausarbeiten.", beispiel:"Vergleichen Sie die Erzählweise der beiden Parabeln."},
-  {niveau:"II", verb:"erklären / erläutern", def:"Einen Sachverhalt nachvollziehbar machen und mit zusätzlichen Informationen veranschaulichen.", beispiel:"Erläutern Sie, ob und wie das Gedicht auch politisch gelesen werden kann."},
-  {niveau:"II", verb:"in Beziehung setzen", def:"Zwei Sachverhalte, Aussagen oder Textstellen bewertend miteinander verknüpfen.", beispiel:"Setzen Sie die zentrale These der Autorin in Beziehung zum vorliegenden Text."},
-  {niveau:"II", verb:"charakterisieren", def:"Eine Figur anhand direkter und indirekter Textinformationen in ihren äußeren und inneren Merkmalen beschreiben.", beispiel:"Charakterisieren Sie die Hauptfigur der Erzählung."},
+  {niveau:"II", verb:"untersuchen / erschließen", def:"Mit einer bestimmten Frage an den Text herangehen und die Antwort aus einzelnen Textstellen gewinnen.", beispiel:"Untersuchen Sie, wodurch die Erzählerin ihre Unsicherheit verrät."},
+  {niveau:"II", verb:"analysieren", def:"Den Text in seine Bausteine zerlegen und zeigen, wie Inhalt, Aufbau und Sprache zusammenwirken.", beispiel:"Analysieren Sie, mit welchen sprachlichen Mitteln der Kommentar Stimmung gegen das Tempolimit macht."},
+  {niveau:"II", verb:"einordnen", def:"Zeigen, wohin etwas gehört, zum Beispiel in eine Epoche, eine Debatte oder ein Gesamtwerk.", beispiel:"Ordnen Sie die Rede in die Diskussion über das Wahlalter ein."},
+  {niveau:"II", verb:"vergleichen", def:"Nach denselben Gesichtspunkten prüfen, worin sich zwei Texte gleichen und worin sie sich unterscheiden.", beispiel:"Vergleichen Sie, wie die beiden Gedichte den Herbst zeigen."},
+  {niveau:"II", verb:"erklären / erläutern", def:"Verständlich machen, wie oder warum etwas so ist; Beispiele helfen dabei.", beispiel:"Erläutern Sie, was die Verfasserin mit dem Ausdruck „geliehene Zeit“ meint."},
+  {niveau:"II", verb:"in Beziehung setzen", def:"Zwei Dinge miteinander verbinden und sagen, was sie verbindet oder trennt.", beispiel:"Setzen Sie die Zahlen der Umfrage in Beziehung zu den Aussagen des Interviews."},
+  {niveau:"II", verb:"charakterisieren", def:"Ein Bild einer Figur zeichnen: was sie tut, sagt und denkt und was das über sie verrät.", beispiel:"Charakterisieren Sie den Großvater in der Erzählung."},
   // Niveau III — Reflexion & Problemlösung
-  {niveau:"III", verb:"interpretieren / deuten", def:"Das Zusammenspiel von Inhalt, Form und Absicht erfassen und zu einer begründeten Gesamtdeutung führen.", beispiel:"Interpretieren Sie das Gedicht im Hinblick auf seinen Titel."},
-  {niveau:"III", verb:"beurteilen", def:"Eine sachlich begründete, an nachvollziehbaren Kriterien orientierte Einschätzung abgeben.", beispiel:"Beurteilen Sie das Verhalten der Figur am Ende der Handlung."},
-  {niveau:"III", verb:"bewerten", def:"Wie beurteilen, jedoch mit offengelegtem eigenem Maßstab, der sich aus allgemein anerkannten Werten ableitet.", beispiel:"Bewerten Sie aus eigener Sicht, wie die Autorin das Medienverhalten Jugendlicher darstellt."},
-  {niveau:"III", verb:"(kritisch) Stellung nehmen / kommentieren", def:"Zu einer Aussage oder Problemstellung eine sachlich fundierte, begründete eigene Position formulieren.", beispiel:"Nehmen Sie kritisch Stellung zur These der Autorin, dass …"},
-  {niveau:"III", verb:"begründen", def:"Eine Meinung oder ein Urteil methodisch korrekt mit Argumenten, Belegen und Beispielen absichern.", beispiel:"Begründen Sie, ob es sich bei dem Text um eine Parabel handelt."},
-  {niveau:"III", verb:"erörtern / diskutieren", def:"Zu einer These eine differenzierte, begründete eigene Position entwickeln und strukturiert darstellen.", beispiel:"Erörtern Sie die im Text vertretene These."},
-  {niveau:"III", verb:"(über)prüfen", def:"Die Gültigkeit einer These oder Aussage anhand vorgegebener Kriterien untersuchen und zu einem Ergebnis kommen.", beispiel:"Überprüfen Sie die Textaussagen anhand der beiliegenden Grafik."},
-  {niveau:"III", verb:"entwerfen", def:"Nach vorheriger Analyse einen eigenen Text zu einer Vorlage planen und die eigenen Entscheidungen dabei offenlegen.", beispiel:"Entwerfen Sie einen alternativen Schluss zum Drama."},
-  {niveau:"III", verb:"gestalten", def:"Auf Basis einer Textvorlage und konkreter Vorgaben einen eigenen Text nach bestimmten Kriterien verfassen.", beispiel:"Gestalten Sie auf Grundlage der Materialien einen Artikel für die Schülerzeitung."},
-  {niveau:"III", verb:"appellieren", def:"Sich mit einer begründeten Bitte an eine zuständige Person oder Institution wenden.", beispiel:"Appellieren Sie an die zuständige Behörde, sich für eine Lösung im Sinne junger Menschen einzusetzen."},
+  {niveau:"III", verb:"interpretieren / deuten", def:"Sagen, was der Text bedeuten kann, und diese Lesart mit Beobachtungen am Text stützen.", beispiel:"Deuten Sie das leere Boot am Ende der Kurzgeschichte."},
+  {niveau:"III", verb:"beurteilen", def:"Zu einem sachlichen Urteil kommen und die Maßstäbe nennen, nach denen du urteilst.", beispiel:"Beurteilen Sie, ob die Argumente des Leserbriefs stichhaltig sind."},
+  {niveau:"III", verb:"bewerten", def:"Ein Urteil fällen, in das auch deine eigenen Wertvorstellungen einfließen. Sag offen, welche das sind.", beispiel:"Bewerten Sie den Vorschlag, Hausübungen in der Oberstufe freiwillig zu machen."},
+  {niveau:"III", verb:"(kritisch) Stellung nehmen / kommentieren", def:"Klar sagen, wie du zu einer Aussage stehst, und das mit Argumenten untermauern.", beispiel:"Nehmen Sie Stellung zur Behauptung, Vereine hätten keine Zukunft."},
+  {niveau:"III", verb:"begründen", def:"Für eine Behauptung stichhaltige Gründe liefern, am besten mit Textstelle oder Beispiel.", beispiel:"Begründen Sie, warum der Schluss der Erzählung offen ist."},
+  {niveau:"III", verb:"erörtern / diskutieren", def:"Eine Streitfrage von mehreren Seiten prüfen, Gründe gewichten und zu einem eigenen Ergebnis kommen.", beispiel:"Erörtern Sie, ob Museen an Schultagen gratis sein sollen."},
+  {niveau:"III", verb:"(über)prüfen", def:"Kontrollieren, ob eine Aussage hält, was sie verspricht, und das Ergebnis festhalten.", beispiel:"Prüfen Sie, ob das Balkendiagramm die These des Artikels stützt."},
+  {niveau:"III", verb:"entwerfen", def:"Einen eigenen Text in Grundzügen planen, der zur Vorlage passt, und erklären, warum du ihn so anlegst.", beispiel:"Entwerfen Sie eine Fortsetzung, in der die Schwester zu Wort kommt."},
+  {niveau:"III", verb:"gestalten", def:"Selbst einen Text schreiben, der die verlangte Form und die Vorgaben der Aufgabe einhält.", beispiel:"Gestalten Sie einen Tagebucheintrag der Hauptfigur nach ihrer Ankunft."},
+  {niveau:"III", verb:"appellieren", def:"Jemanden mit guten Gründen zu einer Handlung oder Entscheidung auffordern.", beispiel:"Appellieren Sie an den Gemeinderat, den Skaterplatz zu erhalten."},
 ];
 
 const KRITERIEN = [
@@ -1468,153 +1468,150 @@ const MATRIX_ROWS = ["Allgemeines","Einleitung","Hauptteil","Schluss","Sprache"]
 
 const VERGLEICH = {
   zusammenfassung:{
-    Allgemeines:["Wesentliche Inhalte eines Textes verständlich wiedergeben","Kurze, prägnante und sachliche Information","Rascher Überblick über einen Text","Keine Wertungen","Dreiteilig nur, wenn in der Angabe formuliert als „Benennen Sie die Intention des Verfassers“","Keine direkten Reden"],
-    Einleitung:["Angabe von Textsorte, Titel, Verfasser:in, Erscheinungsdatum, Zeitung/Zeitschrift, Verlag und Thema"],
-    Hauptteil:["Chronologisch: an die Reihenfolge der Information halten","Sachlogisch: Informationen sachthematisch zusammenfassen"],
-    Schluss:["Aufgabenstellung beachten: Beurteilen/Benennen Sie, ob der Text als Grundlage für eine Diskussion dienen kann"],
-    Sprache:["Präsens, sachlich, objektiv — nicht in die Sprache der Textvorlage fallen"],
+    Allgemeines:["Wer den Ausgangstext nicht kennt, soll nachher Bescheid wissen","Nur das Wichtigste, deutlich kürzer als die Vorlage","Die eigene Meinung bleibt draußen","Der Arbeitsauftrag nennt oft einen Gesichtspunkt: Er entscheidet, was hineinkommt"],
+    Einleitung:["Ein bis zwei Sätze: Wer hat wann und wo was für einen Text geschrieben, und worum geht es?"],
+    Hauptteil:["Kernaussagen in sinnvoller Reihenfolge: dem Text folgend oder nach Themen gebündelt","Fremde Aussagen als fremd kennzeichnen (Konjunktiv, „laut …“)"],
+    Schluss:["Mit der letzten Kernaussage aufhören; ein eigener Schlussteil nur, wenn ein Arbeitsauftrag ihn verlangt"],
+    Sprache:["Präsens, nüchtern, eigene Wörter statt der Wendungen aus der Vorlage"],
   },
   meinungsrede:{
-    Allgemeines:["Rede aus einem konkreten Anlass","Festgelegte Zuhörerschaft","Vorgegebenes Thema","Richtige Anrede verwenden","Die Zuhörer:innen dazu bewegen, neue Einstellungen zu übernehmen und bestimmte Handlungen zu setzen","Publikum mehrmals ansprechen","Rhetorische Fragen","5-Satz, LUZMA"],
-    Einleitung:["Anrede und Thema ansprechen — die Textgrundlage muss nicht genannt werden, nur das Thema","Unmittelbarer Einstieg mit Beispiel möglich"],
-    Hauptteil:["Argumentation der Rede — Gegenargumente entkräften","Partnertaktik einsetzen"],
-    Schluss:["Wichtigstes zusammenfassen und darauf den Appell aufbauen — oder ein mögliches Zukunftsszenario entwerfen"],
-    Sprache:["Aktiv formulieren, kein Passiv","Keine langen verschachtelten Sätze","Rhetorische Figuren wie rhetorische Fragen, Metaphern — in Maßen"],
+    Allgemeines:["Wird gehört, nicht gelesen","Anlass, Ort und Publikum stehen in der Aufgabe: Sie bestimmen Ton und Beispiele","Ziel: Das Publikum denkt um oder wird aktiv","Eine Hauptbotschaft, die immer wieder durchklingt"],
+    Einleitung:["Begrüßung, dann ein Einstieg, der neugierig macht: Erlebnis, Bild, Frage oder überraschende Zahl","Das Thema muss klar werden; die Textbeilage zu nennen ist nicht nötig"],
+    Hauptteil:["Zwei bis drei starke Gründe, jeder mit einem greifbaren Beispiel","Einen Einwand vorwegnehmen und beantworten","Das Publikum zwischendurch wieder ansprechen"],
+    Schluss:["Botschaft auf den Punkt bringen und sagen, was jetzt geschehen soll"],
+    Sprache:["Kurze Sätze, die man in einem Atemzug sprechen kann","Lieber „wir handeln“ als „es wird gehandelt“","Stilmittel gezielt einsetzen, nicht in jedem Satz"],
   },
   kommentar:{
-    Allgemeines:["Greift ein aktuelles gesellschaftliches oder politisches Thema auf","Setzt sich mit wichtigen Argumenten und Meinungen zum Thema auseinander","Regt Leser:innen zum Überdenken ihres Standpunktes an — nicht direkt „liebe Leser“ ansprechen","Will in den Meinungsbildungsprozess eingreifen","Kein Anführen des Grundlagentextes, aber Thema aufarbeiten","Beginn mit eigener Meinung möglich — aber kein „Ich“","5-Satz, LUZMA"],
-    Einleitung:["Knappe Darstellung des Problems — Frage oder These am Ende aufstellen"],
-    Hauptteil:["Standpunkte durch Argumente und Beispiele veranschaulichen","5-Satz-Schema"],
-    Schluss:["Schlussfolgerung, Fazit, Appell aufbauend auf die vorherige Argumentation — kann auch mit provokanter Frage enden, um Leser:innen zum Nachdenken anzuregen"],
-    Sprache:["Ich- und Wir-Perspektive vermeiden, stattdessen man, es, Passiv und Infinitiv verwenden","Leser:innen nicht direkt ansprechen","Rhetorische Mittel einsetzen","Keine zu langen Sätze","Gliederung durch Verbindungen wie „dadurch“, „deshalb“, „daraus erkennt man …“"],
+    Allgemeines:["Meinungstext in einer Zeitung oder auf einer Nachrichtenseite","Knüpft an etwas Aktuelles an, über das gerade geredet wird","Die Haltung ist von Anfang an spürbar und wird begründet","Das Thema selbst steht im Mittelpunkt, nicht die Textbeilage"],
+    Einleitung:["Anlass knapp umreißen und rasch zur eigenen These kommen"],
+    Hauptteil:["Gründe mit Beispielen aus dem Alltag oder aus der Beilage stützen","Gegenseite kurz zu Wort kommen lassen und widerlegen"],
+    Schluss:["Mit einem Satz enden, der hängen bleibt: Forderung, Ausblick oder zugespitzte Frage"],
+    Sprache:["Meist ohne „ich“ und ohne Anrede der Leser:innen","Pointiert, bildhaft, gern mit Ironie, aber nie beleidigend","Absätze durch passende Verknüpfungen verbinden"],
   },
   leserbrief:{
-    Allgemeines:["Reaktion auf einen veröffentlichten Text","Richtet sich an den Verfasser des Textes oder an Herausgeber:in/Chefredaktion des Mediums","Argumentiert die eigene Sicht der Dinge","Stellungnahme zu einzelnen Aussagen oder zum Thema des Textes","Briefform einhalten: Anrede · Einleitung · Hauptteil (5-Satz oder LUZMA) · Schluss mit Appell/Forderung · Grußformel, Unterschrift","Briefkopf (Ort, Datum, Betreffzeile) ist laut Textsortenkatalog bei der SRDP nicht notwendig"],
-    Einleitung:["Bezugnahme auf den Ausgangstext: welcher Artikel, welches Thema, wer/wann verfasst, wo veröffentlicht, welcher strittige Punkt — bildet die Überleitung zum Hauptteil"],
-    Hauptteil:["Ausführung der eigenen Ansichten: kritisieren, kommentieren, beurteilen der Aussagen des Textes, Stellung nehmen, aus eigener Sicht schildern, andere Perspektive einnehmen"],
-    Schluss:["Schlussfolgerung, Fazit, Mahnung, Resümee, Appell"],
-    Sprache:["Keine langen Sätze","Knappe, präzise Sprache","Zugespitzte und pointierte Äußerungen"],
+    Allgemeines:["Antwort auf einen bestimmten Zeitungsbeitrag","Geht an die Redaktion, gelesen wird er von allen","Zustimmen, widersprechen oder etwas ergänzen: alles ist möglich","Anrede, Grußformel und Name gehören dazu; Ort, Datum und Betreff verlangt der Textsortenkatalog nicht"],
+    Einleitung:["Auf welchen Beitrag antwortest du (Titel, Verfasser:in, Medium, Datum), und welche Aussage hat dich zum Schreiben gebracht?"],
+    Hauptteil:["Eigene Sicht mit zwei bis drei Gründen erklären","Mindestens eine Aussage des Beitrags aufgreifen und darauf eingehen","Eigene Erfahrungen sind erlaubt, wenn sie etwas belegen"],
+    Schluss:["Sagen, was sich ändern soll, oder das Ergebnis in einem Satz festhalten; danach Gruß und Name"],
+    Sprache:["Persönlich, aber höflich","Rasch zur Sache kommen: Der Platz auf der Leserbriefseite ist knapp"],
   },
   eroerterung:{
-    Allgemeines:["Konfrontation mit einem Problem oder Sachverhalt","Darlegung der Argumente pro und contra","Abwägen und bewerten","Fazit am Schluss — auch ein Kompromiss ist möglich","Themen aus den Lebensbereichen","Textgebundene Erörterung: Grundlagentext muss genannt werden, damit der thematische Zusammenhang klar ist","Keine explizite Ich-Form, außer im zweiten Schlussteil","Fragestellung beachten: W-Fragen → linear, offene Fragen → dialektisch","5-Satz, LUZMA"],
-    Einleitung:["Hinführung zum Thema — bei textgebundener Erörterung mit Angabe des Grundlagentextes","Varianten: Definition, historischer/geografischer Vergleich, aktuelles Ereignis mit Textbezug, persönliches Erlebnis, Statistik, These — Frage als Überleitung"],
-    Hauptteil:["Linear: nur Argumente, die die Frage/These belegen","Dialektisch: Pro- und Contra-Argumente","Textbezogen: unter Zuhilfenahme von Argumenten aus der Textbeilage — Blocksystem oder Reißverschlusssystem"],
-    Schluss:["Wichtige Gedanken, Ausblick auf die Zukunft, eigene Meinung = Ich"],
-    Sprache:["Sachlicher Stil","Verknüpfungswörter wichtig, z. B. „einerseits – andererseits …“","Wortschatz themenabhängig"],
+    Allgemeines:["Eine strittige Frage gründlich durchdenken und am Ende beantworten","Zwei Wege: linear (eine Richtung, Gründe steigern sich) oder dialektisch (beide Seiten abwägen)","„Soll …?“ oder „Ist es richtig, dass …?“ verlangt meist beide Seiten, „Warum …?“ oder „Welche Folgen …?“ eher den linearen Weg","Liegt eine Textbeilage vor, wird sie genannt und genutzt"],
+    Einleitung:["Zur Frage hinführen, zum Beispiel über ein aktuelles Ereignis, eine Zahl, eine Beobachtung oder einen Blick in die Vergangenheit","Die Frage am Ende der Einleitung klar stellen"],
+    Hauptteil:["Jedes Argument besteht aus Behauptung, Begründung und Beispiel","Dialektisch: erst die eine, dann die andere Seite, oder Punkt für Punkt im Wechsel","Gedanken aus der Beilage aufgreifen, ergänzen oder anzweifeln"],
+    Schluss:["Abwägen und die Frage beantworten; hier darf die eigene Meinung stehen, auch als Mittelweg"],
+    Sprache:["Ruhig und sachlich, bis zum Schluss ohne „ich“","Verknüpfungen zeigen, ob ein Gedanke stützt, einschränkt oder widerspricht"],
   },
   textanalyse:{
-    Allgemeines:["Beschreibt sachlich und in eigenen Worten den Sinn eines Textes","Text verstehen — sprachliche Strategien der Autor:innen durchschauen und Strukturen begreifen"],
-    Einleitung:["Eckdaten zum Text: Titel, Autor:in, Gattungsform, Erscheinungsjahr, Thema","Alternativ: Einstieg mit einem aussagekräftigen Textzitat, dann die Eckdaten liefern"],
-    Hauptteil:["Inhaltsangabe","Charakteristik der Hauptfiguren und Verhältnis der Figuren zueinander","Formale Analyse","Sprachliche Analyse"],
-    Schluss:["Funktion des Ausgangstextes benennen und begründen: Informationsfunktion (z. B. Nachrichtenmeldung — sachlich über Fakten berichten), Meinungsbildungsfunktion (z. B. Kommentar — zu einer Haltung überzeugen) oder Unterhaltungsfunktion (z. B. Glosse, Feature — unterhalten, Lesevergnügen bieten)","Mischformen sind die Regel, nicht die Ausnahme (z. B. ein Bericht mit unterhaltsamen Formulierungen oder ein Kommentar, der zugleich informiert) — dann die überwiegende Funktion benennen und am Text festmachen"],
-    Sprache:["Bei einer Textanalyse geht es darum, einen Text und seinen Aufbau genau zu beschreiben — im Hinblick auf Inhalt, Sprache und Gestaltung. „Analyse“ (altgriechisch: auflösen) heißt: ein Ganzes in einzelne Teile zerlegen und diese genau betrachten"],
+    Allgemeines:["Untersucht, wie ein Sachtext gemacht ist und was er damit erreicht","Zum Thema des Textes wird nicht Stellung genommen","Jede Beobachtung braucht eine Textstelle"],
+    Einleitung:["Angaben zum Text (Verfasser:in, Titel, Textsorte, Medium, Datum), Thema und vermutete Absicht"],
+    Hauptteil:["Inhalt in wenigen Sätzen","Aufbau: Welche Aufgabe hat jeder Abschnitt?","Sprache: auffällige Wörter, Sätze und Stilmittel samt Wirkung"],
+    Schluss:["Was will der Text vor allem: informieren, überzeugen oder unterhalten? Mit den eigenen Ergebnissen begründen","Treffen mehrere Absichten zu, die stärkste nennen"],
+    Sprache:["Präsens, sachlich, Fachbegriffe richtig verwenden","Kurze Zitate mit Zeilenangabe in eigene Sätze einbauen"],
   },
   textinterpretation:{
-    Allgemeines:["Kurzprosa: Erzählweise, Figuren, Handlung und Symbolik deuten (Belege mit Z.)","Lyrik: Form, Sprache und lyrisches Ich deuten (Belege mit V.)","Gedichtvergleich: zwei Gedichte an einem Vergleichsaspekt vergleichend deuten"],
-    Einleitung:["Kurzprosa: Form, Titel, Autor:in, Jahr, Thema","Lyrik: Gattung, Titel, Autor:in, Jahr, Thema","Gedichtvergleich: beide Gedichte und der Vergleichsaspekt"],
-    Hauptteil:["Inhalt kurz und nachvollziehbar wiedergeben","Kurzprosa: Erzählform, Zeit, Figuren, Sprache, Symbole","Lyrik: Strophe, Reim, Metrum, Bilder, Klang","Gedichtvergleich: aspektgeleitet, Gemeinsamkeiten und Unterschiede","Deutungshypothese entwickeln und am Text überprüfen; Symbolgehalt erklären"],
-    Schluss:["Knappe Zusammenfassung der Interpretationsergebnisse (Kurzprosa: auch Titel und Ende; Gedichtvergleich: Vergleichsergebnis)"],
-    Sprache:["Die Textinterpretation baut auf der Analyse auf und geht einen Schritt weiter: Sie deutet den Text. Fachtermini korrekt und einheitlich, eigenes vom Text gelöstes Vokabular, direkte und indirekte Zitate klar gekennzeichnet"],
+    Allgemeines:["Untersucht einen literarischen Text und sagt, was er bedeuten kann","Kurzprosa wird mit Zeilen (Z.) belegt, Lyrik mit Versen (V.)","Beim Gedichtvergleich gibt ein gemeinsamer Aspekt die Richtung vor"],
+    Einleitung:["Gattung oder Form, Titel, Autor:in, Jahr und Thema","Gedichtvergleich: Angaben zu beiden Gedichten und der Vergleichsaspekt"],
+    Hauptteil:["Inhalt knapp, damit Platz für die Deutung bleibt","Kurzprosa: Wer erzählt wie, was treibt die Figuren an, welche Dinge haben eine zweite Bedeutung?","Lyrik: Wer spricht, wie klingt und wie ist das Gedicht gebaut, welche Bilder tragen es?","Gedichtvergleich: in jedem Absatz beide Gedichte unter einem Gesichtspunkt"],
+    Schluss:["Deutung in wenigen Sätzen bündeln; Titel und Ende noch einmal ansehen","Gedichtvergleich: Was verbindet, was trennt die beiden?"],
+    Sprache:["Präsens; Deutungen vorsichtig formulieren („lässt sich lesen als …“)","Fachbegriffe nur, wenn eine Wirkung dazukommt; Zitate kennzeichnen"],
   },
 };
 
 const WORDBANK = [
-  {l:"Einen Grund ausdrücken", w:"weil, deswegen, denn, deshalb, aus diesem Grund"},
-  {l:"Eine Absicht ausdrücken", w:"damit, um … zu, mit dem Ziel, eine Person möchte"},
-  {l:"Eine Einschränkung ausdrücken", w:"obwohl, obgleich, trotzdem, zwar … aber …, zu hinterfragen ist allerdings, der oben genannten Aussage kann nur teilweise zugestimmt werden, weil …"},
-  {l:"Eine Bedingung ausdrücken", w:"wenn, falls, sofern, unter der Bedingung, dass …, sonst, andernfalls"},
-  {l:"Eine Folge ausdrücken", w:"sodass, folglich, daraus folgt, also, infolgedessen"},
-  {l:"Argumente aufzählen", w:"zunächst, an erster Stelle, dann, ferner, weiterhin, des Weiteren, außerdem, ebenso, davon abgesehen, zweitens, drittens …, zusätzlich, darüber hinaus, hinzu kommt, dass …, ein weiteres Argument, schließlich, zuletzt"},
-  {l:"Argumente steigern", w:"besonders betonen/unterstreichen sollte man …, noch wichtiger/überzeugender erscheint Folgendes, weitaus schwerer wiegt …, viel bedenklicher ist …, klarer erkennbar ist Folgendes"},
-  {l:"Gegensätze bilden", w:"auf der einen … auf der anderen Seite, im Gegensatz dazu, jedoch, hingegen, allerdings, demgegenüber, während bisher … soll nun …, dagegen lässt sich einwenden, neben den positiven ergeben sich auch negative Aspekte"},
-  {l:"Schlussformeln", w:"schlussendlich zeigt sich, dass …; zusammenfassend erkennt man, dass …; zusammenfassend lässt sich sagen, dass …; alles in allem verweist … auf …; abschließend soll betont werden, dass …; letztendlich soll darauf hingewiesen werden, dass …"},
+  {l:"Einen Grund nennen", w:"weil, da, denn, nämlich, deshalb, daher, aus diesem Grund, das liegt daran, dass …"},
+  {l:"Ein Ziel nennen", w:"damit, um … zu, zu diesem Zweck, in der Hoffnung, dass …"},
+  {l:"Etwas einschränken", w:"zwar … aber, obwohl, trotzdem, dennoch, allerdings, nur zum Teil, das gilt freilich nur, wenn …"},
+  {l:"Eine Bedingung stellen", w:"wenn, falls, sofern, vorausgesetzt, andernfalls, nur dann, wenn …"},
+  {l:"Eine Folge zeigen", w:"sodass, folglich, dadurch, also, das führt dazu, dass …"},
+  {l:"Gedanken reihen", w:"zuerst, danach, außerdem, zudem, ebenso, darüber hinaus, dazu kommt, dass …, zuletzt"},
+  {l:"Etwas stärker gewichten", w:"vor allem, besonders, mehr noch, entscheidend ist, dass …, am meisten zählt, dass …"},
+  {l:"Einen Gegensatz zeigen", w:"aber, doch, dagegen, hingegen, während, im Unterschied dazu, anders sieht es aus, wenn …"},
+  {l:"Zum Schluss kommen", w:"insgesamt, kurz gesagt, am Ende bleibt, daraus ergibt sich, alles spricht dafür, dass …"},
 ];
 
 const CHAINS = [
-  "einerseits – andererseits – somit","in erster Linie – des Weiteren – schlussendlich",
-  "zum einen – zum anderen – am wichtigsten","einerseits – außerdem – das Allerwichtigste",
-  "zum einen – zum anderen – schließlich","denn – außerdem – letztlich",
-  "denn – außerdem – deshalb","erstens – zweitens – vor allem",
-  "dann – weiters – letztlich","erstens – zweitens – dadurch",
-  "einerseits – andererseits – das Beste","einerseits – andererseits – hauptsächlich",
-  "erstens – zweitens – drittens","früher – heute – morgen",
-  "früher – heute – leider","gestern – heute – schlussendlich",
+  "zuerst – danach – vor allem","zwar – aber – deshalb",
+  "zunächst – außerdem – entscheidend ist","auf den ersten Blick – bei näherem Hinsehen – daher",
+  "bisher – inzwischen – künftig","sicher – dennoch – unterm Strich",
+  "ein Grund – ein weiterer Grund – der wichtigste Grund","kurzfristig – langfristig – insgesamt",
+  "für die Einzelnen – für die Schule – für die Gesellschaft","in der Theorie – in der Praxis – folglich",
 ];
 
 const SCHLUSSAUFGABEN = [
-  "Kurze Zusammenfassung der wichtigsten Gesichtspunkte",
-  "Persönliche Meinung — nicht nur nennen, dass einem etwas gefällt, sondern auch begründen, warum",
-  "Ausblick auf eine künftige Entwicklung",
-  "Gedanken oder Frage aus der Einleitung abrunden bzw. beantworten",
-  "Auf Widersprüche hinweisen und differenzieren",
+  "Die Frage oder das Bild vom Anfang noch einmal aufgreifen",
+  "Das Ergebnis in ein bis zwei Sätzen festhalten, statt alles zu wiederholen",
+  "Den eigenen Standpunkt mit dem stärksten Grund verbinden (wenn die Textsorte eine Meinung verlangt)",
+  "Sagen, was offen bleibt oder wo die eigene Antwort an Grenzen stößt",
+  "Nach vorn schauen: Was sollte jetzt geschehen, und wer müsste es tun?",
 ];
 
 const WEITEREMITTEL = [
-  {l:"(Teilweise) Zustimmung ausdrücken", w:"zugestehen, zugeben, bestätigen, einräumen, anerkennen, billigen, nur bedingt richtig, teilweise nachvollziehbar, vorausgesetzt, man muss auch berücksichtigen/einkalkulieren, dass …, eingestehen, zwar … aber"},
-  {l:"Vergleiche & Annäherungen einbauen", w:"im Vergleich zu, vorausgesetzt, dass …, demgegenüber, einerseits … andererseits, allerdings, unter Berücksichtigung von …, wenn auch … so doch, im Unterschied zu …, im Gegensatz zu …"},
-  {l:"Begründungen & Schlussfolgerungen formulieren", w:"weil, da, denn, das zeigt sich daran, der Grund dafür ist, darum, deshalb, also, demnach, infolge, bekanntlich, beweisend, belegbar, daher ergibt sich, dass …"},
-  {l:"Ablehnung ausdrücken", w:"es ist falsch, dass …, diesem Argument ist nicht zuzustimmen, weil …, ablehnen, zurückweisen, bezweifeln, in Frage stellen, kritisieren, bestreiten, entgegenhalten, korrigieren, widersprechen, dagegen spricht, dass …"},
+  {l:"Zustimmen, ganz oder teilweise", w:"zustimmen, recht geben, bestätigen, einräumen, daran ist richtig, dass …, das überzeugt, solange …, im Kern stimmt das, aber …"},
+  {l:"Vergleichen", w:"ähnlich wie, genauso, verglichen mit, anders als, größer/kleiner als, während … gilt für … das Gegenteil"},
+  {l:"Schlüsse ziehen", w:"daraus folgt, das zeigt, demnach, somit, das spricht dafür, dass …, wer das ernst nimmt, muss auch …"},
+  {l:"Widersprechen", w:"ablehnen, bezweifeln, bestreiten, widerlegen, das trifft nicht zu, denn …, dabei wird übersehen, dass …, dieser Schluss geht zu weit"},
 ];
 
 const PHRASEBEISPIELE = [
   {l:"Einleitung", p:[
-    "Und schon wieder ist es passiert: Um das alljährliche [Sommerloch] zu füllen, wird wieder einmal die Diskussion um [Thema] aufgerollt. — lebendig und originell formulieren",
-    "Gerade ist [Ort/Institution] heftig über [Thema] diskutiert worden. Das Thema [Thema] ist ein Dauerbrenner, nicht nur in [Ort]. — Thema klar und kurz vorstellen",
-    "Doch wer kann sich schon für [Thema/Person], die/der sich [Eigenschaft] auf die Fahnen heftet, entscheiden? Mal ehrlich, hätten Sie gerne, dass …? Wenn ja, geht es Ihnen wie dem überwiegenden Teil der [Bevölkerung]. — eigene Meinung zum Thema deutlich machen",
+    "Montagfrüh, [Ort]: [kurze Szene zum Thema]. Was wie eine Kleinigkeit aussieht, betrifft [Personengruppe] jeden Tag. — mit einer Szene beginnen",
+    "[Zahl] von zehn [Personen] geben an, dass [Aussage]. Über [Thema] muss man also reden. — mit einer Zahl aus der Textbeilage beginnen",
+    "[Institution] plant [Vorhaben]. Die einen freut das, die anderen fürchten [Folge]. — den Streitpunkt sofort zeigen",
   ]},
   {l:"Hauptteil", p:[
-    "Noch einmal soll erwähnt werden, dass … — Wiederholung des Gesagten mit anderen Worten",
-    "Was ist, wenn sich niemand dieser [Personengruppe] annimmt? — direkte, rhetorische Frage an das Lesepublikum",
-    "Einfacher ist es sicher, den bereits vorgegebenen Weg weiterzugehen, aber … Dabei darf nicht vergessen werden, dass … — Hauptteil mit Gegenargumenten, die entkräftet werden",
+    "Am deutlichsten sieht man das bei [Beispiel]: [Beobachtung]. — einen Grund anschaulich machen",
+    "Dagegen wird oft [Einwand] vorgebracht. Übersehen wird dabei, dass [Entkräftung]. — einen Einwand beantworten",
+    "Wer [Forderung] ablehnt, müsste erklären, wie sonst [Ziel] erreicht werden soll. — die Gegenseite in die Pflicht nehmen",
   ]},
   {l:"Schluss", p:[
-    "Wenn der Kurs, den [Akteur:innen] jetzt eingeschlagen haben, so weitergeht, dann bedeutet das … — Leser:innen zum Nachdenken bringen",
-    "Liegt Ihnen nicht auch [Thema] am Herzen? Wegschauen mag zwar eine Lösung sein, aber ist sie auch die richtige? — Appell an das Publikum richten",
+    "Die Szene vom Anfang wird sich wiederholen, solange [Zustand]. Ändern könnte das [Person/Institution]. — den Einstieg aufgreifen",
+    "Der erste Schritt wäre klein: [konkrete Maßnahme]. — mit einem machbaren Vorschlag enden",
   ]},
 ];
 
 const GRAFIKEN = [
-  {l:"Thema & Titel benennen", p:["Die Grafik behandelt das Thema …","Das Kreisdiagramm setzt sich mit … auseinander.","Das Diagramm hat den Titel …, die Grafik ist mit „…“ betitelt."]},
-  {l:"Aufbau beschreiben", p:["Dieses Balkendiagramm stellt … dar.","Dieses Säulendiagramm gibt … wieder.","Die x- und die y-Achse sind mit … beschriftet.","In der Legende sind folgende Einträge vorhanden: …"]},
-  {l:"Aussage herausarbeiten", p:["Das Diagramm arbeitet … heraus.","Diese Grafik betont/hebt … hervor und stellt … in den Mittelpunkt."]},
+  {l:"Vorstellen", p:["Das [Balken-/Kreis-/Liniendiagramm] „[Titel]“ zeigt, wie viele …","Die Daten stammen von [Quelle] aus dem Jahr [Jahr]; befragt wurden [Anzahl] Personen."]},
+  {l:"Lesen helfen", p:["Waagrecht sind … eingetragen, senkrecht …","Jede Farbe steht für …","Die Angaben sind in Prozent / in absoluten Zahlen."]},
+  {l:"Auswerten", p:["Den höchsten Wert erreicht …, den niedrigsten …","Zwischen [Jahr] und [Jahr] hat sich der Anteil fast verdoppelt / kaum verändert.","Auffällig ist, dass … Das könnte daran liegen, dass …"]},
 ];
 
 const STIL_KATEGORIEN = ["Klang & Wiederholung","Bildsprache","Steigern & Abschwächen","Gegensatz & Haltung","Satzbau","Publikum & Appell"];
 
 const STILMITTEL = [
-  {name:"Alliteration", kat:0, def:"Wiederholter Anfangslaut aufeinanderfolgender, meist betonter Wörter.", beispiele:["„sie sieht, sie schreit“","„mit Kind und Kegel“","„wir wollen weit weg“"], wirkung:"Verstärkt die Einprägsamkeit und lenkt die Aufmerksamkeit auf wichtige Wörter."},
-  {name:"Anapher", kat:0, def:"Wiederholung eines Wortes oder einer Wortgruppe am Anfang von Sätzen, Strophen oder Zeilen.", beispiele:["„Sollen wir das etwa glauben? Sollen wir das einfach hinnehmen?“","„Das Wasser rauscht, das Wasser schwoll.“ (Goethe)"], wirkung:"Hebt die Aussage hervor und verdeutlicht sie durch Nachdruck am Satz- oder Versanfang."},
-  {name:"Epipher", kat:0, def:"Wiederholung von Wörtern oder Wortgruppen am Ende aufeinanderfolgender Sätze — die Umkehrung der Anapher.", beispiele:["„Nicht jetzt, sagte er. Nachher, sagte er.“"], wirkung:"Betont das Wiederholte am Satzende und lässt es nachklingen."},
-  {name:"Wiederholung", kat:0, def:"Wörter, Wortgruppen oder Sätze kommen mehrfach vor.", beispiele:["„bald da, bald dort“"], wirkung:"Hebt Wichtiges hervor, indem es mehrfach vorkommt."},
-  {name:"Parallelismus", kat:0, def:"Aufeinanderfolgende Sätze oder Satzteile haben den gleichen Satzbau.", beispiele:["„Wir wollen gehört werden. Wir wollen ernst genommen werden. Wir wollen mitentscheiden.“"], wirkung:"Erzeugt Rhythmus und verstärkt die Aussage durch den gleichen Satzbau."},
-  {name:"Trikolon", kat:0, def:"Drei Wörter, Wortgruppen oder Sätze mit ähnlicher Struktur werden aneinandergereiht.", beispiele:["„Veni, vidi, vici.“"], wirkung:"Wirkt geschlossen und überzeugend — die Dreierstruktur klingt besonders rund."},
+  {name:"Alliteration", kat:0, def:"Mehrere Wörter, die nahe beieinanderstehen, beginnen mit demselben Laut.", beispiele:["„Lange Listen langweilen Leser.“","„mit Kind und Kegel“"], wirkung:"Der gleiche Klang macht die Stelle auffällig und leicht zu merken."},
+  {name:"Anapher", kat:0, def:"Mehrere Sätze oder Verse hintereinander fangen mit demselben Wort oder denselben Wörtern an.", beispiele:["„Wer schweigt, stimmt zu. Wer schweigt, macht mit.“","„Das Wasser rauscht’, das Wasser schwoll“ (Goethe, „Der Fischer“)"], wirkung:"Der wiederkehrende Anfang hämmert die Aussage ein und gibt dem Text einen Takt."},
+  {name:"Epipher", kat:0, def:"Mehrere Sätze oder Verse hintereinander hören mit demselben Wort oder denselben Wörtern auf, also das Gegenstück zur Anapher.", beispiele:["„Der Bus kam nicht. Der Anruf kam nicht. Die Hilfe kam nicht.“"], wirkung:"Das wiederholte Satzende hallt nach und klingt endgültig."},
+  {name:"Wiederholung", kat:0, def:"Dasselbe Wort oder dieselbe Wendung taucht mehrmals auf, egal an welcher Stelle.", beispiele:["„Wir warten und warten, und am Ende warten wir wieder.“"], wirkung:"Was öfter vorkommt, bleibt als wichtig in Erinnerung."},
+  {name:"Parallelismus", kat:0, def:"Benachbarte Sätze oder Satzteile sind nach demselben Muster gebaut.", beispiele:["„Die Stadt wächst, das Dorf schrumpft, der Bus fährt seltener.“"], wirkung:"Das gleiche Baumuster ordnet die Gedanken und macht sie gut vergleichbar."},
+  {name:"Trikolon", kat:0, def:"Dreierfigur: Drei gleich gebaute Wörter, Wortgruppen oder Sätze folgen aufeinander.", beispiele:["„Veni, vidi, vici.“ (Caesar)","„laut, bunt und fröhlich“"], wirkung:"Drei Glieder klingen vollständig und abgerundet."},
 
-  {name:"Metapher", kat:1, def:"Sprachliches Bild: Zwei Wörter, die gewöhnlich nicht zusammengehören, werden ohne Vergleichswort verknüpft (Bedeutungsübertragung).", beispiele:["„Warteschlange“","„Menschentraube“","„Licht ins Dunkel bringen“"], wirkung:"Veranschaulicht und umschreibt bildhaft; weckt Assoziationen."},
-  {name:"Vergleich", kat:1, def:"Zwei Sachverhalte werden mit „wie“ oder „als“ einander gegenübergestellt.", beispiele:["„Er sah mich an wie ein gehetztes Wild.“","„Sie sah aus wie ein Engel.“"], wirkung:"Veranschaulicht durch die Gegenüberstellung mit etwas Bekanntem."},
-  {name:"Personifikation", kat:1, def:"Vermenschlichung: Gegenständen oder abstrakten Begriffen werden menschliche Eigenschaften oder Handlungen zugeschrieben.", beispiele:["„Das Glück lacht uns an.“","„Das Unheil schaut drohend und mit tausend Augen aus der Finsternis.“","„Die Fabriken dieser Welt keuchen und prusten dunklen, giftigen Rauch in die Luft.“"], wirkung:"Macht die Darstellung lebendig und schafft Nähe oder Atmosphäre."},
-  {name:"Symbol", kat:1, def:"Ein konkretes Bild oder Objekt steht stellvertretend für eine abstrakte Idee oder einen größeren Sinnzusammenhang.", beispiele:["Die Taube als Bild für den Frieden."], wirkung:"Verdichtet Bedeutung und verlangt von den Lesenden eine eigene Deutungsleistung."},
-  {name:"Allusion", kat:1, def:"Anspielung auf eine Person, ein Ereignis oder etwas Literarisches bzw. Künstlerisches.", beispiele:["„sein Waterloo erleben“ (Anspielung auf Napoleons Niederlage bei Waterloo)","„seine Hände in Unschuld waschen“ (Anspielung auf Pontius Pilatus)"], wirkung:"Ruft durch die Anspielung eine bildhafte Vorstellung und Vorwissen wach."},
-  {name:"Wortspiel", kat:1, def:"Geistreiche, oft witzige Verwendung gleich oder ähnlich klingender Wörter mit unterschiedlicher Bedeutung.", beispiele:["„Ich bin dir Farfalle“ (Werbung: Lieferando)","„Wir haben die Schnauze voll“ (Werbung: WWF, Delfin mit Plastikmüll)"], wirkung:"Erregt Aufmerksamkeit und sorgt für Humor."},
+  {name:"Metapher", kat:1, def:"Ein Wort wird aus seinem gewohnten Bereich in einen anderen übertragen, ohne „wie“ oder „als ob“.", beispiele:["„Ihr Terminkalender ist ein Dschungel.“","„Eine Welle von Anfragen überrollte das Büro.“"], wirkung:"Macht Abstraktes sichtbar und ruft zusätzliche Vorstellungen hervor."},
+  {name:"Vergleich", kat:1, def:"Zwei Dinge werden ausdrücklich nebeneinandergestellt, meist mit „wie“ oder „als ob“.", beispiele:["„Der Turnsaal war kalt wie ein Keller.“","„Er redet, als ob er pro Wort bezahlt würde.“"], wirkung:"Erklärt etwas Unbekanntes durch etwas, das alle kennen."},
+  {name:"Personifikation", kat:1, def:"Dinge, Tiere oder Begriffe verhalten sich wie Menschen.", beispiele:["„Der alte Drucker weigert sich seit Montag.“","„Die Müdigkeit setzte sich neben mich.“"], wirkung:"Lebloses wird lebendig; das schafft Nähe oder eine besondere Stimmung."},
+  {name:"Symbol", kat:1, def:"Ein Gegenstand, ein Tier oder eine Farbe steht für einen Gedanken, der darüber hinausgeht.", beispiele:["Die Taube als Zeichen für den Frieden.","Die Waage als Zeichen für Gerechtigkeit."], wirkung:"Sagt viel mit einem einzigen Bild und lässt die Lesenden mitdeuten."},
+  {name:"Allusion", kat:1, def:"Anspielung: Der Text deutet auf eine Person, ein Ereignis oder ein Werk hin, ohne es zu erklären.", beispiele:["„sein Waterloo erleben“ (Napoleons Niederlage)","„seine Hände in Unschuld waschen“ (Pontius Pilatus in der Bibel)"], wirkung:"Holt Vorwissen herein; wer die Anspielung erkennt, fühlt sich eingeweiht."},
+  {name:"Wortspiel", kat:1, def:"Spiel mit Wörtern, die mehrere Bedeutungen haben oder fast gleich klingen.", beispiele:["„Unser Chor sucht Leute mit Stimmrecht.“","„Bei dieser Bäckerei geht alles auf.“"], wirkung:"Überrascht, bringt zum Schmunzeln und weckt Neugier."},
 
-  {name:"Hyperbel", kat:2, def:"Bewusst starke Übertreibung eines Sachverhalts.", beispiele:["„Er hatte tausendmal nachgefragt.“","„Die Zeit verging unendlich langsam.“"], wirkung:"Drückt Emotionalität und Leidenschaft aus; wirkt eindringlich oder komisch."},
-  {name:"Klimax", kat:2, def:"Steigerung oder Häufung von Begriffen, die immer bedeutender werden — oft in einem Dreierschritt.", beispiele:["„Ich habe ihn gebeten, angefleht, beschworen.“","„Ich kam, sah und siegte.“"], wirkung:"Steigert die Aufmerksamkeit Schritt für Schritt bis zu einem Höhepunkt."},
-  {name:"Correctio", kat:2, def:"Ein schwächerer Ausdruck wird durch einen stärkeren ersetzt.", beispiele:["„Es war ein Erfolg, was sage ich, ein Triumph.“","„Ich werde mich voll bemühen oder besser gesagt bis zum Äußersten gehen.“"], wirkung:"Verstärkt die Aussage, weil der schwächere Ausdruck durch einen stärkeren ersetzt wird."},
-  {name:"Litotes", kat:2, def:"Doppelte Verneinung, die eine Aussage abschwächt.", beispiele:["„nicht übel“ statt „gut“","„nicht gerade sehr tapfer“ statt „ziemlich feige“"], wirkung:"Verstärkt paradoxerweise durch Abschwächung — das Gemeinte klingt zurückhaltend, aber nachdrücklich."},
-  {name:"Euphemismus", kat:2, def:"Beschönigende, verharmlosende Umschreibung eines unangenehmen Sachverhalts (Beschönigung).", beispiele:["„in die Geborgenheit des Herrn eingehen“ (= sterben)","„jemanden um die Ecke bringen“ (= töten)","„entschlafen“ (= sterben)"], wirkung:"Verharmlost und mildert, was unangenehm oder schmerzhaft ist."},
+  {name:"Hyperbel", kat:2, def:"Starke Übertreibung, die niemand wörtlich nimmt.", beispiele:["„Auf diese Antwort warte ich seit hundert Jahren.“","„Mein Rucksack wiegt eine Tonne.“"], wirkung:"Zeigt, wie stark das Gefühl ist, oder wirkt komisch."},
+  {name:"Klimax", kat:2, def:"Steigerung: Jedes Glied einer Reihe ist stärker als das vorige.", beispiele:["„Erst war es ein Gerücht, dann ein Verdacht, schließlich ein Skandal.“"], wirkung:"Baut Spannung auf und führt zu einem Höhepunkt hin."},
+  {name:"Correctio", kat:2, def:"Selbstverbesserung: Ein Ausdruck wird sofort zurückgenommen und durch einen treffenderen, meist stärkeren ersetzt.", beispiele:["„Das war mutig, nein, es war tollkühn.“","„Wir sind enttäuscht, besser gesagt: Wir sind empört.“"], wirkung:"Lenkt den Blick auf das zweite, schärfere Wort."},
+  {name:"Litotes", kat:2, def:"Etwas wird ausgedrückt, indem das Gegenteil verneint wird.", beispiele:["„keine schlechte Idee“ (= eine gute Idee)","„nicht ungeschickt“ (= geschickt)"], wirkung:"Klingt zurückhaltend und betont das Gemeinte gerade dadurch."},
+  {name:"Euphemismus", kat:2, def:"Beschönigung: Für etwas Unangenehmes steht ein milderes oder freundlicheres Wort.", beispiele:["„Preisanpassung“ (= Preiserhöhung)","„von uns gehen“ (= sterben)"], wirkung:"Nimmt einer Sache die Härte oder verschleiert sie."},
 
-  {name:"Antithese", kat:3, def:"Zwei gegensätzliche Begriffe oder Gedanken werden einander bewusst gegenübergestellt.", beispiele:["„Der eine spart, der andere verschwendet.“"], wirkung:"Schärft Gegensätze und macht Positionen klar erkennbar."},
-  {name:"Paradoxon", kat:3, def:"Eine scheinbar widersprüchliche Aussage, die bei genauerem Nachdenken einen tieferen Sinn offenbart.", beispiele:["„Weniger ist mehr.“"], wirkung:"Irritiert bewusst und regt zum Nachdenken an."},
-  {name:"Ironie", kat:3, def:"Behauptungen, die nicht ernst gemeint sind und eigentlich das Gegenteil bedeuten — erkennbar an Kontext oder Tonfall.", beispiele:["„Das hast du toll hinbekommen.“","„Wirklich, das war vielleicht eine geniale Idee.“"], wirkung:"Verspottet oder enttarnt indirekt — gemeint ist das Gegenteil des Gesagten."},
-  {name:"Praeteritio", kat:3, def:"Auch Paralipse: Der Sprechende hebt etwas besonders hervor, indem er sagt, er wolle es übergehen und nicht besprechen.", beispiele:["„Und wir wollen nicht davon sprechen, dass …“","„Wir wollen davon absehen, dass Politiker Unsummen verdienen, sondern stattdessen darauf eingehen, dass …“"], wirkung:"Betont etwas besonders, indem angeblich darüber hinweggegangen wird."},
+  {name:"Antithese", kat:3, def:"Gegensätzliche Begriffe oder Gedanken stehen einander direkt gegenüber.", beispiele:["„Oben wird geplant, unten wird gefroren.“"], wirkung:"Lässt Unterschiede scharf hervortreten."},
+  {name:"Paradoxon", kat:3, def:"Eine Aussage scheint sich selbst zu widersprechen und ergibt erst beim Nachdenken Sinn.", beispiele:["„Weniger ist mehr.“"], wirkung:"Macht stutzig und fordert zum Weiterdenken auf."},
+  {name:"Ironie", kat:3, def:"Gesagt wird das eine, gemeint ist das andere, meist das Gegenteil. Situation oder Ton verraten es.", beispiele:["„Sehr pünktlich!“ (zu jemandem, der eine Stunde zu spät kommt)"], wirkung:"Übt versteckt Kritik oder macht sich lustig."},
+  {name:"Praeteritio", kat:3, def:"Auch Paralipse: Jemand kündigt an, etwas nicht zu erwähnen, und erwähnt es genau damit.", beispiele:["„Von den drei geplatzten Terminen will ich gar nicht reden.“"], wirkung:"Das angeblich Ausgelassene fällt erst recht auf."},
 
-  {name:"Ellipse", kat:4, def:"Auslassung von Satzteilen, die sich aus dem Zusammenhang erschließen lassen.", beispiele:["„Ende gut, alles gut?“","„Was nun?“"], wirkung:"Erzeugt Aufmerksamkeit, Dringlichkeit und Tempo."},
-  {name:"Parenthese", kat:4, def:"Einschub: ein Nebengedanke wird mitten in einen Satz eingefügt (durch Gedankenstriche oder Klammern abgesetzt).", beispiele:["„Dieses Gesetz – das haben wir immer gefordert – muss verbessert werden.“"], wirkung:"Liefert einen zusätzlichen Hinweis oder Kommentar mitten im Satz."},
-  {name:"Aufzählung", kat:4, def:"Aneinanderreihung mehrerer Begriffe oder Argumente.", beispiele:["„Das kostet Zeit, Geld und Nerven.“"], wirkung:"Vermittelt Fülle und Nachdruck."},
-  {name:"Ausruf", kat:4, def:"Besonders nachdrückliche Aussage, meist mit Ausrufezeichen.", beispiele:["„So darf das nicht weitergehen!“"], wirkung:"Vermittelt Entschlossenheit und Emotionalität."},
+  {name:"Ellipse", kat:4, def:"Unvollständiger Satz: Ein Teil fehlt, wird aber mitverstanden.", beispiele:["„Was nun?“","„Ende gut, alles gut.“"], wirkung:"Macht den Text schnell, knapp und eindringlich."},
+  {name:"Parenthese", kat:4, def:"Ein Einschub unterbricht den Satz; er steht zwischen Gedankenstrichen, Klammern oder Kommas.", beispiele:["„Der neue Fahrplan – niemand hat ihn bestellt – gilt ab Montag.“"], wirkung:"Schiebt eine Zusatzinformation oder einen Kommentar nebenbei ein."},
+  {name:"Aufzählung", kat:4, def:"Mehrere gleichartige Wörter oder Wortgruppen stehen in einer Reihe.", beispiele:["„Es fehlen Sessel, Tische, Lampen und Steckdosen.“"], wirkung:"Zeigt Menge und Vielfalt."},
+  {name:"Ausruf", kat:4, def:"Ein Satz oder ein Wort voller Nachdruck, erkennbar am Rufzeichen.", beispiele:["„Jetzt reicht es!“"], wirkung:"Bringt Gefühl oder Entschlossenheit direkt zum Ausdruck."},
 
-  {name:"Rhetorische Frage", kat:5, def:"Scheinfrage: Die Antwort ist schon klar, es wird keine Antwort erwartet.", beispiele:["„Wie viele Menschen müssen noch sterben?“","„Wollen Sie diese Chance verstreichen lassen?“"], wirkung:"Steigert die Aufmerksamkeit und bindet das Publikum ein — die Antwort ist schon klar."},
-  {name:"Anrede", kat:5, def:"Direkte Hinwendung an die Adressat:innen.", beispiele:["„Sehr geehrte Damen und Herren, liebe Gäste!“"], wirkung:"Stellt einen direkten Bezug zum Publikum her."},
-  {name:"Appell", kat:5, def:"Auch Imperativ: direkte Aufforderung an das Publikum.", beispiele:["„Handeln wir jetzt!“","„Übernehmen Sie Verantwortung!“"], wirkung:"Fordert das Publikum unmittelbar zum Handeln auf."},
+  {name:"Rhetorische Frage", kat:5, def:"Eine Frage, auf die niemand antworten soll, weil die Antwort schon in ihr steckt.", beispiele:["„Wer steht schon gern eine Stunde im Stau?“","„Soll das etwa alles gewesen sein?“"], wirkung:"Zieht das Publikum auf die eigene Seite, weil es im Kopf selbst antwortet."},
+  {name:"Anrede", kat:5, def:"Der Text spricht Leser:innen oder Zuhörer:innen direkt an.", beispiele:["„Liebe Nachbarinnen und Nachbarn!“"], wirkung:"Stellt Kontakt her; alle fühlen sich gemeint."},
+  {name:"Appell", kat:5, def:"Aufforderung, etwas zu tun oder zu lassen, oft im Imperativ.", beispiele:["„Kommt zur Sitzung und redet mit!“","„Heben wir unsere Stimme!“"], wirkung:"Will das Publikum zum Handeln bringen."},
 ];
 
 const STIL_NAH = [
@@ -1637,28 +1634,38 @@ const QUIZ = [
   {satz:"Die Taube, die am Ende des Romans über dem zerstörten Dorf aufsteigt, steht für die Hoffnung auf Frieden.", antwort:"Symbol", erklaerung:"Ein konkretes Bild (die Taube) steht stellvertretend für eine abstrakte Idee (Frieden). Die Lesenden müssen diese Bedeutung selbst erschließen."},
   {satz:"Wollen wir wirklich tatenlos zusehen, wie das geschieht?", antwort:"Rhetorische Frage", erklaerung:"Die Frage verlangt keine Antwort, sondern suggeriert sie bereits: Nein, wir dürfen nicht zusehen. Das Publikum wird emotional eingebunden."},
   {satz:"Niemand hat uns gefragt. Niemand hat uns gewarnt. Niemand hat uns geholfen.", antwort:"Anapher", erklaerung:"Die dreifache Wiederholung von „Niemand hat …“ am Satzanfang erzeugt Nachdruck und einen eindringlichen Rhythmus."},
-  {satz:"Nicht jetzt, sagte er. Nachher, sagte er. Morgen, sagte er.", antwort:"Epipher", erklaerung:"Die Wiederholung steht am Satzende („sagte er“) — das ist die Umkehrung der Anapher. Das Gleichförmige wirkt ermüdend und vertröstend."},
+  {satz:"Die Straße war leer. Der Bahnhof war leer. Selbst das Kaffeehaus war leer.", antwort:"Epipher", erklaerung:"Die Wiederholung steht am Satzende („war leer“) — das ist das Gegenstück zur Anapher. Das Gleichförmige lässt den Ort verlassen wirken."},
   {satz:"Schnell, entschlossen und ohne zu zögern traf sie ihre Wahl.", antwort:"Trikolon", erklaerung:"Drei gleichrangige Glieder reihen sich aneinander — das wirkt geschlossen und entschlossen, ohne dass eine Steigerung vorliegt."},
   {satz:"Das Problem war ärgerlich, dann besorgniserregend, schließlich existenzbedrohend.", antwort:"Klimax", erklaerung:"Die Begriffe steigern sich in ihrer Intensität und führen die Aussage zu einem Höhepunkt."},
   {satz:"Die einen hungern, die anderen verschwenden.", antwort:"Antithese", erklaerung:"Die Gegenüberstellung von „hungern“ und „verschwenden“ macht den sozialen Gegensatz besonders scharf sichtbar."},
   {satz:"Ich habe dir das jetzt schon hundertmal erklärt.", antwort:"Hyperbel", erklaerung:"Die Zahl „hundertmal“ ist offensichtlich übertrieben — sie unterstreicht den Frust, nicht die tatsächliche Häufigkeit."},
   {satz:"„Das hast du ja wirklich elegant gelöst“, sagte sie, während die Scherben am Boden lagen.", antwort:"Ironie", erklaerung:"Gesagt wird das Gegenteil des Gemeinten — der Kontext (die Scherben) macht die kritische Absicht erkennbar."},
   {satz:"Der Betrieb kündigte eine „Freisetzung von Mitarbeitern“ an.", antwort:"Euphemismus", erklaerung:"„Freisetzung“ beschönigt das unangenehme Wort „Kündigung“ und lässt den Verlust des Arbeitsplatzes harmloser klingen."},
-  {satz:"Milch macht müde Männer munter.", antwort:"Alliteration", erklaerung:"Die Wörter beginnen mit demselben Laut (M). Das macht den Satz klangvoll und einprägsam."},
+  {satz:"Kleine Katzen klettern keck.", antwort:"Alliteration", erklaerung:"Die Wörter beginnen mit demselben Laut (K). Das macht den Satz klangvoll und einprägsam."},
   {satz:"Ende gut, alles gut?", antwort:"Ellipse", erklaerung:"Satzteile (Verben) fehlen und werden mitgedacht. Das wirkt knapp und verleiht dem Gedanken Tempo."},
   {satz:"Weniger ist mehr.", antwort:"Paradoxon", erklaerung:"Auf den ersten Blick widersprüchlich — beim Nachdenken ergibt der Satz einen tieferen Sinn (Reduktion kann Qualität steigern)."},
   {satz:"Nach dem verlorenen Finale erlebte der Trainer sein Waterloo.", antwort:"Allusion", erklaerung:"Der Ausdruck spielt auf Napoleons Niederlage bei Waterloo an und ruft so ohne lange Erklärung das Bild einer vernichtenden Niederlage wach."},
   {satz:"Sehr geehrte Damen und Herren, liebe Gäste!", antwort:"Anrede", erklaerung:"Die direkte Hinwendung an das Publikum stellt sofort einen Bezug zu den Zuhörer:innen her."},
   {satz:"Handeln wir jetzt, bevor es zu spät ist.", antwort:"Appell", erklaerung:"Eine direkte Aufforderung an das Publikum — sie soll unmittelbar zum Handeln bewegen."},
-  {satz:"Das kostet Zeit, Geld und Nerven.", antwort:"Aufzählung", erklaerung:"Mehrere Begriffe werden einfach aneinandergereiht. Das vermittelt Fülle und Nachdruck."},
+  {satz:"Im Keller lagen Fahrräder, Skier, Koffer, Bretter und alte Lampen.", antwort:"Aufzählung", erklaerung:"Mehrere Begriffe werden einfach aneinandergereiht. Das vermittelt Fülle und Nachdruck."},
   {satz:"So darf das nicht weitergehen!", antwort:"Ausruf", erklaerung:"Eine nachdrückliche Aussage mit Ausrufezeichen — sie vermittelt Entschlossenheit und Emotionalität."},
-  {satz:"Es war ein Erfolg, was sage ich, ein Triumph.", antwort:"Correctio", erklaerung:"Der schwächere Ausdruck („Erfolg“) wird sofort durch einen stärkeren („Triumph“) ersetzt und die Aussage dadurch verstärkt."},
+  {satz:"Die Suppe war gut, ach was, sie war ein Gedicht.", antwort:"Correctio", erklaerung:"Der schwächere Ausdruck („gut“) wird sofort durch einen stärkeren („ein Gedicht“) ersetzt und die Aussage dadurch verstärkt."},
   {satz:"Die Aufführung war nicht gerade schlecht.", antwort:"Litotes", erklaerung:"Durch die doppelte Verneinung („nicht … schlecht“) klingt das Lob zurückhaltend, ist aber nachdrücklich gemeint."},
   {satz:"Ich sehe die Probleme, du erkennst die Ursachen, sie kennen die Lösungen.", antwort:"Parallelismus", erklaerung:"Die Satzglieder sind gleich gebaut (Subjekt – Verb – Objekt), beginnen aber unterschiedlich — darum keine Anapher, sondern Parallelismus."},
-  {satz:"Dieses Gesetz – das haben wir immer gefordert – muss verbessert werden.", antwort:"Parenthese", erklaerung:"Ein Nebengedanke wird als Einschub mitten in den Satz gesetzt und durch Gedankenstriche abgetrennt."},
+  {satz:"Unser Sommerfest – es ist übrigens das zwanzigste – findet heuer im Park statt.", antwort:"Parenthese", erklaerung:"Ein Nebengedanke wird als Einschub mitten in den Satz gesetzt und durch Gedankenstriche abgetrennt."},
   {satz:"Ich will gar nicht davon sprechen, dass der Bürgermeister die Frist dreimal verschlafen hat.", antwort:"Praeteritio", erklaerung:"Der Sprecher behauptet, etwas übergehen zu wollen, und sagt es dabei trotzdem — genau dadurch wird es betont."},
-  {satz:"„Wir haben die Schnauze voll“ — Werbeslogan mit einem Delfin, dessen Schnauze voller Plastikmüll ist.", antwort:"Wortspiel", erklaerung:"Der Doppelsinn von „Schnauze voll“ (genervt sein / wörtlich voll) erregt Aufmerksamkeit und bleibt im Gedächtnis."},
+  {satz:"Unsere Friseurin findet immer eine haarscharfe Lösung.", antwort:"Wortspiel", erklaerung:"„Haarscharf“ heißt sehr genau, erinnert hier aber auch an Haare und Schere. Der Doppelsinn bringt zum Schmunzeln und bleibt im Gedächtnis."},
   {satz:"Bald da, bald dort tauchte er auf.", antwort:"Wiederholung", erklaerung:"Das Wort „bald“ kommt mehrfach vor, ohne dass es am Satzanfang stünde — das hebt den Wechsel hervor."},
+  {satz:"Milde Winde wehten, weiche Wolken wanderten.", antwort:"Alliteration", erklaerung:"Die Wörter beginnen wiederholt mit demselben Laut (w). Das verbindet die Wörter klanglich und wirkt weich."},
+  {satz:"Dieses Ergebnis ist nicht unwichtig.", antwort:"Litotes", erklaerung:"Die doppelte Verneinung („nicht un-“) drückt zurückhaltend aus: Das Ergebnis ist durchaus wichtig."},
+  {satz:"Nach langer Krankheit ist er friedlich eingeschlafen.", antwort:"Euphemismus", erklaerung:"„Eingeschlafen“ umschreibt das Sterben schonend und mildert die harte Aussage."},
+  {satz:"Der Sommer war heiß, nein, er war glühend.", antwort:"Correctio", erklaerung:"Der Sprecher berichtigt sich selbst und setzt einen stärkeren Ausdruck an die Stelle des ersten."},
+  {satz:"Die Stille war so laut, dass an Schlaf nicht zu denken war.", antwort:"Paradoxon", erklaerung:"Stille und Lautstärke widersprechen sich scheinbar. Gemeint ist, dass die Stille bedrückend wirkt."},
+  {satz:"Na wunderbar, genau auf diesen Platzregen habe ich gewartet.", antwort:"Ironie", erklaerung:"Gesagt wird das Gegenteil des Gemeinten: Über den Regen freut sich die Person gerade nicht."},
+  {satz:"Und dann dieses lange Schweigen.", antwort:"Ellipse", erklaerung:"Dem Satz fehlt das Verb, er ist trotzdem verständlich. Die Kürze lässt die Stille stärker wirken."},
+  {satz:"Was für ein herrlicher Morgen!", antwort:"Ausruf", erklaerung:"Der Ausruf drückt das Gefühl unmittelbar aus und hebt die Stimmung hervor."},
+  {satz:"Die Nachricht traf das Dorf wie ein Blitz.", antwort:"Vergleich", erklaerung:"Mit „wie“ werden Nachricht und Blitz verglichen: plötzlich und erschreckend."},
+  {satz:"Brot, Käse, Äpfel, Nüsse und frisches Wasser standen bereit.", antwort:"Aufzählung", erklaerung:"Mehrere Dinge werden nacheinander genannt. Das zeigt Fülle und macht das Bild anschaulich."}
 ];
 
 const ANALYSE = [
@@ -1674,10 +1681,10 @@ const ANALYSE = [
     {t:"Die Sätze beginnen alle gleich, das ist eine Anapher.", gut:false},
     {t:"Der Redner verwendet eine dreifache Anapher mit „Niemand hat uns …“.", gut:false},
     {t:"Die dreifache Anapher „Niemand hat uns …“ erzeugt einen eindringlichen Rhythmus. Sie betont das Gefühl, alleingelassen worden zu sein, und stärkt so den Vorwurf an die Verantwortlichen.", gut:true}]},
-  {satz:"„Die Fabriken dieser Welt keuchen und prusten dunklen, giftigen Rauch in die Luft.“", mittel:"Personifikation", optionen:[
-    {t:"Die Fabriken „keuchen und prusten“ — das ist eine Personifikation.", gut:false},
-    {t:"Hier liegt eine Personifikation vor, weil Fabriken wie Menschen beschrieben werden.", gut:false},
-    {t:"Durch die Personifikation „keuchen und prusten“ erscheinen die Fabriken wie kranke, erschöpfte Lebewesen. Das macht die Umweltverschmutzung anschaulich und weckt Mitgefühl mit der Natur.", gut:true}]},
+  {satz:"„Der Fluss hustet Schaum und schleppt sich müde an der Fabrik vorbei.“", mittel:"Personifikation", optionen:[
+    {t:"Der Fluss „hustet“ und „schleppt sich müde“ — das ist eine Personifikation.", gut:false},
+    {t:"Hier liegt eine Personifikation vor, weil der Fluss wie ein Mensch beschrieben wird.", gut:false},
+    {t:"Durch die Personifikation „hustet“ und „schleppt sich müde“ erscheint der Fluss wie ein kranker, erschöpfter Mensch. Das macht die Umweltverschmutzung anschaulich und weckt Mitgefühl mit der Natur.", gut:true}]},
   {satz:"„Das hast du ja wirklich elegant gelöst“, sagte sie, während die Scherben am Boden lagen.", mittel:"Ironie", optionen:[
     {t:"Der Satz ist ironisch gemeint.", gut:false},
     {t:"Sie sagt „elegant gelöst“, obwohl Scherben am Boden liegen.", gut:false},
@@ -2161,7 +2168,7 @@ const TRAINING = {
       {titel:"Kurzgeschichte der Nachkriegszeit", auftrag:"Interpretieren Sie eine Kurzgeschichte der Nachkriegsliteratur, z. B. Wolfgang Borchert, „Die Küchenuhr“ oder „Nachts schlafen die Ratten doch“. Geben Sie den Inhalt kurz wieder, analysieren Sie Erzählweise und Sprache und deuten Sie den Text im Hinblick auf Titel und Ende (540–660 Wörter).", linklabel:"Text: ", artikel:[
         {href:"https://www.projekt-gutenberg.org/borchert/andiedie/andiedie.html", quelle:"Projekt Gutenberg: Borchert, „An diesem Dienstag“"},
       ]},
-      {titel:"Amtliche Übung „Kurzgeschichte“", auftrag:"Bearbeiten Sie die vier Arbeitsaufträge der amtlichen Übung: Inhalt kurz wiedergeben, sprachliche Auffälligkeiten analysieren und zum Inhalt in Beziehung setzen, die Personen und ihre Handlungsweisen charakterisieren, den Text in Hinblick auf Titel und Gesamtaussage bewerten (540–660 Wörter).", linklabel:"Text und Aufgabe: ", artikel:[
+      {titel:"Amtliche Übung „Kurzgeschichte“", auftrag:"Bearbeiten Sie die amtliche Übung. Text und Arbeitsaufträge stehen im verlinkten Aufgabenheft (540–660 Wörter).", linklabel:"Text und Aufgabe: ", artikel:[
         {href:"https://www.matura.gv.at/fileadmin/user_upload/downloads/Uebungsmaterial/US/srdp_de_kurzgeschichte_11_2015-02-26.pdf", quelle:"matura.gv.at: Übung „Kurzgeschichte“ (PDF)"},
       ]},
       {titel:"Kalendergeschichte", auftrag:"Interpretieren Sie eine Kalendergeschichte von Johann Peter Hebel, z. B. „Unverhofftes Wiedersehen“. Zeigen Sie, wie Erzählton, Zeitgestaltung und Schluss die Aussage tragen (540–660 Wörter).", linklabel:"Text: ", artikel:[
@@ -2311,7 +2318,7 @@ const TRAINING = {
         {href:"https://www.projekt-gutenberg.org/autoren/namen/wolfenst.html", quelle:"Projekt Gutenberg: Wolfenstein („Die gottlosen Jahre“, 1914)"},
         {href:"https://www.matura.gv.at/index.php?eID=dumpFile&t=f&f=188&token=1c4eab92e1f2a520c47f3ccdf22ea540b0c3b8fa", quelle:"matura.gv.at: Kommentierung Mai 2016 (PDF)"},
       ]},
-      {titel:"Gedichtvergleich aus der Matura 2025", auftrag:"Bearbeiten Sie die Aufgabe der Reifeprüfung Mai 2025 (Thema 1, Aufgabe 1), einen Gedichtvergleich: Inhalt kurz wiedergeben, formale und sprachliche Gestaltung analysieren, vergleichend deuten, welche Vorstellung vom Ich vermittelt wird (540–660 Wörter).", linklabel:"Aufgabenheft: ", artikel:[
+      {titel:"Gedichtvergleich aus der Matura 2025", auftrag:"Bearbeiten Sie die Aufgabe der Reifeprüfung Mai 2025 (Thema 1, Aufgabe 1), einen Gedichtvergleich. Gedichte und Arbeitsaufträge stehen im verlinkten Aufgabenheft (540–660 Wörter).", linklabel:"Aufgabenheft: ", artikel:[
         {href:"https://www.matura.gv.at/index.php?eID=dumpFile&t=f&f=8035&token=5a5895715f2b25a1a9bfd8316d9084b61c525326", quelle:"matura.gv.at: Klausur 7. Mai 2025 (PDF)"},
       ]},
     ],
@@ -2700,11 +2707,11 @@ const TEXTSORTEN = [
       ],
       hinweis:"Auswahl, kein vollständiges Verzeichnis. Namentlich genannt sind hier nur gemeinfreie Texte; geschützte Texte stehen ausschließlich in den kostenlosen amtlichen Aufgabenheften auf matura.gv.at.",
       arbeitsauftraege:[
-        "Geben Sie kurz den Inhalt wieder. → Inhaltsangabe im Präsens, in eigenen Worten",
-        "Analysieren Sie die formale und sprachliche Gestaltung. → Analyse, immer mit Wirkung und Beleg",
-        "Deuten Sie … / Deuten Sie vergleichend … → Interpretation als begründete Hypothese",
-        "Charakterisieren Sie die Personen … → nur bei Kurzprosa",
-        "Bewerten Sie … in Hinblick auf Titel und Gesamtaussage → Schluss der Arbeit",
+        "Inhalt knapp darstellen → Inhaltsangabe im Präsens, in eigenen Worten",
+        "Form und Sprache untersuchen → Analyse, immer mit Wirkung und Beleg",
+        "Deuten, beim Gedichtvergleich im Vergleich → Interpretation als begründete Hypothese",
+        "Figuren charakterisieren → nur bei Kurzprosa",
+        "Titel und Aussage beurteilen → Schluss der Arbeit",
       ],
     },
     varianten:[
@@ -2786,10 +2793,10 @@ const TEXTSORTEN = [
             "Rechtschreibung, Zeichensetzung, Fachbegriffe kontrollieren."]},
         ],
         zuordnung:[
-          {a:"Geben Sie den Inhalt mit eigenen Worten kurz wieder.", s:"Kurzer Inhaltsabsatz im Präsens, ohne Zitate. Nicht mehr als etwa 100 Wörter."},
-          {a:"Analysieren Sie den Text nach sprachlichen Auffälligkeiten und setzen Sie diese zum Inhalt in Beziehung.", s:"Hauptteil: Aus jeder Auffälligkeit (Satzbau, Bilder, Wiederholung) folgt eine Wirkung und eine Deutung."},
-          {a:"Charakterisieren Sie die Personen und ihre Handlungsweisen.", s:"Eigenschaften mit Belegen (direkt/indirekt); Handeln im Zusammenhang mit dem Konflikt deuten."},
-          {a:"Bewerten Sie den Text in Hinblick auf Titel und Gesamtaussage.", s:"Schlussabsatz: Titel deuten, Gesamtaussage benennen, Wirkung begründet einschätzen."},
+          {a:"Fassen Sie die Handlung knapp zusammen.", s:"Kurzer Inhaltsabsatz im Präsens, ohne Zitate. Nicht mehr als etwa 100 Wörter."},
+          {a:"Untersuchen Sie, wie die Sprache die Handlung unterstützt.", s:"Hauptteil: Aus jeder Auffälligkeit (Satzbau, Bilder, Wiederholung) folgt eine Wirkung und eine Deutung."},
+          {a:"Charakterisieren Sie die Hauptfigur anhand ihres Verhaltens.", s:"Eigenschaften mit Belegen (direkt/indirekt); Handeln im Zusammenhang mit dem Konflikt deuten."},
+          {a:"Beurteilen Sie, wie gut der Titel zur Aussage des Textes passt.", s:"Schlussabsatz: Titel deuten, Gesamtaussage benennen, Wirkung begründet einschätzen."},
         ],
         entwurf:[
           "Die [Kurzgeschichte/Parabel/Anekdote] „[Titel]“ von [Autor:in], [Jahr], erzählt, wie [Figur] [Ereignis] erlebt, und stellt dabei [Thema] in den Mittelpunkt.",
@@ -2877,9 +2884,9 @@ const TEXTSORTEN = [
             "Rechtschreibung, Zeichensetzung, Fachbegriffe kontrollieren."]},
         ],
         zuordnung:[
-          {a:"Geben Sie kurz den Inhalt des Gedichts wieder.", s:"Kurzer Inhaltsabsatz im Präsens, strophenweise oder in Gedankenschritten; keine Zitate."},
-          {a:"Analysieren Sie die formale und die sprachliche Gestaltung des Gedichts.", s:"Form (Strophe, Reim, Metrum, Enjambement) und Sprache (Bilder, Wortfelder, Klang, Satzbau) — jeweils mit Beleg und Wirkung."},
-          {a:"Deuten Sie das Gedicht (z. B. hinsichtlich der Vorstellung vom Ich / des Verhältnisses von Natur und Ich).", s:"Deutungshypothese formulieren, an Form und Sprache prüfen, Symbolgehalt erklären."},
+          {a:"Beschreiben Sie knapp, worum es im Gedicht geht.", s:"Kurzer Inhaltsabsatz im Präsens, strophenweise oder in Gedankenschritten; keine Zitate."},
+          {a:"Untersuchen Sie Bauform und Sprache des Gedichts.", s:"Form (Strophe, Reim, Metrum, Enjambement) und Sprache (Bilder, Wortfelder, Klang, Satzbau) — jeweils mit Beleg und Wirkung."},
+          {a:"Deuten Sie, wie das lyrische Ich die Natur erlebt.", s:"Deutungshypothese formulieren, an Form und Sprache prüfen, Symbolgehalt erklären."},
         ],
         entwurf:[
           "Das Gedicht „[Titel]“ von [Autor:in], [Jahr], gestaltet [Thema/Situation] aus der Sicht eines lyrischen Ichs, das [Haltung].",
@@ -2964,9 +2971,9 @@ const TEXTSORTEN = [
             "Rechtschreibung, Zeichensetzung, Fachbegriffe kontrollieren."]},
         ],
         zuordnung:[
-          {a:"Geben Sie kurz den Inhalt der beiden Gedichte wieder.", s:"Ein kurzer Absatz mit je zwei bis vier Sätzen pro Gedicht; keine Zitate, keine Deutung."},
-          {a:"Analysieren Sie die formale und die sprachliche Gestaltung der Gedichte.", s:"Aspektgeleitet und vergleichend: Form (Strophe, Reim, Metrum) und Sprache (Bilder, Satzbau, Wortfelder) jeweils in beiden Gedichten mit Belegen."},
-          {a:"Deuten Sie vergleichend, welche Vorstellung vom Ich in den Gedichten jeweils vermittelt wird.", s:"Vergleichende Deutung am Aspekt „Ich“: Gemeinsamkeiten und Unterschiede, begründet an den Analyseergebnissen."},
+          {a:"Stellen Sie knapp dar, worum es in jedem der zwei Gedichte geht.", s:"Ein kurzer Absatz mit je zwei bis vier Sätzen pro Gedicht; keine Zitate, keine Deutung."},
+          {a:"Vergleichen Sie, wie die zwei Gedichte gebaut sind und welche Sprache sie verwenden.", s:"Aspektgeleitet und vergleichend: Form (Strophe, Reim, Metrum) und Sprache (Bilder, Satzbau, Wortfelder) jeweils in beiden Gedichten mit Belegen."},
+          {a:"Erschließen Sie im Vergleich, wie sich das Ich in jedem Gedicht selbst sieht.", s:"Vergleichende Deutung am Aspekt „Ich“: Gemeinsamkeiten und Unterschiede, begründet an den Analyseergebnissen."},
         ],
         entwurf:[
           "Die Gedichte „[Titel 1]“ von [Autor:in 1] ([Jahr]) und „[Titel 2]“ von [Autor:in 2] ([Jahr]) behandeln beide [Thema], gestalten es aber unterschiedlich. Verglichen wird, welche Vorstellung von [Aspekt] jeweils vermittelt wird.",
@@ -3822,6 +3829,16 @@ const IR_FEHLER = [
   {t:["Die Ärztin sagt,","der Patient","braucht","viel Ruhe."], f:2, k:"brauche", e:"„braucht“ ist Indikativ. Konjunktiv I: Stamm „brauch-“ + „-e“ = „brauche“."},
   {t:["Am Donnerstag heißt es: Der Zeuge sagte am Montag,","er habe","den Dieb","gestern","gesehen."], f:3, k:"am Vortag", e:"„gestern“ war vom Montag aus gesehen der Sonntag. In der Wiedergabe am Donnerstag heißt es „am Vortag“."},
   {t:["Die Autorin fragt,","ob","die Stadt","genug Bäume","hat."], f:4, k:"habe.", e:"Auch die indirekte Frage steht im Konjunktiv I: „ob die Stadt genug Bäume habe“."},
+  {t:["Der Lehrer sagt,","die Klasse","ist","sehr gut","vorbereitet."], f:2, k:"sei", e:"Die wiedergegebene Aussage steht im Konjunktiv I: „die Klasse sei“."},
+  {t:["Der Hausmeister erklärt,","man","kann","den Turnsaal","ab Mittwoch benützen."], f:2, k:"könne", e:"Konjunktiv I von „kann“ ist „könne“ und hier eindeutig."},
+  {t:["In einem Bericht aus dem Vorjahr schrieb die Direktorin,","die Sanierung","beginne","nächstes Jahr","im Sommer."], f:3, k:"im folgenden Jahr", e:"Vom heutigen Standpunkt aus ist „nächstes Jahr“ falsch: Gemeint ist das Jahr nach dem Bericht."},
+  {t:["Die Journalistin fragt,","wer","ist","für den Schaden","verantwortlich."], f:2, k:"sei", e:"Auch die indirekte W-Frage steht im Konjunktiv I."},
+  {t:["Die Eltern berichten,","ihre Kinder","kommen","oft zu spät","nach Hause."], f:2, k:"kämen", e:"„sie kommen“ sieht im Konjunktiv I aus wie der Indikativ, deshalb steht die Ersatzform „kämen“."},
+  {t:["Der Arzt rät,","die Patientin","soll","mehr Wasser","trinken."], f:2, k:"solle", e:"Der Rat wird mit „sollen“ im Konjunktiv I wiedergegeben: „solle“."},
+  {t:["Der Trainer lobt uns und sagt,","wir","haben","stark","gespielt."], f:2, k:"hätten", e:"„wir haben“ ist gleich dem Indikativ, deshalb Ersatzform „hätten“."},
+  {t:["Der Verein meldet,","er","wird","im Mai","ein Sommerfest veranstalten."], f:2, k:"werde", e:"„werde“ ist der Konjunktiv I von „werden“."},
+  {t:["Die Polizei teilt mit,","die Straße","bleibt","bis Freitag","gesperrt."], f:2, k:"bleibe", e:"Konjunktiv I: „bleibe“."},
+  {t:["Der Schüler meint,","das Thema","interessiere","ihn","nicht, weil es zu trocken ist."], f:4, k:"nicht, weil es zu trocken sei.", e:"Auch der Nebensatz innerhalb der wiedergegebenen Rede steht im Konjunktiv."}
 ];
 
 const IR_EINLEITUNG = [
@@ -3839,6 +3856,14 @@ const IR_EINLEITUNG = [
   {k:"Die Autorin gibt einen eigenen Fehler zu.", s:"Die Autorin ___, sie habe die Folgen selbst lange unterschätzt.", o:["gesteht","unterstellt","fordert","bestreitet"], a:"gesteht", e:"„gestehen“, „zugeben“, „eingestehen“: eine Aussage über eigene Fehler oder Schwächen."},
   {k:"Der Autor nimmt etwas an, ohne sicher zu sein.", s:"Der Autor ___, der Trend werde bald wieder verschwinden.", o:["vermutet","weist nach","bestreitet","gesteht"], a:"vermutet", e:"„vermuten“, „annehmen“: eine Annahme ohne Beweis. „nachweisen“ wäre das Gegenteil."},
   {k:"Die Autorin lässt eine Antwort offen.", s:"Die Autorin ___, ob Verzicht wirklich glücklicher mache.", o:["fragt","behauptet","fordert","betont"], a:"fragt", e:"Nach „fragen“ folgt eine indirekte Frage mit „ob“ oder einem Fragewort. Die anderen Verben verlangen eine Aussage oder Forderung."},
+  {k:"Der Autor widerspricht einer verbreiteten Meinung.", s:"Der Autor ___ der Ansicht, Jugendliche hätten kein Interesse an Büchern.", o:["widerspricht","befürchtet","fordert","empfiehlt"], a:"widerspricht", e:"„einer Ansicht widersprechen“ zeigt klar, dass der Autor anderer Meinung ist."},
+  {k:"Die Autorin fasst am Ende ihre Meinung zusammen.", s:"Abschließend ___ die Autorin, Lesen lohne sich in jedem Alter.", o:["resümiert","bestreitet","fragt","beklagt"], a:"resümiert", e:"„resümieren“ heißt zusammenfassend festhalten."},
+  {k:"Die Fachfrau gibt einen Rat.", s:"Die Fachfrau ___, man solle vor dem Schlafen nicht mehr auf einen Bildschirm schauen.", o:["empfiehlt","beklagt","bestreitet","gesteht"], a:"empfiehlt", e:"Ein Rat wird mit „empfehlen“ oder „raten“ eingeleitet."},
+  {k:"Der Verfasser bedauert einen Zustand.", s:"Der Verfasser ___, dass gemeinsame Mahlzeiten selten geworden seien.", o:["beklagt","empfiehlt","verspricht","fragt"], a:"beklagt", e:"„beklagen“ drückt Bedauern und Kritik aus."},
+  {k:"Die Gemeinde sagt zu, dass etwas sicher geschehen wird.", s:"Die Gemeinde ___, der neue Spielplatz werde noch heuer fertig.", o:["verspricht","fragt","räumt ein","beklagt"], a:"verspricht", e:"Eine Zusage für die Zukunft ist ein Versprechen."},
+  {k:"Der Kommentator nennt einen Beleg für seine Behauptung.", s:"Als Beleg ___ der Kommentator an, die Nachfrage habe sich verdoppelt.", o:["führt","wirft","nimmt","lädt"], a:"führt", e:"„etwas als Beleg anführen“ ist eine feste Wendung."},
+  {k:"Die Autorin macht auf eine Gefahr aufmerksam.", s:"Die Autorin ___ davor, das Problem zu unterschätzen.", o:["warnt","bittet","träumt","rät"], a:"warnt", e:"„vor etwas warnen“; „raten“ hieße „davon abraten“."},
+  {k:"Der Sprecher weist einen Vorwurf ab.", s:"Der Sprecher ___ den Vorwurf zurück, man habe die Anrainer nicht informiert.", o:["weist","gibt","hält","nimmt"], a:"weist", e:"„einen Vorwurf zurückweisen“ heißt, ihn nicht gelten lassen. „zurücknehmen“ könnte nur, wer ihn selbst erhoben hat."}
 ];
 
 // Eingabe-Aufgaben. Prüfpunkte: w = eines dieser Wörter muss vorkommen, no = darf nicht vorkommen, re = regulärer Ausdruck
@@ -3865,6 +3890,18 @@ const IR_UMWANDELN = [
     c:[{w:"sei", t:"Hauptsatz: „sei“"},{w:"löse", t:"auch der zweite Teil im Konjunktiv: „löse“"},{no:"ist|löst", t:"kein Indikativ mehr"}], e:"Die gesamte wiedergegebene Aussage steht im Konjunktiv — auch Teilsätze mit „denn“, „weil“ oder „dass“."},
   {d:"Die Organisatorinnen erklären: „Wir können das Fest nur feiern, wenn das Wetter hält.“", m:"Die Organisatorinnen erklären, sie könnten das Fest nur feiern, wenn das Wetter halte.",
     c:[{w:"könnten", t:"Ersatzform „könnten“ (Plural)"},{w:"halte", t:"Nebensatz im Konjunktiv I: „halte“"},{no:"wir|können|hält", t:"kein „wir“ und kein Indikativ"}], e:"„sie können“ = Indikativ → „könnten“. Im Nebensatz ist „halte“ eindeutig."},
+  {d:"Der Busfahrer sagt: „Die Tür schließt nicht richtig.“", m:"Der Busfahrer sagt, die Tür schließe nicht richtig.",
+    c:[{w:"schließe", t:"Konjunktiv I „schließe“"},{no:"schließt", t:"kein Indikativ „schließt“"}], e:"Konjunktiv I in der 3. Person Einzahl: Stamm + -e."},
+  {d:"Die Bibliothekarin erklärt: „Ich habe die neuen Bücher schon eingeräumt.“", m:"Die Bibliothekarin erklärt, sie habe die neuen Bücher schon eingeräumt.",
+    c:[{w:"sie", t:"Pronomen verschoben: „ich“ → „sie“"},{w:"habe", t:"Konjunktiv I „habe … eingeräumt“"},{no:"ich|hat", t:"kein „ich“ und kein „hat“"}], e:"Vergangenes steht in der indirekten Rede mit „habe“ oder „sei“ und Partizip."},
+  {d:"Die Kinder rufen: „Wir sind fertig!“", m:"Die Kinder rufen, sie seien fertig.",
+    c:[{w:"sie", t:"„wir“ → „sie“"},{w:"seien", t:"Konjunktiv I „seien“"},{no:"wir|sind", t:"kein „wir“ und kein „sind“"},{re:"[^!]\\s*$", t:"kein Rufzeichen am Ende"}], e:"„sein“ hat auch im Plural eine eindeutige Form: „seien“."},
+  {d:"Der Vater fragt seinen Sohn: „Hast du den Müll hinausgetragen?“", m:"Der Vater fragt seinen Sohn, ob er den Müll hinausgetragen habe.",
+    c:[{w:"ob", t:"Entscheidungsfrage mit „ob“"},{w:"er", t:"„du“ → „er“"},{w:"habe", t:"Konjunktiv I „habe“ am Ende"},{re:"[^?]\\s*$", t:"kein Fragezeichen am Ende"}], e:"Ja-Nein-Fragen werden mit „ob“ zu Nebensätzen."},
+  {d:"Die Gärtnerin rät: „Gießen Sie die Pflanzen am Abend!“", m:"Die Gärtnerin rät, man solle die Pflanzen am Abend gießen.",
+    c:[{w:"solle|sollen|sollten", t:"Aufforderung mit „sollen“"},{w:"gießen", t:"Infinitiv „gießen“"},{re:"[^!]\\s*$", t:"kein Rufzeichen am Ende"}], e:"Ratschläge und Aufforderungen gibt man mit „sollen“ wieder."},
+  {d:"Der Obmann betont: „Unser Verein braucht neue Mitglieder.“", m:"Der Obmann betont, sein Verein brauche neue Mitglieder.",
+    c:[{w:"sein|ihr", t:"„unser“ angepasst (z. B. „sein Verein“)"},{w:"brauche", t:"Konjunktiv I „brauche“"},{no:"unser|braucht", t:"kein „unser“ und kein „braucht“"}], e:"Auch Besitzwörter werden an die neue Sprechsituation angepasst."}
 ];
 
 const IR_ZEITUNG = [
@@ -3964,6 +4001,14 @@ const ZIT_ZEILE = [
   {q:"„in denen wir das Gerät in der Tasche lassen“", o:["(Z. 11 f.)","(Z. 11)","(Z. 12)","(Z. 11–13)"], a:"(Z. 11 f.)", e:"Das Zitat beginnt in Zeile 11 und endet in Zeile 12: „Z. 11 f.“ (f. = und die folgende Zeile)."},
   {q:"„Aus ihr entstehen Ideen, die im Dauerrauschen der Benachrichtigungen keine Chance haben“", o:["(Z. 8 f.)","(Z. 8)","(Z. 7–9)","(Z. 9)"], a:"(Z. 8 f.)", e:"Zwei Zeilen: 8 und 9. Dafür steht „Z. 8 f.“ (auch „Z. 8–9“ ist üblich)."},
   {q:"„Ich plädiere deshalb nicht für ein Handyverbot an Haltestellen – das wäre lächerlich“", o:["(Z. 9–11)","(Z. 9 f.)","(Z. 10)","(Z. 9)"], a:"(Z. 9–11)", e:"Drei Zeilen: Bei mehr als zwei Zeilen gibt man den genauen Bereich an (Z. 9–11). „ff.“ ist ungenau und in der Klausur nicht nötig."},
+  {q:"„wartet nicht mehr“", o:["(Z. 1)","(Z. 2)","(Z. 1 f.)","(Z. 3)"], a:"(Z. 1)", e:"Die Wortgruppe steht ganz in Zeile 1."},
+  {q:"„merkt kaum, wie die Zeit vergeht“", o:["(Z. 2 f.)","(Z. 2)","(Z. 3)","(Z. 1 f.)"], a:"(Z. 2 f.)", e:"Sie beginnt in Zeile 2 und endet in Zeile 3."},
+  {q:"„ist uns abhandengekommen“", o:["(Z. 3 f.)","(Z. 3)","(Z. 4)","(Z. 2 f.)"], a:"(Z. 3 f.)", e:"„ist uns“ steht in Zeile 3, „abhandengekommen“ in Zeile 4."},
+  {q:"„das Gesicht gegenüber“", o:["(Z. 5)","(Z. 6)","(Z. 4)","(Z. 5 f.)"], a:"(Z. 5)", e:"Die Wortgruppe steht vollständig in Zeile 5."},
+  {q:"„den Regen auf dem Asphalt“", o:["(Z. 5 f.)","(Z. 5)","(Z. 6)","(Z. 6 f.)"], a:"(Z. 5 f.)", e:"Sie beginnt in Zeile 5 und endet in Zeile 6."},
+  {q:"„keine Chance haben“", o:["(Z. 9)","(Z. 8)","(Z. 8 f.)","(Z. 10)"], a:"(Z. 9)", e:"Die drei Wörter stehen in Zeile 9."},
+  {q:"„das Gerät in der Tasche lassen“", o:["(Z. 12)","(Z. 11)","(Z. 11 f.)","(Z. 13)"], a:"(Z. 12)", e:"Die Wortgruppe steht ganz in Zeile 12."},
+  {q:"„Die Langeweile wird kommen“", o:["(Z. 12 f.)","(Z. 13)","(Z. 12)","(Z. 13 f.)"], a:"(Z. 12 f.)", e:"„Die“ steht am Ende von Zeile 12, der Rest in Zeile 13."}
 ];
 
 const ZIT_FORM_OPT = ["Direktes Zitat","Teilzitat","Paraphrase (eigene Worte)","Indirekte Rede (Konjunktiv)"];
@@ -3975,6 +4020,14 @@ const ZIT_FORM = [
   {s:"Laut Lechner entstünden manche Ideen nur in Momenten der Langeweile (vgl. Z. 7–9).", a:"Indirekte Rede (Konjunktiv)", e:"„laut“ leitet die Wiedergabe ein, „entstünden“ ist Konjunktiv II als Ersatzform für den Plural."},
   {s:"Lechner rät, man solle „einfach warten“ (Z. 12).", a:"Teilzitat", e:"Der Satz ist indirekte Rede, aber „einfach warten“ ist wörtlich übernommen: ein eingebautes Teilzitat."},
   {s:"Die Verfasserin hält ein Handyverbot an Haltestellen für unsinnig (vgl. Z. 9–11).", a:"Paraphrase (eigene Worte)", e:"Der Inhalt ist in eigenen Worten zusammengefasst („unsinnig“ statt „lächerlich“)."},
+  {s:"Der Kommentar beginnt so: „Wer heute an einer Bushaltestelle steht, wartet nicht mehr“ (Z. 1).", a:"Direktes Zitat", e:"Ein ganzer Satz, wörtlich und mit Doppelpunkt eingeleitet."},
+  {s:"Früher galt das Warten als „lästige Pflicht“ (Z. 3).", a:"Teilzitat", e:"Nur zwei Wörter sind wörtlich in den eigenen Satz eingebaut."},
+  {s:"Viele Menschen schauen beim Warten nur noch auf ihr Handy, stellt Lechner fest (vgl. Z. 1–3).", a:"Paraphrase (eigene Worte)", e:"Der Inhalt steht in eigenen Worten im Indikativ, ohne Anführungszeichen."},
+  {s:"Lechner erklärt, aus der Langeweile entstünden Ideen (vgl. Z. 8 f.).", a:"Indirekte Rede (Konjunktiv)", e:"Redeeinleitung und Konjunktiv („entstünden“)."},
+  {s:"„Halten Sie sie aus“ (Z. 13), fordert Lechner die Lesenden auf.", a:"Direktes Zitat", e:"Der ganze Satz steht wörtlich in Anführungszeichen; die Redeeinleitung folgt danach."},
+  {s:"Beim Warten nimmt man wieder Kleinigkeiten wahr, etwa den „Regen auf dem Asphalt“ (Z. 5 f.).", a:"Teilzitat", e:"Eine Wortgruppe ist wörtlich übernommen, der Rest ist eigene Formulierung."},
+  {s:"Der Vorschlag der Autorin ist bescheiden: jeden Tag eine kurze Zeit ohne Handy (vgl. Z. 11 f.).", a:"Paraphrase (eigene Worte)", e:"Eigene Worte und „vgl.“, kein wörtlicher Ausdruck."},
+  {s:"Lechner schreibt, das Warten sei früher eine Pflicht gewesen (vgl. Z. 3).", a:"Indirekte Rede (Konjunktiv)", e:"„sei … gewesen“ ist Konjunktiv I."}
 ];
 
 const ZIT_EINBAUEN = [
@@ -4294,7 +4347,7 @@ const ZP_PHASEN = [
     "man sich uns euch ihm ihn ihnen mein dein sein unser euer so da dort hier dann nun ja nein sehr mehr").split(' '));
   const SAMPLE = "Meine Damen und Herren, liebe Mitschüler! Wir brauchen Regeln. Wir brauchen Vertrauen. Wir brauchen Mut zur Veränderung! " +
     "Warum sollten ausgerechnet wir schweigen? Millionen Menschen warten, hoffen und handeln – und wir schauen zu. " +
-    "Milch macht müde Männer munter, heißt es, doch nicht Milch, sondern Mut macht uns munter. Das ist nicht unwichtig. " +
+    "Wachsame Worte wecken Widerspruch, doch nicht Worte, sondern Taten verändern unsere Schule. Das ist nicht unwichtig. " +
     "Handeln Sie jetzt, denn Zeit ist kostbar wie ein seltener Schatz!";
 
   const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
